@@ -1,0 +1,6 @@
+-- EXPECT_ERROR: proved that the proposition
+import M2.Theorems
+open ICCPR ICCPR.M2
+
+-- Deliberately false: with the parameter off, "order" in 18 (3) is not read as "public order".
+theorem broken : Purpose.read false .orderBare = .publicOrder := by decide

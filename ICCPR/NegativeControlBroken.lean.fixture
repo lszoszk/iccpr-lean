@@ -1,0 +1,6 @@
+-- EXPECT_ERROR: proved that the proposition
+import ICCPR.Text
+
+-- Deliberately false: article 8 has three paragraphs. tools/verify_all.py requires Lean to reject this
+-- because `decide` proves the proposition false.
+theorem broken : ICCPR.provExists ICCPR.covenant ⟨8, some 4, none⟩ = true := by decide

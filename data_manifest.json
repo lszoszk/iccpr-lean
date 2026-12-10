@@ -1,0 +1,257 @@
+{
+ "generated": "2026-12-10",
+ "sources": {
+  "covenant_text": {
+   "file": "/Users/lszoszk/Desktop/AI/travaux/data/concordance/covenants_final_checked.json",
+   "sha256": "eb8f8e63c808a3638a14cdccb9f040aca660470ca4d74ed5b78edb2835524b58",
+   "note": "A/RES/2200(XXI), annex: the UN printed text, OCR checked against the page images by two readers (opus, sonnet), October 2026"
+  },
+  "untc_page": {
+   "file": "/Users/lszoszk/Desktop/vclt-interpreter/sources/untc/UNTC_IV-4_2026-10-06.html",
+   "sha256": "67c734d3f077772d3408f3dbc6c1dc7b0f420298ed019a30ac9a919f9a635302"
+  },
+  "cn_pdfs": {
+   "dir": "/Users/lszoszk/Desktop/vclt-interpreter/sources/untc/cn",
+   "count": 638,
+   "sha256_of_sorted_hashes": "0c7db62192e30ee29c106f8836c511202a30535ae69f1e0fcb094fbdc1eed594"
+  }
+ },
+ "data_sha256": {
+  "articles.json": "2eb5c769431450971d40e5a66f36c2a9547a7ea8af0f233b4f3a8fc95b3e2a5a",
+  "concordance.json": "2bb9f78f46d8bbfcdbf5b2adc00a47192f2963283a90ef4b991e55f6add14470",
+  "derogations.json": "e73320b5ad99196d39a34aeeba041d13ed1232c8831e4b366cc1f311f96d91c3",
+  "internal_refs.json": "6cd17ffe35b9f91855df241a9f6975d26115a0097d636735dbdc3a58fd857b56",
+  "second_reading.json": "d1f7d19216d1b95462383c923cb9c1e28aec50dfab4bf6037d0b99659dc086f6",
+  "second_reading_answers1.json": "f83121e7b3d5f8f90c8d3f1e5aac4974e307f92ec8dad7c902767e0dab060500",
+  "second_reading_answers2.json": "51aeb139e2ab332ecb5b138950999606cba64261f75d2625c15cbd2aa2bfab81",
+  "second_reading_answers3.json": "6f845261c29d00bf056ecf82dbe361ceb077c438f8d562c34956566e8c8dc5de",
+  "second_reading_answers4.json": "8408e11018dee0834f32b9d4cd7c2287a1ef44020071ed5dfd4f991d976ceb1f",
+  "second_reading_answers5.json": "297521c4ed9d0d9c336d54d4024c3ef6ed7ab419b24b2883c78c82cd6382dfdd",
+  "second_reading_key.json": "c4fc1f73835e5bc2b2bfa68e0f8466ee2cddaefab2c3fc4f1cca43e34df6252b",
+  "second_reading_key2.json": "74d54e0955006b3c410ff625e63b81b700601918b6258b5723fc24bcfc09257a",
+  "second_reading_key3.json": "911284a1c469eec252a3e17e029ce0baf02b93df188bff585752577890f8bf4b",
+  "second_reading_key4.json": "ad4858a45a3be73db8b05a28efe99c71251e641cfccb951dc309844a0556f0c1",
+  "second_reading_key5.json": "009b38a8359ac21cfc559056372c3f2cb446c5f3c21fc946ebe8a50bf20fcaf4"
+ },
+ "source_sha256": {
+  "../../AI/travaux/data/concordance/covenants_final_checked.json": "eb8f8e63c808a3638a14cdccb9f040aca660470ca4d74ed5b78edb2835524b58",
+  "../../vclt-interpreter/sources/untc/UNTC_IV-4_2026-10-06.html": "67c734d3f077772d3408f3dbc6c1dc7b0f420298ed019a30ac9a919f9a635302",
+  "sources/ctc/ICCPR_certified_true_copy_Ch_IV_04.pdf": "086b88e8e4bd08994b0c53986eaca24ecbaab8c3b32409656ed2bedd63b3d519",
+  "l0_ctc/tools/structure_ml.py": "7a44c5667f66f7448d7c0c7d082e33881900f40a48b528515c2f9d408f6ba396",
+  "l0_ctc/readings/ml_fr_A.jsonl": "443938f90be924c27f39805a721d5bcd52ff820553b6f25748fdd4f44104e95e",
+  "l0_ctc/readings/ml_fr_B.jsonl": "53308a44b51cdf196b0b25ac7d326566893d66e3c65e18aa3231164cc54a0d65",
+  "l0_ctc/readings/ml_ru_A.jsonl": "b27c25ddaa86299039e47cbbfe24d4314cfae83f863e69a043297d3bac54c84b",
+  "l0_ctc/readings/ml_ru_B.jsonl": "b27c25ddaa86299039e47cbbfe24d4314cfae83f863e69a043297d3bac54c84b",
+  "l0_ctc/readings/ml_es_A.jsonl": "55126b92ddf1f3f26aa2f1f87b65efb6a514fc4cbd299d47be314af8a520c271",
+  "l0_ctc/readings/ml_es_B.jsonl": "55126b92ddf1f3f26aa2f1f87b65efb6a514fc4cbd299d47be314af8a520c271",
+  "l0_ctc/readings/ml_zh_A.jsonl": "669973f3647afd3b06ce31649341af50d9864edcf8b8977295f9df24a7042baa",
+  "l0_ctc/readings/ml_zh_B.jsonl": "939bc84a4e238254867b89dc8be5428adbff919ccbfeadf7c4acf80fd48dc259",
+  "data/m2/clauses_claude.json": "a2648362da7c1ae8d99aec0e1d8d10f2d52b2170d1075cc04ed2a268086ee547",
+  "data/m2/coding_diff.json": "68ced4cbc270c7a5caaa13e1ffcc08b574d32553a0c916e8e925a90852db7100",
+  "data/m2/fr_packet/p033.png": "c47bd9576a3876be9000df72b6f8b85086211b77935ac6ecc2d62223a5b23cbe",
+  "data/m2/fr_packet/p034.png": "5794ebf7505305d8c91854cb6a80acb8767f1c31609b44fc3d7af9924960c0c1",
+  "data/m2/fr_packet/p036.png": "55800772b26d442cf3c25caeb4a64e9fb735588037409c34c7af1ea9ee438e31",
+  "data/m2/fr_packet/p037.png": "520c61ef980f81c1e00db2263923405099a29c8b4c843c26afddb6076bb86033",
+  "data/m2/fr_packet/p038.png": "c71d898d58f6e686ba5de9151700da96d21bb874af8a9b91dd3df81257ffa9ad",
+  "data/m2/fr_packet/p039.png": "f59fa990b4d6dfdba56c5e1676ea5341b2a77ae15ac6335a728b4c67dcb24b21",
+  "data/m2/fr_packet/p041.png": "9936d8246219a0a3f5c4578c421e49c06c317da9a9e0853c631ee3ead23ae343",
+  "data/m2/fr_packet/p042.png": "8cbe82c6ec330fb145e5689eb0e7f75d0825111f124900eabe1dcd464505de3a",
+  "data/m2/fr_packet/p043.png": "f4a473f71310144861665249f7aec6d2ab3d4158669db22ea7a9cfa18d9e4698",
+  "data/m2/fr_readings/fr_A.jsonl": "0eed4b4f27691f811a909e65773b48e2b57b87edff4eb26cf20f813a1ad9fc49",
+  "data/m2/fr_readings/fr_A_2202.jsonl": "398c78b572a15cfa1666a51d899f32ada4d0c2dd06ec9259a3f5d73269a558ce",
+  "data/m2/fr_readings/fr_B.jsonl": "02c433065c746ac4d1635199784e98bf4a6e69dd8caebf2634740dbe0db690d6",
+  "data/m2/fr_readings/fr_B_2202.jsonl": "398c78b572a15cfa1666a51d899f32ada4d0c2dd06ec9259a3f5d73269a558ce",
+  "data/m2/fr_text.json": "899d71f8471be705b42b9049a57e175242953eb7ea34b78bf9f09dd06cdc569f",
+  "data/m2/fr_text_check.json": "836f7069de5d9617c05b827bd909e857150baf16b89048274dffb67b780de5a5",
+  "data/m2/gc29_en.provenance.json": "de4c95fa565b9508281656f8fb0b56580d71850cd71fadcb5b29b59b83ae0ac4",
+  "data/m2/gc29_en.txt": "0f7fd8cf1493bce601a9125b13a52cbccf3f2a484e5bd6aa68f69d8f2193dcd8",
+  "data/m2/pins.json": "e18dd6bbc0ddd105e0452be7f77edf691457bc71ddace10900de1a15bd938323",
+  "data/articles.json": "2eb5c769431450971d40e5a66f36c2a9547a7ea8af0f233b4f3a8fc95b3e2a5a",
+  "data/concordance.json": "2bb9f78f46d8bbfcdbf5b2adc00a47192f2963283a90ef4b991e55f6add14470",
+  "data/derogations.json": "e73320b5ad99196d39a34aeeba041d13ed1232c8831e4b366cc1f311f96d91c3",
+  "data/internal_refs.json": "6cd17ffe35b9f91855df241a9f6975d26115a0097d636735dbdc3a58fd857b56",
+  "data/second_reading.json": "d1f7d19216d1b95462383c923cb9c1e28aec50dfab4bf6037d0b99659dc086f6",
+  "data/second_reading_answers1.json": "f83121e7b3d5f8f90c8d3f1e5aac4974e307f92ec8dad7c902767e0dab060500",
+  "data/second_reading_answers2.json": "51aeb139e2ab332ecb5b138950999606cba64261f75d2625c15cbd2aa2bfab81",
+  "data/second_reading_answers3.json": "6f845261c29d00bf056ecf82dbe361ceb077c438f8d562c34956566e8c8dc5de",
+  "data/second_reading_answers4.json": "8408e11018dee0834f32b9d4cd7c2287a1ef44020071ed5dfd4f991d976ceb1f",
+  "data/second_reading_answers5.json": "297521c4ed9d0d9c336d54d4024c3ef6ed7ab419b24b2883c78c82cd6382dfdd",
+  "data/second_reading_key.json": "c4fc1f73835e5bc2b2bfa68e0f8466ee2cddaefab2c3fc4f1cca43e34df6252b",
+  "data/second_reading_key2.json": "74d54e0955006b3c410ff625e63b81b700601918b6258b5723fc24bcfc09257a",
+  "data/second_reading_key3.json": "911284a1c469eec252a3e17e029ce0baf02b93df188bff585752577890f8bf4b",
+  "data/second_reading_key4.json": "ad4858a45a3be73db8b05a28efe99c71251e641cfccb951dc309844a0556f0c1",
+  "data/second_reading_key5.json": "009b38a8359ac21cfc559056372c3f2cb446c5f3c21fc946ebe8a50bf20fcaf4"
+ },
+ "layout_fixes": [
+  {
+   "article": 41,
+   "where": "paragraph 1 (h)",
+   "problem": "items (i) and (ii) of sub-paragraph (h) are on one line, indented as a sub-paragraph",
+   "fix": "split at ' (ii) ' and indent both as items of (h)",
+   "old": "  (i) If a solution within the terms of sub-paragraph (e) is reached,"
+  }
+ ],
+ "text": {
+  "articles": 53,
+  "paragraphs": 134,
+  "letters": 40
+ },
+ "references": {
+  "internal_references": 41
+ },
+ "register": {
+  "modules": [
+   "Untc00",
+   "Untc01",
+   "Untc02",
+   "Untc03",
+   "Untc04",
+   "Cn00",
+   "Cn01",
+   "Cn02",
+   "Cn03"
+  ],
+  "untc_entries": 974,
+  "untc_states": 46,
+  "cn_notices": 638,
+  "cn_linked": 637,
+  "names_listed": 15,
+  "untc_out_of_order": [
+   [
+    "U0031",
+    "U0032"
+   ],
+   [
+    "U0234",
+    "U0235"
+   ],
+   [
+    "U0236",
+    "U0237"
+   ],
+   [
+    "U0238",
+    "U0239"
+   ],
+   [
+    "U0241",
+    "U0242"
+   ],
+   [
+    "U0406",
+    "U0407"
+   ],
+   [
+    "U0491",
+    "U0492"
+   ],
+   [
+    "U0965",
+    "U0966"
+   ]
+  ],
+  "cn_date_differences": [
+   [
+    "C.N.988.2016",
+    36
+   ],
+   [
+    "C.N.63.2017",
+    14
+   ],
+   [
+    "C.N.163.2017",
+    54
+   ],
+   [
+    "C.N.310.2017",
+    78
+   ],
+   [
+    "C.N.313.2017",
+    30
+   ],
+   [
+    "C.N.315.2017",
+    651
+   ],
+   [
+    "C.N.424.2017",
+    2
+   ],
+   [
+    "C.N.1.2018",
+    5
+   ],
+   [
+    "C.N.74.2018",
+    2
+   ],
+   [
+    "C.N.384.2018",
+    46
+   ],
+   [
+    "C.N.406.2019",
+    111
+   ],
+   [
+    "C.N.407.2019",
+    111
+   ],
+   [
+    "C.N.581.2019",
+    78
+   ],
+   [
+    "C.N.629.2019",
+    81
+   ],
+   [
+    "C.N.166.2020",
+    14
+   ],
+   [
+    "C.N.203.2020",
+    28
+   ],
+   [
+    "C.N.571.2020",
+    8
+   ],
+   [
+    "C.N.62.2021",
+    8
+   ],
+   [
+    "C.N.166.2021",
+    30
+   ]
+  ],
+  "citation_conflicts": [
+   {
+    "cn": "C.N.186.2022",
+    "cn_date": "2022-07-05",
+    "linked_entry": "U0140",
+    "also_cited_by": "U0141",
+    "state": "Ecuador",
+    "entry_date": "2022-08-17"
+   },
+   {
+    "cn": "C.N.145.2025",
+    "cn_date": "2025-03-20",
+    "linked_entry": "U0741",
+    "also_cited_by": "U0900",
+    "state": "Trinidad and Tobago",
+    "entry_date": "2026-04-10"
+   }
+  ],
+  "cn_not_cited_by_untc": [
+   "C.N.136.2025"
+  ],
+  "cn_date_not_stated": [
+   "C.N.179.2002",
+   "C.N.335.2026"
+  ]
+ }
+}

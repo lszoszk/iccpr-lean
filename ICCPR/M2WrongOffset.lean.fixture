@@ -1,0 +1,7 @@
+-- EXPECT_ERROR: proved that the proposition
+import M2.Theorems
+open ICCPR ICCPR.M2
+set_option maxRecDepth 100000
+
+-- Deliberately false: "provided by law" does not stand at offset 0 of 12 (3).
+theorem broken : phraseAt c12_3.textEn ("provided by law", 0) = true := by decide +kernel

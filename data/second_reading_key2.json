@@ -1,0 +1,242 @@
+{
+ "S001": {
+  "source": "C.N.",
+  "id": "C.N.63.2017",
+  "flagged": false,
+  "heldout": true
+ },
+ "S002": {
+  "source": "UNTC",
+  "id": "U0966",
+  "flagged": false,
+  "heldout": true
+ },
+ "S003": {
+  "source": "UNTC",
+  "id": "U0942",
+  "flagged": false,
+  "heldout": true
+ },
+ "S004": {
+  "source": "C.N.",
+  "id": "C.N.547.2020",
+  "flagged": false,
+  "heldout": true
+ },
+ "S005": {
+  "source": "UNTC",
+  "id": "U0302",
+  "flagged": false,
+  "heldout": true
+ },
+ "S006": {
+  "source": "UNTC",
+  "id": "U0751",
+  "flagged": false,
+  "heldout": true
+ },
+ "S007": {
+  "source": "UNTC",
+  "id": "U0069",
+  "flagged": false,
+  "heldout": true
+ },
+ "S008": {
+  "source": "C.N.",
+  "id": "C.N.397.2017",
+  "flagged": false,
+  "heldout": true
+ },
+ "S009": {
+  "source": "UNTC",
+  "id": "U0384",
+  "flagged": false,
+  "heldout": true
+ },
+ "S010": {
+  "source": "UNTC",
+  "id": "U0540",
+  "flagged": false,
+  "heldout": true
+ },
+ "S011": {
+  "source": "C.N.",
+  "id": "C.N.102.2022",
+  "flagged": false,
+  "heldout": true
+ },
+ "S012": {
+  "source": "UNTC",
+  "id": "U0807",
+  "flagged": false,
+  "heldout": true
+ },
+ "S013": {
+  "source": "C.N.",
+  "id": "C.N.41.2022",
+  "flagged": false,
+  "heldout": true
+ },
+ "S014": {
+  "source": "C.N.",
+  "id": "C.N.179.2024",
+  "flagged": false,
+  "heldout": true
+ },
+ "S015": {
+  "source": "UNTC",
+  "id": "U0666",
+  "flagged": false,
+  "heldout": true
+ },
+ "S016": {
+  "source": "UNTC",
+  "id": "U0065",
+  "flagged": false,
+  "heldout": true
+ },
+ "S017": {
+  "source": "C.N.",
+  "id": "C.N.373.2025",
+  "flagged": false,
+  "heldout": true
+ },
+ "S018": {
+  "source": "UNTC",
+  "id": "U0172",
+  "flagged": false,
+  "heldout": true
+ },
+ "S019": {
+  "source": "C.N.",
+  "id": "C.N.484.2024",
+  "flagged": false,
+  "heldout": true
+ },
+ "S020": {
+  "source": "UNTC",
+  "id": "U0166",
+  "flagged": false,
+  "heldout": true
+ },
+ "S021": {
+  "source": "C.N.",
+  "id": "C.N.74.2018",
+  "flagged": false,
+  "heldout": true
+ },
+ "S022": {
+  "source": "C.N.",
+  "id": "C.N.189.2020",
+  "flagged": false,
+  "heldout": true
+ },
+ "S023": {
+  "source": "UNTC",
+  "id": "U0021",
+  "flagged": false,
+  "heldout": true
+ },
+ "S024": {
+  "source": "C.N.",
+  "id": "C.N.214.2023",
+  "flagged": false,
+  "heldout": true
+ },
+ "S025": {
+  "source": "C.N.",
+  "id": "C.N.565.2016",
+  "flagged": false,
+  "heldout": true
+ },
+ "S026": {
+  "source": "C.N.",
+  "id": "C.N.159.2022",
+  "flagged": false,
+  "heldout": true
+ },
+ "S027": {
+  "source": "UNTC",
+  "id": "U0226",
+  "flagged": false,
+  "heldout": true
+ },
+ "S028": {
+  "source": "UNTC",
+  "id": "U0510",
+  "flagged": false,
+  "heldout": true
+ },
+ "S029": {
+  "source": "UNTC",
+  "id": "U0821",
+  "flagged": false,
+  "heldout": true
+ },
+ "S030": {
+  "source": "C.N.",
+  "id": "C.N.382.2021",
+  "flagged": false,
+  "heldout": true
+ },
+ "S031": {
+  "source": "UNTC",
+  "id": "U0645",
+  "flagged": false,
+  "heldout": true
+ },
+ "S032": {
+  "source": "C.N.",
+  "id": "C.N.166.2022",
+  "flagged": false,
+  "heldout": true
+ },
+ "S033": {
+  "source": "UNTC",
+  "id": "U0178",
+  "flagged": false,
+  "heldout": true
+ },
+ "S034": {
+  "source": "C.N.",
+  "id": "C.N.969.2016",
+  "flagged": false,
+  "heldout": true
+ },
+ "S035": {
+  "source": "UNTC",
+  "id": "U0678",
+  "flagged": false,
+  "heldout": true
+ },
+ "S036": {
+  "source": "UNTC",
+  "id": "U0193",
+  "flagged": false,
+  "heldout": true
+ },
+ "S037": {
+  "source": "C.N.",
+  "id": "C.N.11.2026",
+  "flagged": false,
+  "heldout": true
+ },
+ "S038": {
+  "source": "C.N.",
+  "id": "C.N.208.2025",
+  "flagged": false,
+  "heldout": true
+ },
+ "S039": {
+  "source": "C.N.",
+  "id": "C.N.486.2024",
+  "flagged": false,
+  "heldout": true
+ },
+ "S040": {
+  "source": "C.N.",
+  "id": "C.N.160.2020",
+  "flagged": false,
+  "heldout": true
+ }
+}

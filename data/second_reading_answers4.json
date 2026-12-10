@@ -1,0 +1,1212 @@
+[
+ {
+  "item": "V001",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V002",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V003",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V004",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V005",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V006",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V007",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V008",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V009",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V010",
+  "derogated_from": [],
+  "named_not_derogated": [],
+  "notes": "no ICCPR article named; restoration of constitutional guarantees"
+ },
+ {
+  "item": "V011",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V012",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V013",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": 1
+   },
+   {
+    "article": 17,
+    "paragraph": 1
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V014",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V015",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "V016",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V017",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V018",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V019",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "only Ecuadorian constitution articles named"
+ },
+ {
+  "item": "V020",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": 1
+   },
+   {
+    "article": 22,
+    "paragraph": 2
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V021",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "V022",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V023",
+  "derogated_from": [],
+  "named_not_derogated": [],
+  "notes": "no ICCPR article named"
+ },
+ {
+  "item": "V024",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V025",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V026",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V027",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V028",
+  "derogated_from": [
+   {
+    "article": 2,
+    "paragraph": 3
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 14,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "ECHR articles ignored"
+ },
+ {
+  "item": "V029",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V030",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V031",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V032",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V033",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V034",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V035",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "V036",
+  "derogated_from": [],
+  "named_not_derogated": [],
+  "notes": "rescission; no ICCPR article named"
+ },
+ {
+  "item": "V037",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "extension without named articles"
+ },
+ {
+  "item": "V038",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V039",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V040",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "V041",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V042",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "V043",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V044",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V045",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   }
+  ]
+ },
+ {
+  "item": "V046",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "repeal of emergency; no derogated articles named"
+ },
+ {
+  "item": "V047",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "V048",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V049",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "V050",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V051",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V052",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V053",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V054",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V055",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": 1
+   },
+   {
+    "article": 12,
+    "paragraph": 3
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": 1
+   },
+   {
+    "article": 22,
+    "paragraph": 2
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V056",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V057",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V058",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "V059",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": 3
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [],
+  "notes": "art. 9 named generally and 9(3) specifically"
+ },
+ {
+  "item": "V060",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ }
+]

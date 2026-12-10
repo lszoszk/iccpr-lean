@@ -1,0 +1,8 @@
+{
+ "corpus": "generalcomments-repo/docs/corpus.json (local checkout of the General Comments corpus)",
+ "corpus_sha256": "a97dc2229a4d751535fae9fec03369565579bcccef8ba8d24de3b3e711146212",
+ "repo_commit": "4aad28b4",
+ "doc": "ccpr-c-21-rev-1-add-11",
+ "paragraphs": 17,
+ "made": "10.12.2026"
+}

@@ -1,0 +1,2530 @@
+{
+ "schema_version": "1.0.0",
+ "generated_from": "iccpr-lean v0.1.0",
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "snapshot_date": "2026-10-06",
+ "theorems_total": 92,
+ "m1_theorems": 49,
+ "m2_theorems": 43,
+ "zero_axiom_theorems": 91,
+ "propext_theorems": 1,
+ "fixtures_total": 16,
+ "ctc_variants": [
+  {
+   "article": 27,
+   "where": "art. 27",
+   "ares": "profess and practice",
+   "ctc": "profess and practise",
+   "kind": "spelling",
+   "ctc_page": 15,
+   "ares_page": 8
+  },
+  {
+   "article": 29,
+   "where": "art. 29 (1)",
+   "ares": "by the State Parties",
+   "ctc": "by the States Parties",
+   "kind": "ares_misprint",
+   "ctc_page": 16,
+   "ares_page": 8
+  },
+  {
+   "article": 39,
+   "where": "art. 39 (2) (a)",
+   "ares": "a quorum:",
+   "ctc": "a quorum;",
+   "kind": "punctuation",
+   "ctc_page": 19,
+   "ares_page": 9
+  },
+  {
+   "article": 41,
+   "where": "art. 41 (1) (h) (ii)",
+   "ares": "oral submisions",
+   "ctc": "oral submissions",
+   "kind": "ares_misprint",
+   "ctc_page": 21,
+   "ares_page": 9
+  },
+  {
+   "article": 42,
+   "where": "art. 42 (1) (a)",
+   "ares": "States Partes concerned",
+   "ctc": "States Parties concerned",
+   "kind": "ares_misprint",
+   "ctc_page": 22,
+   "ares_page": 9
+  },
+  {
+   "article": 42,
+   "where": "art. 42 (1) (b)",
+   "ares": "of the Commission, the members",
+   "ctc": "of the Commission the members",
+   "kind": "punctuation",
+   "ctc_page": 22,
+   "ares_page": 9
+  },
+  {
+   "article": 42,
+   "where": "art. 42 (7)",
+   "ares": "communication to the States Parties concerned:",
+   "ctc": "communication to the States Parties concerned.",
+   "kind": "punctuation",
+   "ctc_page": 23,
+   "ares_page": 9
+  },
+  {
+   "article": 42,
+   "where": "art. 42 (7) (b)",
+   "ares": "the solution reached;",
+   "ctc": "the solution reached.",
+   "kind": "punctuation",
+   "ctc_page": 23,
+   "ares_page": 10
+  },
+  {
+   "article": 42,
+   "where": "art. 42 (7) (c)",
+   "ares": "made by the States Parties concerned;",
+   "ctc": "made by the States Parties concerned.",
+   "kind": "punctuation",
+   "ctc_page": 23,
+   "ares_page": 10
+  },
+  {
+   "article": 45,
+   "where": "art. 45",
+   "ares": "United Nations, through",
+   "ctc": "United Nations through",
+   "kind": "punctuation",
+   "ctc_page": 24,
+   "ares_page": 10
+  },
+  {
+   "article": 46,
+   "where": "art. 46",
+   "ares": "dealt within the present",
+   "ctc": "dealt with in the present",
+   "kind": "ares_misprint",
+   "ctc_page": 24,
+   "ares_page": 10
+  },
+  {
+   "article": 51,
+   "where": "art. 51 (1)",
+   "ares": "file it with the Secretary-General",
+   "ctc": "file it with the Secretary General",
+   "kind": "ctc_misprint",
+   "ctc_page": 26,
+   "ares_page": 10
+  },
+  {
+   "article": 51,
+   "where": "art. 51 (1)",
+   "ares": "the United Nations. Any amendment",
+   "ctc": "the United Nations Any amendment",
+   "kind": "ctc_misprint",
+   "ctc_page": 26,
+   "ares_page": 10
+  }
+ ],
+ "concordance": {
+  "english_markers": 220,
+  "languages": [
+   {
+    "code": "FR",
+    "pages": [
+     31,
+     58
+    ],
+    "markers": 220,
+    "delta": 0,
+    "note": "Exact marker-for-marker structural concordance with English CTC (220 markers in place)."
+   },
+   {
+    "code": "RU",
+    "pages": [
+     87,
+     105
+    ],
+    "markers": 220,
+    "delta": 0,
+    "note": "Exact marker-for-marker structural concordance with English CTC (220 markers in place)."
+   },
+   {
+    "code": "ES",
+    "pages": [
+     109,
+     126
+    ],
+    "markers": 220,
+    "delta": 0,
+    "note": "Exact marker-for-marker structural concordance with English CTC (220 markers in place)."
+   },
+   {
+    "code": "ZH",
+    "pages": [
+     61,
+     83
+    ],
+    "markers": 221,
+    "delta": 1,
+    "note": "Article 25 (第二十五條) opens with paragraph numeral 一 (1) and has no paragraph 2 (CTC p. 72); all other 220 markers match English in place."
+   }
+  ]
+ },
+ "clauses": [
+  {
+   "prov": "12(3)",
+   "targets": [
+    {
+     "prov": "12(1)",
+     "element": null
+    },
+    {
+     "prov": "12(2)",
+     "element": null
+    }
+   ],
+   "text_en": "The above-mentioned rights shall not be subject to any restrictions except those which are provided by law, are necessary to protect national security, public order (ordre public), public health or morals or the rights and freedoms of others, and are consistent with the other rights recognized in the present Covenant.",
+   "text_fr": "Les droits mentionnés ci-dessus ne peuvent être l'objet de restrictions que si celles-ci sont prévues par la loi, nécessaires pour protéger la sécurité nationale, l'ordre public, la santé ou la moralité publiques, ou les droits et libertés d'autrui, et compatibles avec les autres droits reconnus par le présent Pacte.",
+   "closure_en": "shall not be subject to any restrictions except those which",
+   "closure_fr": "ne peuvent être l'objet de restrictions que si",
+   "legality_en": "provided by law",
+   "legality_fr": "prévues par la loi",
+   "necessity_en": "necessary",
+   "necessity_fr": "nécessaires",
+   "democratic_en": null,
+   "democratic_fr": null,
+   "purposes": [
+    {
+     "code": "nationalSecurity",
+     "en": "national security",
+     "fr": "la sécurité nationale"
+    },
+    {
+     "code": "publicOrder",
+     "en": "public order (ordre public)",
+     "fr": "l'ordre public"
+    },
+    {
+     "code": "publicHealth",
+     "en": "public health",
+     "fr": "la santé ou la moralité publiques"
+    },
+    {
+     "code": "morals",
+     "en": "morals",
+     "fr": "la santé ou la moralité publiques"
+    },
+    {
+     "code": "rightsOfOthers",
+     "en": "the rights and freedoms of others",
+     "fr": "les droits et libertés d'autrui"
+    }
+   ],
+   "extras_en": [
+    "are consistent with the other rights recognized in the present Covenant"
+   ],
+   "extras_fr": [
+    "compatibles avec les autres droits reconnus par le présent Pacte"
+   ]
+  },
+  {
+   "prov": "14(1)",
+   "targets": [
+    {
+     "prov": "14(1)",
+     "element": "public hearing"
+    }
+   ],
+   "text_en": "All persons shall be equal before the courts and tribunals. In the determination of any criminal charge against him, or of his rights and obligations in a suit at law, everyone shall be entitled to a fair and public hearing by a competent, independent and impartial tribunal established by law. The Press and the public may be excluded from all or part of a trial for reasons of morals, public order (ordre public) or national security in a democratic society, or when the interest of the private lives of the parties so requires, or to the extent strictly necessary in the opinion of the court in special circumstances where publicity would prejudice the interests of justice; but any judgement rendered in a criminal case or in a suit at law shall be made public except where the interest of juvenile persons otherwise requires or the proceedings concern matrimonial disputes or the guardianship of children.",
+   "text_fr": "Tous sont égaux devant les tribunaux et les cours de justice. Toute personne a droit à ce que sa cause soit entendue équitablement et publiquement par un tribunal compétent, indépendant et impartial, établi par le loi, qui décidera soit du bien-fondé de toute accusation en matière pénale dirigée contre elle, soit des contestations sur ses droits et obligations de caractère civil. Le huis clos peut être prononcé pendant la totalité ou une partie du procès soit dans l'intérêt des bonnes moeurs, de l'ordre public ou de la sécurité nationale dans une société démocratique, soit lorsque l'intérêt de la vie privée des parties en cause l'exige, soit encore dans la mesure où le tribunal l'estimera absolument nécessaire, lorsqu'en raison des circonstances particulières de l'affaire la publicité nuirait aux intérêts de la justice; cependant, tout jugement rendu en matière pénale ou civile sera public, sauf si l'intérêt de mineurs exige qu'il en soit autrement ou si le procès porte sur des différends matrimoniaux ou sur la tutelle des enfants.",
+   "closure_en": null,
+   "closure_fr": null,
+   "legality_en": null,
+   "legality_fr": null,
+   "necessity_en": "strictly necessary",
+   "necessity_fr": "absolument nécessaire",
+   "democratic_en": "in a democratic society",
+   "democratic_fr": "dans une société démocratique",
+   "purposes": [
+    {
+     "code": "morals",
+     "en": "morals",
+     "fr": "bonnes moeurs"
+    },
+    {
+     "code": "publicOrder",
+     "en": "public order (ordre public)",
+     "fr": "l'ordre public"
+    },
+    {
+     "code": "nationalSecurity",
+     "en": "national security",
+     "fr": "la sécurité nationale"
+    },
+    {
+     "code": "privateLives",
+     "en": "the interest of the private lives of the parties",
+     "fr": "l'intérêt de la vie privée des parties en cause"
+    },
+    {
+     "code": "interestsOfJustice",
+     "en": "the interests of justice",
+     "fr": "aux intérêts de la justice"
+    }
+   ],
+   "extras_en": [
+    "in the opinion of the court in special circumstances"
+   ],
+   "extras_fr": [
+    "dans la mesure où le tribunal l'estimera absolument nécessaire",
+    "en raison des circonstances particulières de l'affaire"
+   ]
+  },
+  {
+   "prov": "18(3)",
+   "targets": [
+    {
+     "prov": "18(1)",
+     "element": "manifest"
+    }
+   ],
+   "text_en": "Freedom to manifest one’s religion or beliefs may be subject only to such limitations as are prescribed by law and are necessary to protect public safety, order, health, or morals or the fundamental rights and freedoms of others.",
+   "text_fr": "La liberté de manifester sa religion ou ses convictions ne peut faire l'objet que des seules restrictions prévues par la loi et qui sont nécessaires à la protection de la sécurité, de l'ordre et de la santé publique, ou de la morale ou des libertés et droits fondamentaux d'autrui.",
+   "closure_en": "may be subject only to such limitations as",
+   "closure_fr": "ne peut faire l'objet que des seules restrictions",
+   "legality_en": "prescribed by law",
+   "legality_fr": "prévues par la loi",
+   "necessity_en": "necessary",
+   "necessity_fr": "nécessaires",
+   "democratic_en": null,
+   "democratic_fr": null,
+   "purposes": [
+    {
+     "code": "publicSafety",
+     "en": "public safety",
+     "fr": "la sécurité"
+    },
+    {
+     "code": "order*",
+     "en": "order",
+     "fr": "l'ordre"
+    },
+    {
+     "code": "health*",
+     "en": "health",
+     "fr": "la santé publique"
+    },
+    {
+     "code": "morals",
+     "en": "morals",
+     "fr": "la morale"
+    },
+    {
+     "code": "rightsOfOthers",
+     "en": "the fundamental rights and freedoms of others",
+     "fr": "des libertés et droits fondamentaux d'autrui"
+    }
+   ],
+   "extras_en": [],
+   "extras_fr": []
+  },
+  {
+   "prov": "19(3)",
+   "targets": [
+    {
+     "prov": "19(2)",
+     "element": null
+    }
+   ],
+   "text_en": "The exercise of the rights provided for in paragraph 2 of this article carries with it special duties and responsibilities. It may therefore be subject to certain restrictions, but these shall only be such as are provided by law and are necessary: (a) For respect of the rights or reputations of others; (b) For the protection of national security or of public order (ordre public), or of public health or morals.",
+   "text_fr": "L'exercice des libertés prévues au paragraphe 2 du présent article comporte des devoirs spéciaux et des responsabilités spéciales. Il peut en conséquence être soumis à certaines restrictions qui doivent toutefois être expressément fixées par la loi et qui sont nécessaires : a) Au respect des droits ou de la réputation d'autrui; b) A la sauvegarde de la sécurité nationale, de l'ordre public, de la santé ou de la moralité publiques.",
+   "closure_en": "these shall only be such as",
+   "closure_fr": "qui doivent toutefois être",
+   "legality_en": "provided by law",
+   "legality_fr": "expressément fixées par la loi",
+   "necessity_en": "necessary",
+   "necessity_fr": "nécessaires",
+   "democratic_en": null,
+   "democratic_fr": null,
+   "purposes": [
+    {
+     "code": "rightsOfOthers",
+     "en": "the rights or reputations of others",
+     "fr": "des droits ou de la réputation d'autrui"
+    },
+    {
+     "code": "reputationsOfOthers",
+     "en": "reputations of others",
+     "fr": "la réputation d'autrui"
+    },
+    {
+     "code": "nationalSecurity",
+     "en": "national security",
+     "fr": "la sécurité nationale"
+    },
+    {
+     "code": "publicOrder",
+     "en": "public order (ordre public)",
+     "fr": "l'ordre public"
+    },
+    {
+     "code": "publicHealth",
+     "en": "public health",
+     "fr": "de la santé ou de la moralité publiques"
+    },
+    {
+     "code": "morals",
+     "en": "morals",
+     "fr": "de la santé ou de la moralité publiques"
+    }
+   ],
+   "extras_en": [
+    "carries with it special duties and responsibilities"
+   ],
+   "extras_fr": [
+    "comporte des devoirs spéciaux et des responsabilités spéciales"
+   ]
+  },
+  {
+   "prov": "21",
+   "targets": [
+    {
+     "prov": "21",
+     "element": null
+    }
+   ],
+   "text_en": "The right of peaceful assembly shall be recognized. No restrictions may be placed on the exercise of this right other than those imposed in conformity with the law and which are necessary in a democratic society in the interests of national security or public safety, public order (ordre public), the protection of public health or morals or the protection of the rights and freedoms of others.",
+   "text_fr": "Le droit de réunion pacifique est reconnu. L'exercice de ce droit ne peut faire l'objet que des seules restrictions imposées conformément à la loi et qui sont nécessaires dans une société démocratique, dans l'intérêt de la sécurité nationale, de la sûreté publique, de l'ordre public ou pour protéger la santé ou la moralité publiques, ou les droits et les libertés d'autrui.",
+   "closure_en": "No restrictions may be placed on the exercise of this right other than those",
+   "closure_fr": "ne peut faire l'objet que des seules restrictions",
+   "legality_en": "in conformity with the law",
+   "legality_fr": "imposées conformément à la loi",
+   "necessity_en": "necessary",
+   "necessity_fr": "nécessaires",
+   "democratic_en": "in a democratic society",
+   "democratic_fr": "dans une société démocratique",
+   "purposes": [
+    {
+     "code": "nationalSecurity",
+     "en": "national security",
+     "fr": "la sécurité nationale"
+    },
+    {
+     "code": "publicSafety",
+     "en": "public safety",
+     "fr": "la sûreté publique"
+    },
+    {
+     "code": "publicOrder",
+     "en": "public order (ordre public)",
+     "fr": "l'ordre public"
+    },
+    {
+     "code": "publicHealth",
+     "en": "public health",
+     "fr": "la santé ou la moralité publiques"
+    },
+    {
+     "code": "morals",
+     "en": "morals",
+     "fr": "la santé ou la moralité publiques"
+    },
+    {
+     "code": "rightsOfOthers",
+     "en": "the rights and freedoms of others",
+     "fr": "les droits et les libertés d'autrui"
+    }
+   ],
+   "extras_en": [],
+   "extras_fr": []
+  },
+  {
+   "prov": "22(2)",
+   "targets": [
+    {
+     "prov": "22(1)",
+     "element": null
+    }
+   ],
+   "text_en": "No restrictions may be placed on the exercise of this right other than those which are prescribed by law and which are necessary in a democratic society in the interests of national security or public safety, public order (ordre public), the protection of public health or morals or the protection of the rights and freedoms of others. This article shall not prevent the imposition of lawful restrictions on members of the armed forces and of the police in their exercise of this right.",
+   "text_fr": "L'exercice de ce droit ne peut faire l'objet que des seules restrictions prévues par la loi et qui sont nécessaires dans une société démocratique, dans l'intérêt de la sécurité nationale, de la sûreté publique, de l'ordre public, ou pour protéger la santé ou la moralité publiques ou les droits et les libertés d'autrui. Le présent article n'empêche pas de soumettre à des restrictions légales l'exercice de ce droit par les membres des forces armées et de la police.",
+   "closure_en": "No restrictions may be placed on the exercise of this right other than those",
+   "closure_fr": "ne peut faire l'objet que des seules restrictions",
+   "legality_en": "prescribed by law",
+   "legality_fr": "prévues par la loi",
+   "necessity_en": "necessary",
+   "necessity_fr": "nécessaires",
+   "democratic_en": "in a democratic society",
+   "democratic_fr": "dans une société démocratique",
+   "purposes": [
+    {
+     "code": "nationalSecurity",
+     "en": "national security",
+     "fr": "la sécurité nationale"
+    },
+    {
+     "code": "publicSafety",
+     "en": "public safety",
+     "fr": "la sûreté publique"
+    },
+    {
+     "code": "publicOrder",
+     "en": "public order (ordre public)",
+     "fr": "l'ordre public"
+    },
+    {
+     "code": "publicHealth",
+     "en": "public health",
+     "fr": "la santé ou la moralité publiques"
+    },
+    {
+     "code": "morals",
+     "en": "morals",
+     "fr": "la santé ou la moralité publiques"
+    },
+    {
+     "code": "rightsOfOthers",
+     "en": "the rights and freedoms of others",
+     "fr": "les droits et les libertés d'autrui"
+    }
+   ],
+   "extras_en": [
+    "lawful restrictions on members of the armed forces and of the police"
+   ],
+   "extras_fr": [
+    "restrictions légales l'exercice de ce droit par les membres des forces armées et de la police"
+   ]
+  }
+ ],
+ "articles_matrix": [
+  {
+   "num": 1,
+   "part": 1,
+   "title": "Self-determination",
+   "paragraphs": 3,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 2,
+   "part": 2,
+   "title": "Obligations & remedy",
+   "paragraphs": 3,
+   "subs": 3,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "element_b",
+    "inf0_p81": "element_b",
+    "inf1_p80": "element_b",
+    "inf0_p80": "element_b"
+   },
+   "register_b_entries": [
+    {
+     "prov": "2(3)",
+     "whole": false,
+     "pin": "GC29-14",
+     "named": true,
+     "what": "an effective remedy",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶14"
+     ]
+    },
+    {
+     "prov": "2",
+     "whole": false,
+     "pin": "GC29-8",
+     "named": true,
+     "what": "non-discrimination: elements or dimensions",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶8"
+     ]
+    }
+   ],
+   "derogation_events": 10
+  },
+  {
+   "num": 3,
+   "part": 2,
+   "title": "Equal rights (men & women)",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "element_b",
+    "inf0_p81": "element_b",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [
+    {
+     "prov": "3",
+     "whole": false,
+     "pin": "GC29-8",
+     "named": true,
+     "what": "non-discrimination: elements or dimensions",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶8"
+     ]
+    }
+   ],
+   "derogation_events": 1
+  },
+  {
+   "num": 4,
+   "part": 2,
+   "title": "Derogation in emergency",
+   "paragraphs": 3,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 5,
+   "part": 2,
+   "title": "No abuse / savings",
+   "paragraphs": 2,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 6,
+   "part": 3,
+   "title": "Right to life",
+   "paragraphs": 6,
+   "subs": 0,
+   "items": 0,
+   "register_a": "listed",
+   "register_b_choices": {
+    "inf1_p81": "listed_a",
+    "inf0_p81": "listed_a",
+    "inf1_p80": "listed_a",
+    "inf0_p80": "listed_a"
+   },
+   "register_b_entries": [],
+   "derogation_events": 8
+  },
+  {
+   "num": 7,
+   "part": 3,
+   "title": "Torture & ill-treatment",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "listed",
+   "register_b_choices": {
+    "inf1_p81": "listed_a",
+    "inf0_p81": "listed_a",
+    "inf1_p80": "listed_a",
+    "inf0_p80": "listed_a"
+   },
+   "register_b_entries": [],
+   "derogation_events": 11
+  },
+  {
+   "num": 8,
+   "part": 3,
+   "title": "Slavery & forced labour",
+   "paragraphs": 3,
+   "subs": 3,
+   "items": 4,
+   "register_a": "partly",
+   "register_b_choices": {
+    "inf1_p81": "partly_a",
+    "inf0_p81": "partly_a",
+    "inf1_p80": "partly_a",
+    "inf0_p80": "partly_a"
+   },
+   "register_b_entries": [],
+   "derogation_events": 13
+  },
+  {
+   "num": 9,
+   "part": 3,
+   "title": "Liberty & security",
+   "paragraphs": 5,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "element_b",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "element_b",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [
+    {
+     "prov": "9",
+     "whole": false,
+     "pin": "GC29-13b",
+     "named": false,
+     "what": "taking of hostages, abductions, unacknowledged detention",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶13(b)"
+     ]
+    },
+    {
+     "prov": "9(1)",
+     "whole": false,
+     "pin": "GC29-11",
+     "named": false,
+     "what": "arbitrary deprivations of liberty",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶11"
+     ]
+    },
+    {
+     "prov": "9(4)",
+     "whole": true,
+     "pin": "GC29-16",
+     "named": false,
+     "what": "court decision without delay on the lawfulness of detention",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶16"
+     ]
+    }
+   ],
+   "derogation_events": 584
+  },
+  {
+   "num": 10,
+   "part": 3,
+   "title": "Humane detention",
+   "paragraphs": 3,
+   "subs": 2,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "whole_b",
+    "inf0_p81": "whole_b",
+    "inf1_p80": "whole_b",
+    "inf0_p80": "whole_b"
+   },
+   "register_b_entries": [
+    {
+     "prov": "10",
+     "whole": true,
+     "pin": "GC29-13a",
+     "named": true,
+     "what": "humane treatment of persons deprived of their liberty",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶13(a)"
+     ]
+    }
+   ],
+   "derogation_events": 4
+  },
+  {
+   "num": 11,
+   "part": 3,
+   "title": "Debt imprisonment",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "listed",
+   "register_b_choices": {
+    "inf1_p81": "listed_a",
+    "inf0_p81": "listed_a",
+    "inf1_p80": "listed_a",
+    "inf0_p80": "listed_a"
+   },
+   "register_b_entries": [],
+   "derogation_events": 12
+  },
+  {
+   "num": 12,
+   "part": 3,
+   "title": "Freedom of movement",
+   "paragraphs": 4,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "element_b",
+    "inf0_p81": "element_b",
+    "inf1_p80": "element_b",
+    "inf0_p80": "element_b"
+   },
+   "register_b_entries": [
+    {
+     "prov": "12",
+     "whole": false,
+     "pin": "GC29-13d",
+     "named": true,
+     "what": "deportation or forcible transfer of population",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶13(d)"
+     ]
+    }
+   ],
+   "derogation_events": 696
+  },
+  {
+   "num": 13,
+   "part": 3,
+   "title": "Expulsion of aliens",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 11
+  },
+  {
+   "num": 14,
+   "part": 3,
+   "title": "Fair trial",
+   "paragraphs": 7,
+   "subs": 7,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "element_b",
+    "inf0_p81": "element_b",
+    "inf1_p80": "element_b",
+    "inf0_p80": "element_b"
+   },
+   "register_b_entries": [
+    {
+     "prov": "14",
+     "whole": false,
+     "pin": "GC29-15",
+     "named": true,
+     "what": "a trial that may lead to the death penalty: all of articles 14 and 15",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶15"
+     ]
+    },
+    {
+     "prov": "14(1)",
+     "whole": false,
+     "pin": "GC29-16, GC29-11",
+     "named": false,
+     "what": "only a court of law may try and convict; fundamental requirements of fair trial",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶16",
+      "CCPR/C/21/Rev.1/Add.11 ¶11"
+     ]
+    },
+    {
+     "prov": "14(2)",
+     "whole": true,
+     "pin": "GC29-16, GC29-11",
+     "named": false,
+     "what": "presumption of innocence",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶16",
+      "CCPR/C/21/Rev.1/Add.11 ¶11"
+     ]
+    },
+    {
+     "prov": "14(1)",
+     "whole": false,
+     "pin": "GC29-8",
+     "named": true,
+     "what": "non-discrimination: elements or dimensions",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶8"
+     ]
+    }
+   ],
+   "derogation_events": 36
+  },
+  {
+   "num": 15,
+   "part": 3,
+   "title": "No retroactive crimes",
+   "paragraphs": 2,
+   "subs": 0,
+   "items": 0,
+   "register_a": "listed",
+   "register_b_choices": {
+    "inf1_p81": "listed_a",
+    "inf0_p81": "listed_a",
+    "inf1_p80": "listed_a",
+    "inf0_p80": "listed_a"
+   },
+   "register_b_entries": [],
+   "derogation_events": 10
+  },
+  {
+   "num": 16,
+   "part": 3,
+   "title": "Legal personality",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "listed",
+   "register_b_choices": {
+    "inf1_p81": "listed_a",
+    "inf0_p81": "listed_a",
+    "inf1_p80": "listed_a",
+    "inf0_p80": "listed_a"
+   },
+   "register_b_entries": [],
+   "derogation_events": 10
+  },
+  {
+   "num": 17,
+   "part": 3,
+   "title": "Privacy & home",
+   "paragraphs": 2,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 579
+  },
+  {
+   "num": 18,
+   "part": 3,
+   "title": "Thought, conscience & religion",
+   "paragraphs": 4,
+   "subs": 0,
+   "items": 0,
+   "register_a": "listed",
+   "register_b_choices": {
+    "inf1_p81": "listed_a",
+    "inf0_p81": "listed_a",
+    "inf1_p80": "listed_a",
+    "inf0_p80": "listed_a"
+   },
+   "register_b_entries": [],
+   "derogation_events": 10
+  },
+  {
+   "num": 19,
+   "part": 3,
+   "title": "Opinion & expression",
+   "paragraphs": 3,
+   "subs": 2,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 72
+  },
+  {
+   "num": 20,
+   "part": 3,
+   "title": "War propaganda & hate speech",
+   "paragraphs": 2,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "element_b",
+    "inf0_p81": "element_b",
+    "inf1_p80": "element_b",
+    "inf0_p80": "element_b"
+   },
+   "register_b_entries": [
+    {
+     "prov": "20",
+     "whole": false,
+     "pin": "GC29-13e",
+     "named": true,
+     "what": "propaganda for war; advocacy of national, racial or religious hatred",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶13(e)"
+     ]
+    }
+   ],
+   "derogation_events": 2
+  },
+  {
+   "num": 21,
+   "part": 3,
+   "title": "Peaceful assembly",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 671
+  },
+  {
+   "num": 22,
+   "part": 3,
+   "title": "Freedom of association",
+   "paragraphs": 3,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 84
+  },
+  {
+   "num": 23,
+   "part": 3,
+   "title": "Family & marriage",
+   "paragraphs": 4,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "element_b",
+    "inf0_p81": "element_b",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [
+    {
+     "prov": "23(4)",
+     "whole": false,
+     "pin": "GC29-8",
+     "named": true,
+     "what": "non-discrimination: elements or dimensions",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶8"
+     ]
+    }
+   ],
+   "derogation_events": 0
+  },
+  {
+   "num": 24,
+   "part": 3,
+   "title": "Rights of the child",
+   "paragraphs": 3,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "element_b",
+    "inf0_p81": "element_b",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [
+    {
+     "prov": "24(1)",
+     "whole": false,
+     "pin": "GC29-8",
+     "named": true,
+     "what": "non-discrimination: elements or dimensions",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶8"
+     ]
+    }
+   ],
+   "derogation_events": 1
+  },
+  {
+   "num": 25,
+   "part": 3,
+   "title": "Political participation",
+   "paragraphs": 1,
+   "subs": 3,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "element_b",
+    "inf0_p81": "element_b",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [
+    {
+     "prov": "25",
+     "whole": false,
+     "pin": "GC29-8",
+     "named": true,
+     "what": "non-discrimination: elements or dimensions",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶8"
+     ]
+    }
+   ],
+   "derogation_events": 5
+  },
+  {
+   "num": 26,
+   "part": 3,
+   "title": "Equality before the law",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "element_b",
+    "inf0_p81": "element_b",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [
+    {
+     "prov": "26",
+     "whole": false,
+     "pin": "GC29-8",
+     "named": true,
+     "what": "non-discrimination: elements or dimensions",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶8"
+     ]
+    }
+   ],
+   "derogation_events": 4
+  },
+  {
+   "num": 27,
+   "part": 3,
+   "title": "Minorities",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "element_b",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "element_b",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [
+    {
+     "prov": "27",
+     "whole": false,
+     "pin": "GC29-13c",
+     "named": false,
+     "what": "protection of minorities: elements respected in all circumstances",
+     "gc29_citations": [
+      "CCPR/C/21/Rev.1/Add.11 ¶13(c)"
+     ]
+    }
+   ],
+   "derogation_events": 3
+  },
+  {
+   "num": 28,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 3,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 29,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 3,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 30,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 4,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 31,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 2,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 32,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 2,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 33,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 2,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 34,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 3,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 35,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 36,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 37,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 3,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 38,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 39,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 2,
+   "subs": 2,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 40,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 5,
+   "subs": 2,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 1
+  },
+  {
+   "num": 41,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 2,
+   "subs": 8,
+   "items": 2,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 42,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 10,
+   "subs": 6,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 43,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 44,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 45,
+   "part": 4,
+   "title": "Part 4 — procedural / institutional",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 46,
+   "part": 5,
+   "title": "Part 5 — procedural / institutional",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 47,
+   "part": 5,
+   "title": "Part 5 — procedural / institutional",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 48,
+   "part": 6,
+   "title": "Part 6 — procedural / institutional",
+   "paragraphs": 5,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 49,
+   "part": 6,
+   "title": "Part 6 — procedural / institutional",
+   "paragraphs": 2,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 50,
+   "part": 6,
+   "title": "Part 6 — procedural / institutional",
+   "paragraphs": 1,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 51,
+   "part": 6,
+   "title": "Part 6 — procedural / institutional",
+   "paragraphs": 3,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 52,
+   "part": 6,
+   "title": "Part 6 — procedural / institutional",
+   "paragraphs": 1,
+   "subs": 2,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  },
+  {
+   "num": 53,
+   "part": 6,
+   "title": "Part 6 — procedural / institutional",
+   "paragraphs": 2,
+   "subs": 0,
+   "items": 0,
+   "register_a": "unlisted",
+   "register_b_choices": {
+    "inf1_p81": "unlisted",
+    "inf0_p81": "unlisted",
+    "inf1_p80": "unlisted",
+    "inf0_p80": "unlisted"
+   },
+   "register_b_entries": [],
+   "derogation_events": 0
+  }
+ ],
+ "theorems": [
+  {
+   "name": "ICCPR.covenant_articles",
+   "milestone": "M1",
+   "file": "ICCPR/Text.lean",
+   "line": 64,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.covenant_paragraphs",
+   "milestone": "M1",
+   "file": "ICCPR/Text.lean",
+   "line": 65,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.covenant_letters",
+   "milestone": "M1",
+   "file": "ICCPR/Text.lean",
+   "line": 66,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.covenant_parts",
+   "milestone": "M1",
+   "file": "ICCPR/Text.lean",
+   "line": 68,
+   "doc": "Parts I–VI: articles 1; 2–5; 6–27; 28–45; 46–47; 48–53.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.internalRefs_count",
+   "milestone": "M1",
+   "file": "ICCPR/References.lean",
+   "line": 52,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.internalRefs_resolve",
+   "milestone": "M1",
+   "file": "ICCPR/References.lean",
+   "line": 54,
+   "doc": "Every internal cross-reference of the Covenant points to a provision that exists.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.internalRefs_sources",
+   "milestone": "M1",
+   "file": "ICCPR/References.lean",
+   "line": 61,
+   "doc": "Every place a reference occurs is a label of that list, and names a provision that exists.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.nonDerogable_eq_text",
+   "milestone": "M1",
+   "file": "ICCPR/Article4.lean",
+   "line": 21,
+   "doc": "The hand-typed list is exactly the targets the extractor reads in article 4 (2).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.nonDerogable_exist",
+   "milestone": "M1",
+   "file": "ICCPR/Article4.lean",
+   "line": 24,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.touch_examples",
+   "milestone": "M1",
+   "file": "ICCPR/Article4.lean",
+   "line": 39,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.articles_by_touch",
+   "milestone": "M1",
+   "file": "ICCPR/Article4.lean",
+   "line": 48,
+   "doc": "Of the 53 articles named as a whole: 6 are listed, 1 (article 8) partly, 46 not.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.en_marker_count",
+   "milestone": "M1c",
+   "file": "ICCPR/Concordance.lean",
+   "line": 47,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.concordance_fr_ru_es",
+   "milestone": "M1c",
+   "file": "ICCPR/Concordance.lean",
+   "line": 50,
+   "doc": "French, Russian and Spanish have the English structure, marker for marker.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.concordance_zh_art25",
+   "milestone": "M1c",
+   "file": "ICCPR/Concordance.lean",
+   "line": 55,
+   "doc": "Chinese has the English structure plus one marker: article 25 opens with paragraph number 一 (1), and no paragraph 2 follows (CTC p. 72). So the Chinese \"25 (1) (a)\" is \"25 (a)\" in the other four texts.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.Untc00.ok",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Untc00.lean",
+   "line": 212,
+   "doc": "Every named provision exists; every date is valid and within the Covenant's life.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.Untc01.ok",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Untc01.lean",
+   "line": 212,
+   "doc": "Every named provision exists; every date is valid and within the Covenant's life.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.Untc02.ok",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Untc02.lean",
+   "line": 212,
+   "doc": "Every named provision exists; every date is valid and within the Covenant's life.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.Untc03.ok",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Untc03.lean",
+   "line": 212,
+   "doc": "Every named provision exists; every date is valid and within the Covenant's life.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.Untc04.ok",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Untc04.lean",
+   "line": 186,
+   "doc": "Every named provision exists; every date is valid and within the Covenant's life.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.Cn00.ok",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Cn00.lean",
+   "line": 212,
+   "doc": "Every named provision exists; every date is valid and within the Covenant's life.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.Cn01.ok",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Cn01.lean",
+   "line": 212,
+   "doc": "Every named provision exists; every date is valid and within the Covenant's life.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.Cn02.ok",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Cn02.lean",
+   "line": 212,
+   "doc": "Every named provision exists; every date is valid and within the Covenant's life.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.Cn03.ok",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Cn03.lean",
+   "line": 50,
+   "doc": "Every named provision exists; every date is valid and within the Covenant's life.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.untc_count",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 23,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.cn_count",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 24,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.states_count",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 25,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.all_ok",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 28,
+   "doc": "Every notice passes `noticeOk` (conjunction of the shard proofs).",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "ICCPR.Register.namesListed_exact",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 33,
+   "doc": "The notices that name a provision listed in article 4 (2), or article 8 without paragraph. A name is not a derogation: see the second reading in `data/second_reading.json`.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.untc_outOfOrder",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 58,
+   "doc": "Places where the UNTC page lists a State's notifications out of date order.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.cn_linkDate_faithful",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 61,
+   "doc": "Every C.N. cited by a UNTC entry carries that entry's date (`linkDate` is the date at that key).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.cn_date_differences",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 66,
+   "doc": "C.N.s whose date (action effected / originally received) differs from the date of the UNTC entry that cites them: (C.N. key, days apart). All other linked C.N.s carry the same date.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.read_count",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 40,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.flagged_all_read",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 43,
+   "doc": "Every notice the extraction flags was read by a blind reader.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.reader_within_flagged",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 54,
+   "doc": "Two readings agree in one direction: every such notice is among those the extraction flags. This can fail: a reader who finds such a derogation in a notice the extraction does not flag breaks it. It covers the 295 notices read, not all 1612.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.cn_date_not_stated",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 71,
+   "doc": "C.N.s without a date (`date = 0`): key 1 = C.N.179.2002; key 637 = C.N.335.2026. Every other C.N. has a date (Neon, M1-RT-03).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.cn_unlinked",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 74,
+   "doc": "C.N.s that no UNTC entry cites: key 509 = C.N.136.2025.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.cn_state_agrees",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 78,
+   "doc": "The State in every C.N. header is one of the UNTC list, and for a C.N. cited by a UNTC entry it is that entry's State (the header is encoded apart from the linked entry: Neon, M1-RT-04).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.Register.untc_dateFromText",
+   "milestone": "M1",
+   "file": "ICCPR/Register/Summary.lean",
+   "line": 84,
+   "doc": "UNTC entries with no date of receipt on the page, whose date is the first date of the text: key 876 = U0876, State of Palestine. `tools/extract_derogations.py` stops on any other such entry (Neon, M1-RT-06).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.NegativeControls.no_article_54",
+   "milestone": "M1",
+   "file": "ICCPR/NegativeControls.lean",
+   "line": 14,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.NegativeControls.no_article_8_para_4",
+   "milestone": "M1",
+   "file": "ICCPR/NegativeControls.lean",
+   "line": 15,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.NegativeControls.no_41_1_i",
+   "milestone": "M1",
+   "file": "ICCPR/NegativeControls.lean",
+   "line": 17,
+   "doc": "Article 41 (1) ends at (h); \"(i)\" is an item of (h), not a sub-paragraph (layout fix in `extract_text.py`).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.NegativeControls.no_article_61_from_cpc",
+   "milestone": "M1",
+   "file": "ICCPR/NegativeControls.lean",
+   "line": 19,
+   "doc": "\"Article 615 of the CPC\" was once read as article 61; the register check rejects such a notice.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.NegativeControls.feb_29_2023_invalid",
+   "milestone": "M1",
+   "file": "ICCPR/NegativeControls.lean",
+   "line": 21,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.NegativeControls.before_entry_into_force_rejected",
+   "milestone": "M1",
+   "file": "ICCPR/NegativeControls.lean",
+   "line": 22,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.NegativeControls.article_8_3_is_derogable",
+   "milestone": "M1",
+   "file": "ICCPR/NegativeControls.lean",
+   "line": 24,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.NegativeControls.article_4_not_listed",
+   "milestone": "M1",
+   "file": "ICCPR/NegativeControls.lean",
+   "line": 25,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.NegativeControls.state_zero_rejected",
+   "milestone": "M1",
+   "file": "ICCPR/NegativeControls.lean",
+   "line": 27,
+   "doc": "A notice must carry a State of the UNTC list (0 = no match).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.NegativeControls.year_zero_invalid",
+   "milestone": "M1",
+   "file": "ICCPR/NegativeControls.lean",
+   "line": 30,
+   "doc": "Year 0 is not a date.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.NegativeControls.after_snapshot_rejected",
+   "milestone": "M1",
+   "file": "ICCPR/NegativeControls.lean",
+   "line": 32,
+   "doc": "A date after the snapshot is rejected.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.NegativeControls.wrong_offset_rejected",
+   "milestone": "M2",
+   "file": "M2/NegativeControls.lean",
+   "line": 16,
+   "doc": "The offset is checked: the right phrase at the wrong place is rejected.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.NegativeControls.absent_phrase_rejected",
+   "milestone": "M2",
+   "file": "M2/NegativeControls.lean",
+   "line": 18,
+   "doc": "A phrase that is not in the text is rejected, wherever it is put.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.NegativeControls.order_not_public_by_default",
+   "milestone": "M2",
+   "file": "M2/NegativeControls.lean",
+   "line": 21,
+   "doc": "The coding of 18 (3) is not silently read as \"public order\": with the parameter off, it stays \"order\".",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.NegativeControls.empty_phrase_rejected",
+   "milestone": "M2",
+   "file": "M2/NegativeControls.lean",
+   "line": 23,
+   "doc": "The empty phrase is rejected at any offset, and an offset past the end is rejected (Neon's M2-RT-04).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.NegativeControls.past_end_rejected",
+   "milestone": "M2",
+   "file": "M2/NegativeControls.lean",
+   "line": 26,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.NegativeControls.no_19_4",
+   "milestone": "M2",
+   "file": "M2/NegativeControls.lean",
+   "line": 28,
+   "doc": "19 (4) does not exist, so a clause target 19 (4) would fail `clauses_exist`.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.NegativeControls.art17_derogable_both",
+   "milestone": "M2",
+   "file": "M2/NegativeControls.lean",
+   "line": 30,
+   "doc": "Neither register protects article 17 (privacy) or 8 (3).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.NegativeControls.art8_3_derogable_both",
+   "milestone": "M2",
+   "file": "M2/NegativeControls.lean",
+   "line": 31,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.NegativeControls.art4_in_neither",
+   "milestone": "M2",
+   "file": "M2/NegativeControls.lean",
+   "line": 33,
+   "doc": "Article 4 itself is in neither register.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.registerB_exists",
+   "milestone": "M2",
+   "file": "M2/RegisterB.lean",
+   "line": 89,
+   "doc": "Every register (b) entry points to an existing provision.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.registerB_keeps_a",
+   "milestone": "M2",
+   "file": "M2/RegisterB.lean",
+   "line": 92,
+   "doc": "Register (b) only adds: nothing listed in article 4 (2) is lost.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.sensitivity_whole",
+   "milestone": "M2",
+   "file": "M2/RegisterB.lean",
+   "line": 96,
+   "doc": "Where the registers part: four provisions not listed under (a); under (b) 10, 9 (4) and 14 (2) are protected whole and 20 as an element (since the verdict on M2-R4-42).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.articles_by_touchB",
+   "milestone": "M2",
+   "file": "M2/RegisterB.lean",
+   "line": 103,
+   "doc": "The 53 articles named as a whole. (a): 6 listed, 1 partly, 46 not. (b): 1 more protected whole (10), 11 with a protected element (2, 3, 9, 12, 14, 20, 23, 24, 25, 26, 27), article 8 partly, 34 with nothing protected. Article 20 is an element, not whole, since the verdict on M2-R4-42 (10.12.2026).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.articles_by_touchB_choices",
+   "milestone": "M2",
+   "file": "M2/RegisterB.lean",
+   "line": 112,
+   "doc": "The same count under the other choices (Neon's M2-RT-05). Without the inferred entries, 9 and 27 lose their element (36 with nothing protected); without para. 8, 3, 23, 24, 25 and 26 do (39); without both, 41.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.sensitivity_whole_choices",
+   "milestone": "M2",
+   "file": "M2/RegisterB.lean",
+   "line": 123,
+   "doc": "Without the inferred entries, 9 (4) is protected by neither register and 14 (2) only as an element of article 14 (GC 29, para. 15); 10 stays protected whole and 20 as an element under every choice.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.registerB_named",
+   "milestone": "M2",
+   "file": "M2/RegisterB.lean",
+   "line": 130,
+   "doc": "Entries in register (b) whose article the General Comment itself names, and those the coder inferred.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.namesWholeB_exact",
+   "milestone": "M2",
+   "file": "M2/RegisterB.lean",
+   "line": 155,
+   "doc": "Exactly 5 notices name a provision that register (b) protects as a whole and register (a) does not (article 10): Türkiye (UNTC 901 and C.N. 20, 2 August 2016; C.N. 98, 8 August 2018) and the United Kingdom (UNTC 948, 17 May 1976; UNTC 949, 22 August 1984). Until the verdict on M2-R4-42 (article 20 an element) they were 8, with Ukraine (C.N. 282 and 283, 1 March 2022; C.N. 429, 17 April 2024).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.namesWholeB_choices",
+   "milestone": "M2",
+   "file": "M2/RegisterB.lean",
+   "line": 161,
+   "doc": "The 5 do not depend on the open choices: the same notices under all four (Neon's M2-RT-05).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.elementB_counts",
+   "milestone": "M2",
+   "file": "M2/RegisterB.lean",
+   "line": 178,
+   "doc": "The element level does not discriminate: 776 of the 800 notices that name any provision name one in which register (b) protects an element (articles 2, 3, 9, 12, 14, 20, 23, 24, 25, 26, 27), from 45 States. Whether a measure reached the protected element is a question of fact and law (L4), which no flag answers.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.elementB_counts_choices",
+   "milestone": "M2",
+   "file": "M2/RegisterB.lean",
+   "line": 185,
+   "doc": "The element count under the other choices: para. 8 changes nothing at the level of notices (776, 45 States); without the inferred entries, 735 notices from 43 States.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.clauses_verbatim",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 19,
+   "doc": "Every recorded phrase is a literal piece of the English or French text of its clause.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.clauses_exist",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 22,
+   "doc": "Every clause and every provision it limits exists in the Covenant.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.nationalSecurity_where",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 33,
+   "doc": "National security is a purpose in 12 (3), 14 (1), 19 (3), 21 and 22 (2), and not in 18 (3), whichever way 18 (3) is read. Matches General Comment No. 22, para. 8 (pin `GC22-8`).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.publicSafety_where",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 39,
+   "doc": "Public safety is a purpose only in 18 (3), 21 and 22 (2).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.art18_3_reading_sensitivity",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 49,
+   "doc": "Sensitivity to the reading of 18 (3). If \"public\" extends to \"order\" and \"health\", the purposes of 18 (3) are exactly those of article 21 without national security; if it does not, they are not.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.same_purposes",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 55,
+   "doc": "Articles 21 and 22 (2) name the same purposes; 19 (3) names those of 12 (3) and reputations of others (decision A5: its own purpose).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.rightsOfOthers_wording",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 65,
+   "doc": "Rights of others: only 18 (3) says \"fundamental\" (French \"fondamentaux\"). Reputations of others, its own purpose since decision A5, is named only in 19 (3) (French \"réputation\").",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.legality_groups",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 85,
+   "doc": "The legality words group the clauses differently in the two languages. English: \"provided by law\" in 12 (3) and 19 (3), \"prescribed by law\" in 18 (3) and 22 (2). French: \"prévues par la loi\" in 12 (3), 18 (3) and 22 (2), \"expressément fixées par la loi\" in 19 (3). Article 21 stands alone in both. 14 (1) has none.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.legality_en_fr_cross",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 97,
+   "doc": "So no distinction between \"provided by law\" and \"prescribed by law\" is carried by the French text: 12 (3) and 18 (3) differ in English and agree in French; 12 (3) and 19 (3) agree in English and differ in French.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.publicSafety_french",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 106,
+   "doc": "Public safety: English says \"public safety\" in 18 (3), 21 and 22 (2). French says \"la sûreté publique\" in 21 and 22 (2), but \"la sécurité\" in 18 (3): the noun French uses for \"national security\" (\"la sécurité nationale\") in every clause that names it.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.morals_wording",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 116,
+   "doc": "Morals: one English word, three French ones. \"la moralité\" with the plural \"publiques\", which covers health and morals together (so the term cites the whole phrase, `publiques_shared`), in 12 (3), 19 (3), 21, 22 (2); \"bonnes moeurs\" in 14 (1); \"la morale\" in 18 (3).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.democratic_where",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 124,
+   "doc": "\"In a democratic society\" / \"dans une société démocratique\": 14 (1), 21 and 22 (2) only, in both languages.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.exclusive_wording",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 136,
+   "doc": "Exclusive wording, searched in the whole paragraph text (not in a chosen phrase): does it contain \"only\", \"except\" or \"other than\" (English), \"seul\" or \" que \" (French)? Every English text does; every French text does except 19 (3). So 19 (3) is the one clause whose English closes the list (\"these shall only be such as\") and whose French has no word of exclusivity (\"qui doivent toutefois être expressément fixées par la loi\"). 14 (1) is true in both languages only by accident of the search: its \"except\" belongs to the sentence on judgments and its \" que \" to \"à ce que sa cause soit entendue\"; its exclusion grounds have no closing word. This is a fact about wording only. The readings chosen (A3, A4) are in `closedList` below.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.art18_3_chosen",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 153,
+   "doc": "Under reading A1, 18 (3) names the purposes of article 21 without national security (the other reading is kept in `art18_3_reading_sensitivity`).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.art18_3_languages_differ",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 160,
+   "doc": "Neon's M2-RT-01 (recommendation accepted 10.12.2026): in 18 (3) the two authentic texts qualify different nouns as public. English: \"public safety, order, health\" (\"public\" on safety only); French: \"de la sécurité, de l'ordre et de la santé publique\" (feminine singular \"publique\" on health only). A1 (`publicExtends`) is kept as a reconciliation of the two texts under VCLT article 33 (4), not as what either text says alone.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.publiques_shared",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 166,
+   "doc": "Neon's M2-RT-11 (accepted 10.12.2026): in 12 (3), 19 (3), 21 and 22 (2) the French plural \"publiques\" qualifies both \"la santé\" and \"la moralité\", so both terms cite the whole phrase.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.democratic_covers_14_1",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 175,
+   "doc": "",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.all_lists_closed",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 193,
+   "doc": "Every list of purposes is closed; only 14 (1) is closed by decision rather than by its closing words.",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.unconditional_text_agrees",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 215,
+   "doc": "None of the six encoded limitation clauses (12 (3), 14 (1), 18 (3), 19 (3), 21, 22 (2), with targets coded by hand in `data/m2/clauses_claude.json`) targets 18 (2), 18 (4) or 19 (1); of them, only 18 (3) touches 18 (1), and only its \"manifest\" element, the element the Committee leaves out. This agrees with the Committee's list. Lean does not read the text of 18 (2), 18 (4) or 19 (1), nor show that the six are all the limits in the Covenant: qualifiers inside other articles (13: \"compelling reasons of national security\"; 25: \"unreasonable restrictions\") are not encoded as clauses (Neon's M2-RT-07).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.arbitrary_eq_text",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 229,
+   "doc": "The hand list equals what the extractor found. The extractor is Python (`tools/gen_m2.py`, a regex over `data/articles.json`), and only its result is written into `M2/Data.lean`: Lean compares two lists, it does not scan the text (Neon's M2-RT-03).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.unlawful_eq_text",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 233,
+   "doc": "The extractor (Python, as above) found \"unlawful\" in 9 (5) once and in 17 (1) twice (\"unlawful interference\", \"unlawful attacks\").",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.arbitrary_and_article4",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 237,
+   "doc": "Of the four \"arbitrary\" provisions, only 6 (1) is listed in article 4 (2).",
+   "axioms": []
+  },
+  {
+   "name": "ICCPR.M2.clauses_and_article4",
+   "milestone": "M2",
+   "file": "M2/Theorems.lean",
+   "line": 241,
+   "doc": "Of the six provisions holding a limitation clause, only 18 (3) lies inside an article listed in 4 (2).",
+   "axioms": []
+  }
+ ],
+ "fixtures": [
+  {
+   "file": "ICCPR/BrokenConcordance.lean.fixture",
+   "milestone": "M1c",
+   "expect_error": "proved that the proposition",
+   "description": "Mutation of the concordance: the Chinese text read as having exactly the English structure (article 25 without 一)."
+  },
+  {
+   "file": "ICCPR/BrokenConcordanceItems.lean.fixture",
+   "milestone": "M1c",
+   "expect_error": "proved that the proposition",
+   "description": "Mutation (Neon's M1C-P3-01): the six numbered items of the French text moved to the end. Items are compared in place, so this must fail."
+  },
+  {
+   "file": "ICCPR/BrokenInternalRef.lean.fixture",
+   "milestone": "M1",
+   "expect_error": "proved that the proposition",
+   "description": "Mutation of `internalRefs_resolve`: a cross-reference to 19 (4), which does not exist."
+  },
+  {
+   "file": "ICCPR/BrokenLinkDate.lean.fixture",
+   "milestone": "M1",
+   "expect_error": "proved that the proposition",
+   "description": "Mutation of `cn_date_differences`: claims every cited C.N. carries its UNTC entry's date. 19 do not."
+  },
+  {
+   "file": "ICCPR/BrokenNonDerogable.lean.fixture",
+   "milestone": "M1",
+   "expect_error": "proved that the proposition",
+   "description": "Mutation of `nonDerogable_eq_text`: article 8 (3) added to the list of article 4 (2)."
+  },
+  {
+   "file": "ICCPR/BrokenNoticeDate.lean.fixture",
+   "milestone": "M1",
+   "expect_error": "proved that the proposition",
+   "description": "Mutation of `noticeOk`: a notice dated 29 February 2023, which did not exist."
+  },
+  {
+   "file": "ICCPR/BrokenReader.lean.fixture",
+   "milestone": "M1",
+   "expect_error": "proved that the proposition",
+   "description": "`reader_within_flagged` can fail: a reader's finding in a notice the extraction does not flag (C.N. key 1, C.N.179.2002) breaks it."
+  },
+  {
+   "file": "ICCPR/BrokenTouch.lean.fixture",
+   "milestone": "M1",
+   "expect_error": "proved that the proposition",
+   "description": "Mutation of `touch`: article 8 (3) read as non-derogable."
+  },
+  {
+   "file": "ICCPR/M2AimRemoved.lean.fixture",
+   "milestone": "M2",
+   "expect_error": "proved that the proposition",
+   "description": "Deliberately false: national security removed from 12 (3). Lean must reject this because `decide` proves it false."
+  },
+  {
+   "file": "ICCPR/M2Broken.lean.fixture",
+   "milestone": "M2",
+   "expect_error": "proved that the proposition",
+   "description": "Deliberately false: 18 (3) does NOT name national security. Lean must reject this because `decide` proves it false."
+  },
+  {
+   "file": "ICCPR/M2InferredDropped.lean.fixture",
+   "milestone": "M2",
+   "expect_error": "proved that the proposition",
+   "description": "Deliberately false: without the inferred entries, 9 (4) is no longer protected whole."
+  },
+  {
+   "file": "ICCPR/M2LegalityInverted.lean.fixture",
+   "milestone": "M2",
+   "expect_error": "proved that the proposition",
+   "description": "Deliberately false: English does not use the same legality phrase in 12 (3) and 18 (3)."
+  },
+  {
+   "file": "ICCPR/M2ReadingInverted.lean.fixture",
+   "milestone": "M2",
+   "expect_error": "proved that the proposition",
+   "description": "Deliberately false: with the parameter off, \"order\" in 18 (3) is not read as \"public order\"."
+  },
+  {
+   "file": "ICCPR/M2RegisterBInverted.lean.fixture",
+   "milestone": "M2",
+   "expect_error": "proved that the proposition",
+   "description": "Deliberately false: register (b) protects article 10 as a whole."
+  },
+  {
+   "file": "ICCPR/M2WrongOffset.lean.fixture",
+   "milestone": "M2",
+   "expect_error": "proved that the proposition",
+   "description": "Deliberately false: \"provided by law\" does not stand at offset 0 of 12 (3)."
+  },
+  {
+   "file": "ICCPR/NegativeControlBroken.lean.fixture",
+   "milestone": "M1",
+   "expect_error": "proved that the proposition",
+   "description": "Deliberately false: article 8 has three paragraphs. tools/verify_all.py requires Lean to reject this because `decide` proves the proposition false."
+  }
+ ],
+ "pins_excerpt": {
+  "GC22-3": {
+   "symbol": "CCPR/C/21/Rev.1/Add.4",
+   "para": 3,
+   "gc": "General Comment No. 22 (1993)",
+   "quote": "It does not permit any limitations whatsoever on the freedom of thought and conscience or on the freedom to have or adopt a religion or belief of one’s choice. These freedoms are protected unconditionally, as is the right of everyone to hold opinions without interference in article 19 (1)."
+  },
+  "GC22-8": {
+   "symbol": "CCPR/C/21/Rev.1/Add.4",
+   "para": 8,
+   "gc": "General Comment No. 22 (1993)",
+   "quote": "The Committee observes that paragraph 3 of article 18 is to be strictly interpreted: restrictions are not allowed on grounds not specified there, even if they would be allowed as restrictions to other rights protected in the Covenant, such as national security."
+  },
+  "GC22-8-list": {
+   "symbol": "CCPR/C/21/Rev.1/Add.4",
+   "para": 8,
+   "gc": "General Comment No. 22 (1993)",
+   "quote": "Article 18 (3) permits restrictions on the freedom to manifest religion or belief only if limitations are prescribed by law and are necessary to protect public safety, order, health or morals, or the fundamental rights and freedoms of others."
+  },
+  "GC34-9": {
+   "symbol": "CCPR/C/GC/34",
+   "para": 9,
+   "gc": "General Comment No. 34 (2011)",
+   "quote": "Paragraph 1 of article 19 requires protection of the right to hold opinions without interference. This is a right to which the Covenant permits no exception or restriction."
+  },
+  "GC29-11": {
+   "symbol": "CCPR/C/21/Rev.1/Add.11",
+   "para": 11,
+   "gc": "General Comment No. 29 (2001)",
+   "quote": "States parties may in no circumstances invoke article 4 of the Covenant as justification for acting in violation of humanitarian law or peremptory norms of international law, for instance by taking hostages, by imposing collective punishments, through arbitrary deprivations of liberty or by deviating from fundamental principles of fair trial, including the presumption of innocence."
+  },
+  "GC29-13a": {
+   "symbol": "CCPR/C/21/Rev.1/Add.11",
+   "para": 13,
+   "gc": "General Comment No. 29 (2001)",
+   "quote": "Although this right, prescribed in article 10 of the Covenant, is not separately mentioned in the list of non-derogable rights in article 4, paragraph 2, the Committee believes that here the Covenant expresses a norm of general international law not subject to derogation."
+  },
+  "GC29-13b": {
+   "symbol": "CCPR/C/21/Rev.1/Add.11",
+   "para": 13,
+   "gc": "General Comment No. 29 (2001)",
+   "quote": "The prohibitions against taking of hostages, abductions or unacknowledged detention are not subject to derogation."
+  },
+  "GC29-13c": {
+   "symbol": "CCPR/C/21/Rev.1/Add.11",
+   "para": 13,
+   "gc": "General Comment No. 29 (2001)",
+   "quote": "The Committee is of the opinion that the international protection of the rights of persons belonging to minorities includes elements that must be respected in all circumstances."
+  },
+  "GC29-13d": {
+   "symbol": "CCPR/C/21/Rev.1/Add.11",
+   "para": 13,
+   "gc": "General Comment No. 29 (2001)",
+   "quote": "The legitimate right to derogate from article 12 of the Covenant during a state of emergency can never be accepted as justifying such measures."
+  },
+  "GC29-13e": {
+   "symbol": "CCPR/C/21/Rev.1/Add.11",
+   "para": 13,
+   "gc": "General Comment No. 29 (2001)",
+   "quote": "No declaration of a state of emergency made pursuant to article 4, paragraph 1, may be invoked as justification for a State party to engage itself, contrary to article 20, in propaganda for war, or in advocacy of national, racial or religious hatred that would constitute incitement to discrimination, hostility or violence."
+  },
+  "GC29-14": {
+   "symbol": "CCPR/C/21/Rev.1/Add.11",
+   "para": 14,
+   "gc": "General Comment No. 29 (2001)",
+   "quote": "This clause is not mentioned in the list of non-derogable provisions in article 4, paragraph 2, but it constitutes a treaty obligation inherent in the Covenant as a whole."
+  },
+  "GC29-15": {
+   "symbol": "CCPR/C/21/Rev.1/Add.11",
+   "para": 15,
+   "gc": "General Comment No. 29 (2001)",
+   "quote": "The provisions of the Covenant relating to procedural safeguards may never be made subject to measures that would circumvent the protection of non-derogable rights. [...] Thus, for example, as article 6 of the Covenant is non-derogable in its entirety, any trial leading to the imposition of the death penalty during a state of emergency must conform to the provisions of the Covenant, including all the requirements of articles 14 and 15."
+  },
+  "GC29-16": {
+   "symbol": "CCPR/C/21/Rev.1/Add.11",
+   "para": 16,
+   "gc": "General Comment No. 29 (2001)",
+   "quote": "Only a court of law may try and convict a person for a criminal offence. The presumption of innocence must be respected. In order to protect non-derogable rights, the right to take proceedings before a court to enable the court to decide without delay on the lawfulness of detention, must not be diminished by a State party’s decision to derogate from the Covenant."
+  },
+  "GC22-8-coercion": {
+   "symbol": "CCPR/C/21/Rev.1/Add.4",
+   "para": 8,
+   "gc": "General Comment No. 22 (1993)",
+   "quote": "The freedom from coercion to have or to adopt a religion or belief and the liberty of the parents and guardians to ensure religious and moral education cannot be restricted."
+  },
+  "GC29-8": {
+   "symbol": "CCPR/C/21/Rev.1/Add.11",
+   "para": 8,
+   "gc": "General Comment No. 29 (2001)",
+   "quote": "Even though article 26 or the other Covenant provisions related to non-discrimination (articles 2, 3, 14, paragraph 1, 23, paragraph 4, 24, paragraph 1, and 25) have not been listed among the non-derogable provisions in article 4, paragraph 2, there are elements or dimensions of the right to non-discrimination that cannot be derogated from in any circumstances.",
+   "added": "10.12.2026, while building packet_m2: para. 8 had been left out of register (b)"
+  }
+ }
+}

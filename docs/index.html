@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>iccpr-lean — ICCPR in Lean 4 · Interactive Explorer</title>
+  <style>
+    :root {
+      --bg: #fbfbf8;
+      --surface: #ffffff;
+      --surface-soft: #f5f6f2;
+      --ink: #13293d;
+      --ink-soft: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --accent: #0f4c81;
+      --accent-soft: #eff6ff;
+      --reg-a-bg: #fff1f2;
+      --reg-a-fg: #9f1239;
+      --reg-a-bd: #fecdd3;
+      --reg-bw-bg: #fff7ed;
+      --reg-bw-fg: #9a3412;
+      --reg-bw-bd: #fed7aa;
+      --reg-be-bg: #f0fdfa;
+      --reg-be-fg: #115e59;
+      --reg-be-bd: #99f6e4;
+      --partly-bg: #eef2ff;
+      --partly-fg: #3730a3;
+      --partly-bd: #c7d2fe;
+      --ok-bg: #ecfdf5;
+      --ok-fg: #065f46;
+      --ok-bd: #a7f3d0;
+      --warn-bg: #fefce8;
+      --warn-fg: #854d0e;
+      --warn-bd: #fde047;
+      --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --radius: 10px;
+      --shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 14.5px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    header {
+      background: linear-gradient(180deg, #13293d 0%, #1a3852 100%);
+      color: #f8fafc;
+      padding: 28px 0 0;
+      border-bottom: 1px solid #0e2030;
+    }
+    .hdr-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 18px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+    }
+    .brand .sub {
+      margin: 5px 0 0;
+      color: #cbd5e1;
+      font-size: 0.94rem;
+      max-width: 680px;
+    }
+    .hdr-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .hdr-links a {
+      color: #e2e8f0;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 6px 11px;
+      border-radius: 7px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      transition: background 0.15s;
+    }
+    .hdr-links a:hover { background: rgba(255, 255, 255, 0.18); text-decoration: none; }
+
+    .metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 18px;
+    }
+    .metric-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.8rem;
+      color: #f1f5f9;
+    }
+    .metric-pill strong { color: #ffffff; font-weight: 600; }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: #34d399; display: inline-block; }
+
+    /* Nav tabs */
+    .tabs {
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    .tab-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: #cbd5e1;
+      font-family: var(--sans);
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding: 11px 16px;
+      border-radius: 8px 8px 0 0;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s;
+    }
+    .tab-btn:hover { background: rgba(255, 255, 255, 0.08); color: #ffffff; }
+    .tab-btn.active {
+      background: var(--bg);
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Main */
+    main { padding: 24px 0 60px; }
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      margin: 0 0 6px;
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .muted { color: var(--muted); }
+    .mono { font-family: var(--mono); font-size: 0.86em; overflow-wrap: anywhere; }
+
+    /* Notices / callouts */
+    .callout {
+      padding: 11px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-size: 0.86rem;
+      margin-bottom: 14px;
+    }
+    .callout.info { background: var(--accent-soft); border-color: #bfdbfe; color: #1e3a8a; }
+    .callout.warn { background: var(--warn-bg); border-color: var(--warn-bd); color: var(--warn-fg); }
+    .callout.err { background: var(--reg-a-bg); border-color: var(--reg-a-bd); color: var(--reg-a-fg); }
+
+    /* Controls */
+    .filters-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .field label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .field input, .field select {
+      width: 100%;
+      padding: 7px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: 7px;
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      color: var(--ink);
+      background: #fff;
+    }
+    .field input:focus, .field select:focus {
+      outline: 2px solid rgba(15, 76, 129, 0.25);
+      border-color: var(--accent);
+    }
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      margin-top: 8px;
+    }
+    .presets-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-right: 4px;
+    }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 5px 11px;
+      border-radius: 7px;
+      font-size: 0.81rem;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: var(--sans);
+      transition: background 0.12s, border-color 0.12s;
+    }
+    .btn:hover { background: var(--surface-soft); border-color: var(--accent); }
+    .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn.primary:hover { background: #0c3d68; }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+    .badge.reg-a { background: var(--reg-a-bg); color: var(--reg-a-fg); border-color: var(--reg-a-bd); }
+    .badge.reg-bw { background: var(--reg-bw-bg); color: var(--reg-bw-fg); border-color: var(--reg-bw-bd); }
+    .badge.reg-be { background: var(--reg-be-bg); color: var(--reg-be-fg); border-color: var(--reg-be-bd); }
+    .badge.partly { background: var(--partly-bg); color: var(--partly-fg); border-color: var(--partly-bd); }
+    .badge.neutral { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+    .badge.ok { background: var(--ok-bg); color: var(--ok-fg); border-color: var(--ok-bd); }
+    .badge.warn { background: var(--warn-bg); color: var(--warn-fg); border-color: var(--warn-bd); }
+
+    /* Derogations list */
+    .results-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin: 12px 0;
+      font-size: 0.88rem;
+    }
+    .event-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .event-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 3px 12px rgba(15, 76, 129, 0.08);
+    }
+    .event-hdr {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .event-title { font-weight: 600; color: var(--ink); font-size: 0.96rem; }
+    .event-meta { font-size: 0.82rem; color: var(--muted); }
+    .chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 6px 0; align-items: center; }
+    .prov-chip {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 6px;
+      color: var(--ink);
+    }
+    .excerpt {
+      font-family: var(--serif);
+      font-size: 0.89rem;
+      color: var(--ink-soft);
+      margin: 8px 0 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    /* Modal / drawer */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.48);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--surface);
+      border-radius: 12px;
+      max-width: 860px;
+      width: 100%;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.28);
+      overflow: hidden;
+    }
+    .modal-hdr {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      background: var(--surface-soft);
+    }
+    .modal-body {
+      padding: 18px 20px;
+      overflow-y: auto;
+    }
+    .verbatim-box {
+      font-family: var(--serif);
+      font-size: 0.93rem;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      background: #fafaf7;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      color: #1e293b;
+      margin: 10px 0 14px;
+    }
+
+    /* Article 4 Matrix */
+    .toggle-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      align-items: center;
+      margin: 10px 0 14px;
+      padding: 12px 14px;
+      background: var(--surface-soft);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .toggle-row label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .art-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .art-cell {
+      border-radius: 8px;
+      padding: 9px 10px;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: transform 0.1s, box-shadow 0.12s;
+      background: var(--surface);
+    }
+    .art-cell:hover { transform: translateY(-1px); box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08); }
+    .art-cell.st-listed_a { background: var(--reg-a-bg); border-color: var(--reg-a-bd); }
+    .art-cell.st-whole_b { background: var(--reg-bw-bg); border-color: var(--reg-bw-bd); }
+    .art-cell.st-element_b { background: var(--reg-be-bg); border-color: var(--reg-be-bd); }
+    .art-cell.st-partly_a { background: var(--partly-bg); border-color: var(--partly-bd); }
+    .art-cell.st-unlisted { background: #f8fafc; border-color: #e2e8f0; }
+    .art-cell.selected { outline: 2px solid var(--accent); outline-offset: 1px; }
+    .art-num { font-weight: 700; font-size: 0.95rem; display: flex; justify-content: space-between; }
+    .art-cnt { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); font-weight: 500; }
+    .art-name { font-size: 0.74rem; color: var(--ink-soft); margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    /* Clauses EN / FR */
+    .clause-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 10px;
+    }
+    @media (max-width: 780px) {
+      .clause-split { grid-template-columns: 1fr; }
+    }
+    .lang-box {
+      background: #fafaf7;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .lang-box .lang-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .lang-box .prose {
+      font-family: var(--serif);
+      font-size: 0.9rem;
+      line-height: 1.62;
+      color: #1e293b;
+    }
+    mark.hl-leg { background: #dbeafe; color: #1e3a8a; padding: 0 2px; border-radius: 3px; }
+    mark.hl-nec { background: #fef3c7; color: #92400e; padding: 0 2px; border-radius: 3px; }
+    mark.hl-dem { background: #ede9fe; color: #5b21b6; padding: 0 2px; border-radius: 3px; }
+
+    /* Tables */
+    .tbl-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      background: var(--surface-soft);
+      font-weight: 600;
+    }
+    tr:hover td { background: #fafaf7; }
+
+    .conc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .conc-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      background: var(--surface-soft);
+    }
+    .conc-card.zh { background: var(--warn-bg); border-color: var(--warn-bd); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px 0 36px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="hdr-top">
+        <div class="brand">
+          <h1>iccpr-lean</h1>
+          <p class="sub">
+            Formalized structure, five-language CTC concordance, bilingual limitation clauses, and Article 4 derogation register of the International Covenant on Civil and Political Rights in Lean 4 (zero Mathlib).
+          </p>
+        </div>
+        <div class="hdr-links">
+          <a href="https://github.com/lszoszk/iccpr-lean" target="_blank" rel="noopener">GitHub Repo</a>
+          <a href="https://github.com/lszoszk/mcp-unhrdb" target="_blank" rel="noopener">MCP Connector</a>
+          <a href="https://lszoszk.github.io/generalcomments/" target="_blank" rel="noopener">UNHRDB (GC 29)</a>
+          <a href="https://lszoszk.github.io/UnitedNations_recommendations/" target="_blank" rel="noopener">UHRI+ (CCPR COBs)</a>
+        </div>
+      </div>
+
+      <div class="metrics" id="metrics-strip">
+        <span class="metric-pill"><span class="dot"></span> Loading Lean 4 certificate &amp; derogations snapshot…</span>
+      </div>
+
+      <nav class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="derogations" role="tab">Derogations Register (976)</button>
+        <button class="tab-btn" data-tab="article4" role="tab">Article 4: Register (a) vs (b)</button>
+        <button class="tab-btn" data-tab="clauses" role="tab">Limitation Clauses (EN &amp; FR)</button>
+        <button class="tab-btn" data-tab="certificate" role="tab">Lean 4 Certificate &amp; CTC Concordance</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="load-error" class="callout err" style="display:none;"></div>
+
+    <!-- TAB 1: DEROGATIONS REGISTER -->
+    <section id="tab-derogations" class="panel active">
+      <div class="card">
+        <h2>ICCPR Article 4(3) Derogations Register</h2>
+        <p class="muted" style="margin:0 0 12px; font-size:0.87rem;">
+          Canonical notifications merged from 974 UNTC entries (1976–2026-10-06) and 638 UN Depositary Notification PDFs (2015–2026-10-06) across 46 States Parties, tagged with Lean-verified Register (a) and Register (b) classifications.
+        </p>
+
+        <div class="filters-grid">
+          <div class="field">
+            <label for="f-state">State Party (46)</label>
+            <select id="f-state"><option value="">All States Parties</option></select>
+          </div>
+          <div class="field">
+            <label for="f-article">ICCPR Article Named</label>
+            <select id="f-article"><option value="">Any article</option></select>
+          </div>
+          <div class="field">
+            <label for="f-register">Register (a) / (b) Flag</label>
+            <select id="f-register">
+              <option value="all">All notifications</option>
+              <option value="a">Register (a): Art. 4(2) text (15)</option>
+              <option value="b_whole">Register (b): GC 29 whole (4)</option>
+              <option value="b_element">Register (b): GC 29 element</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-ystart">Year From</label>
+            <input id="f-ystart" type="number" min="1976" max="2026" placeholder="1976" />
+          </div>
+          <div class="field">
+            <label for="f-yend">Year To</label>
+            <input id="f-yend" type="number" min="1976" max="2026" placeholder="2026" />
+          </div>
+          <div class="field">
+            <label for="f-query">Full-Text Search</label>
+            <input id="f-query" type="search" placeholder='e.g. COVID-19, "martial law", withdraws' />
+          </div>
+        </div>
+
+        <div class="presets">
+          <span class="presets-label">Quick examples:</span>
+          <button class="btn" data-preset="latvia2020">Latvia 2020–2021</button>
+          <button class="btn" data-preset="rega">Art. 4(2) Flags (15)</button>
+          <button class="btn" data-preset="regbw">GC 29 Whole — Art. 10 (4)</button>
+          <button class="btn" data-preset="poland">Poland (1982–1983)</button>
+          <button class="btn" data-preset="ukraine">Ukraine (2015–2026)</button>
+          <button class="btn" data-preset="reset">Reset filters</button>
+        </div>
+      </div>
+
+      <div id="pre2015-warning" class="callout warn" style="display:none;"></div>
+      <div class="callout info">
+        <strong>Method note:</strong> <em>Provisions named</em> records articles named in a Covenant context (precision 1.000, recall 0.982 on reading 5 held out for rules v2). <strong>Naming an article is not proof of derogation</strong> — notices also name articles to withdraw or exclude them. Click any notice to read the verbatim C.N./UNTC text.
+      </div>
+
+      <div class="results-bar">
+        <div id="derog-count" style="font-weight:600;"></div>
+        <div id="derog-links" style="font-size:0.83rem;"></div>
+      </div>
+
+      <div id="derog-list"></div>
+      <div class="pagination" id="derog-pager"></div>
+    </section>
+
+    <!-- TAB 2: ARTICLE 4 MATRIX -->
+    <section id="tab-article4" class="panel">
+      <div class="card">
+        <h2>Article 4 Non-Derogability: Register (a) vs Register (b)</h2>
+        <p class="muted" style="margin:0 0 8px; font-size:0.87rem;">
+          Compare <strong>Register (a)</strong> (the text of ICCPR art. 4(2): arts. 6, 7, 8(1)–(2), 11, 15, 16, 18) with <strong>Register (b)</strong> (Human Rights Committee General Comment No. 29, paras. 8, 11, 13–16). Toggle the two open coding choices below — counts match Lean's <span class="mono">M2/RegisterB.lean:articles_by_touchB_choices</span> exactly.
+        </p>
+
+        <div class="toggle-row">
+          <label><input type="checkbox" id="opt-inferred" checked /> Include inferred GC 29 entries (B1–B6: arts. 9, 14(1)–(2), 27)</label>
+          <label><input type="checkbox" id="opt-para8" checked /> Include GC 29 ¶8 non-discrimination (B7: arts. 2, 3, 14(1), 23(4), 24(1), 25, 26)</label>
+        </div>
+
+        <div class="chips" id="matrix-counts"></div>
+        <div class="art-grid" id="art-grid"></div>
+      </div>
+
+      <div class="card" id="art-detail" style="display:none;"></div>
+    </section>
+
+    <!-- TAB 3: LIMITATION CLAUSES -->
+    <section id="tab-clauses" class="panel">
+      <div class="card">
+        <h2>Limitation Clauses in English &amp; French (Certified True Copy)</h2>
+        <p class="muted" style="margin:0 0 10px; font-size:0.87rem;">
+          All six express limitation clauses (12(3), 14(1), 18(3), 19(3), 21, 22(2)) encoded verbatim with character offsets checked by the Lean 4 kernel (<span class="mono">M2/Theorems.lean:clauses_verbatim</span>). Highlight legend:
+          <mark class="hl-leg">legality</mark> · <mark class="hl-nec">necessity</mark> · <mark class="hl-dem">democratic society</mark>.
+        </p>
+        <div class="toggle-row">
+          <label><input type="checkbox" id="opt-art183" checked /> Read Art. 18(3) bare "order" &amp; "health" as "public order" &amp; "public health" (chosen A1 / VCLT Art. 33(4) reconciliation)</label>
+          <span class="badge warn" id="art183-note"></span>
+        </div>
+        <div class="tbl-wrap" id="clauses-table"></div>
+      </div>
+
+      <div id="clauses-cards"></div>
+    </section>
+
+    <!-- TAB 4: LEAN 4 CERTIFICATE & CONCORDANCE -->
+    <section id="tab-certificate" class="panel">
+      <div class="card">
+        <h2>Five-Language Structural Concordance (Certified True Copy)</h2>
+        <p class="muted" style="margin:0 0 6px; font-size:0.87rem;">
+          Blind structural readings of all five authentic texts in the 1967 Certified True Copy (<span class="mono">ICCPR/Concordance.lean</span>). French, Russian and Spanish match English across all <strong>220 markers in place</strong> (parts, articles, paragraphs, sub-paragraphs, items). Chinese has <strong>221 markers</strong>: Article 25 (<span class="mono">第二十五條</span>) opens with paragraph numeral <span class="mono">一</span> (1) and has no paragraph 2 (CTC p. 72).
+        </p>
+        <div class="conc-grid" id="conc-grid"></div>
+      </div>
+
+      <div class="card">
+        <h2>English Certified True Copy vs A/RES/2200(XXI) — 13 Logged Variants</h2>
+        <p class="muted" style="margin:0 0 10px; font-size:0.87rem;">
+          Base text is the CTC (deposited under art. 53). The A/RES/2200(XXI) print differs in exactly 13 places (all verified visually on 300-dpi CTC scans). Two CTC misprints in art. 51(1) are kept as printed.
+        </p>
+        <div class="tbl-wrap" id="ctc-table"></div>
+      </div>
+
+      <div class="card">
+        <h2>All 92 Kernel-Verified Lean 4 Theorems</h2>
+        <div class="filters-grid" style="grid-template-columns: 180px 1fr; margin-bottom: 10px;">
+          <div class="field">
+            <label for="f-thm-ms">Milestone</label>
+            <select id="f-thm-ms">
+              <option value="all">All (92)</option>
+              <option value="M1">M1 — Skeleton, refs, Art. 4, register (46)</option>
+              <option value="M1c">M1c — 5-language concordance (3)</option>
+              <option value="M2">M2 — Clauses &amp; Register (b) (43)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-thm-q">Filter theorems</label>
+            <input id="f-thm-q" type="search" placeholder="Search theorem name, file, or description…" />
+          </div>
+        </div>
+        <div class="tbl-wrap" id="theorems-table"></div>
+      </div>
+
+      <div class="card">
+        <h2>16 Negative-Control Mutation Fixtures</h2>
+        <p class="muted" style="margin:0 0 10px; font-size:0.87rem;">
+          Every <span class="mono">ICCPR/*.lean.fixture</span> states a deliberately false claim that Lean 4.23.0 must reject with exactly one error matching its <span class="mono">-- EXPECT_ERROR:</span> directive (enforced in CI).
+        </p>
+        <div class="tbl-wrap" id="fixtures-table"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <strong>iccpr-lean</strong> v0.1.0 · Łukasz Szoszkiewicz (Adam Mickiewicz University, Poznań) · Apache-2.0 · Built with Lean 4.23.0 (zero Mathlib) · Dual-model verification (Claude ↔ Gemini).
+      Primary UN treaty texts, General Comments, UNTC records and Depositary Notifications remain UN public documents.
+    </div>
+  </footer>
+
+  <!-- Verbatim Notification Modal -->
+  <div class="modal-backdrop" id="modal-bg" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="modal-hdr">
+        <div>
+          <h2 id="m-title" style="margin:0; font-family:var(--serif); font-size:1.15rem;"></h2>
+          <div id="m-sub" class="muted" style="font-size:0.83rem; margin-top:3px;"></div>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn" id="m-copy">Copy citation</button>
+          <button class="btn primary" id="m-close">Close</button>
+        </div>
+      </div>
+      <div class="modal-body" id="m-body"></div>
+    </div>
+  </div>
+
+  <script>
+    const REPO_URL = 'https://github.com/lszoszk/iccpr-lean/blob/main/';
+    const PAGE_SIZE = 25;
+    let DEROG = null;
+    let SUMMARY = null;
+    let currentPage = 1;
+    let selectedArt = 4;
+
+    const $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+
+    async function fetchGzipJson(url) {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status} fetching ${url}`);
+      if (typeof DecompressionStream === 'undefined') {
+        throw new Error('This browser lacks DecompressionStream("gzip"). Please use Safari 16.4+, Chrome 80+, or Firefox 113+.');
+      }
+      const ds = new DecompressionStream('gzip');
+      const stream = res.body.pipeThrough(ds);
+      const text = await new Response(stream).text();
+      return JSON.parse(text);
+    }
+
+    // Tab switching
+    function setTab(tab) {
+      document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b.dataset.tab === tab));
+      document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('active', p.id === `tab-${tab}`));
+      history.replaceState(null, '', `#${tab}`);
+    }
+    document.querySelectorAll('.tab-btn').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.tab)));
+
+    // Modal handling
+    const closeModal = () => $('modal-bg').classList.remove('open');
+    $('m-close').addEventListener('click', closeModal);
+    $('modal-bg').addEventListener('click', (e) => { if (e.target === $('modal-bg')) closeModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+    function openEventModal(ev) {
+      const sym = ev.cn_symbol ? `${ev.cn_symbol}.TREATIES-IV.4` : `UNTC ${ev.untc_id}`;
+      $('m-title').textContent = `${sym} — ${ev.state}`;
+      const dateTxt = ev.date
+        ? (ev.untc_date && ev.untc_date !== ev.date ? `${ev.date} (UNTC: ${ev.untc_date}, Δ ${ev.date_diff_days}d)` : ev.date)
+        : `C.N. undated (UNTC: ${ev.untc_date || '—'})`;
+      $('m-sub').textContent = `${dateTxt}${ev.action ? ` · ${ev.action}` : ''}${ev.untc_id && ev.cn_symbol ? ` · linked UNTC ${ev.untc_id}` : ''}`;
+
+      const citation = ev.cn_symbol
+        ? `UN Depositary Notification ${ev.cn_symbol}.TREATIES-IV.4 (${ev.state}, ${ev.date || ev.untc_date || 'undated'})`
+        : `UNTC Chapter IV.4, ICCPR Art. 4(3) notification (${ev.state}, ${ev.untc_date || 'undated'}, entry ${ev.untc_id})`;
+
+      $('m-copy').onclick = async () => {
+        try { await navigator.clipboard.writeText(citation); $('m-copy').textContent = 'Copied!'; setTimeout(() => { $('m-copy').textContent = 'Copy citation'; }, 1400); }
+        catch { window.prompt('Copy citation:', citation); }
+      };
+
+      const badges = [];
+      if (ev.register_a.status === 'listed' || ev.register_a.status === 'partly') {
+        badges.push(`<span class="badge reg-a">Register (a) [Art. 4(2)]: ${esc(ev.register_a.status)} — ${esc(ev.register_a.matched.join(', '))}</span>`);
+      }
+      if (ev.register_b.whole_b.length) {
+        badges.push(`<span class="badge reg-bw">Register (b) [GC 29 whole]: ${esc(ev.register_b.whole_b.join(', '))}</span>`);
+      }
+      if (ev.register_b.element_b.length) {
+        badges.push(`<span class="badge reg-be">Register (b) [GC 29 element]: ${esc(ev.register_b.element_b.join(', '))}</span>`);
+      }
+
+      let html = '';
+      html += `<div class="chips">${badges.join('') || '<span class="badge neutral">Unlisted in Registers (a) &amp; (b)</span>'}</div>`;
+      if (ev.register_b.pins && ev.register_b.pins.length) {
+        html += `<div class="muted" style="font-size:0.82rem; margin-bottom:8px;">GC 29 pins: <span class="mono">${esc(ev.register_b.pins.join('; '))}</span> · <a href="https://lszoszk.github.io/generalcomments/" target="_blank" rel="noopener">Open GC 29 in UNHRDB ↗</a></div>`;
+      }
+      html += `<div style="margin:8px 0;"><strong>Provisions named:</strong> ${ev.provisions.length ? ev.provisions.map((p) => `<span class="prov-chip">Art. ${esc(p)}</span>`).join(' ') : '<span class="muted">(none extracted)</span>'}</div>`;
+      if (ev.notes && ev.notes.length) {
+        html += `<div class="callout warn" style="margin:10px 0;">${ev.notes.map((n) => `<div>• ${esc(n)}</div>`).join('')}</div>`;
+      }
+      if (ev.cn_sha256) {
+        html += `<div class="muted mono" style="font-size:0.78rem; margin-bottom:8px;">Source PDF: ${esc(ev.cn_file)} · SHA-256: ${esc(ev.cn_sha256)}</div>`;
+      }
+      html += `<h3 style="margin-top:12px;">Verbatim text (${esc(ev.cn_symbol || ev.untc_id)})</h3>`;
+      html += `<div class="verbatim-box">${esc(ev.text || '(empty)')}</div>`;
+      if (ev.untc_text && ev.untc_text !== ev.text) {
+        html += `<h3>Linked UNTC entry (${esc(ev.untc_id)})</h3>`;
+        html += `<div class="verbatim-box">${esc(ev.untc_text)}</div>`;
+      }
+      html += `<div class="muted" style="font-size:0.82rem;">Cross-check Human Rights Committee Concluding Observations for <strong>${esc(ev.state)}</strong> in <a href="https://lszoszk.github.io/UnitedNations_recommendations/" target="_blank" rel="noopener">UHRI+ Dashboard ↗</a> (filter: Body = CCPR, Year ≥ ${ev.year || 2006}).</div>`;
+      $('m-body').innerHTML = html;
+      $('modal-bg').classList.add('open');
+    }
+
+    // TAB 1: Derogations rendering
+    function parseTerms(q) {
+      const out = [];
+      const rx = /"([^"]+)"|(\S+)/g;
+      let m;
+      while ((m = rx.exec(q)) !== null) {
+        const t = (m[1] || m[2] || '').trim().toLowerCase();
+        if (t) out.push(t);
+      }
+      return out;
+    }
+
+    function renderDerogations() {
+      if (!DEROG) return;
+      const st = $('f-state').value;
+      const art = $('f-article').value ? Number($('f-article').value) : null;
+      const reg = $('f-register').value;
+      const y1 = $('f-ystart').value ? Number($('f-ystart').value) : null;
+      const y2 = $('f-yend').value ? Number($('f-yend').value) : null;
+      const terms = parseTerms($('f-query').value);
+
+      let hits = DEROG.events;
+      if (st) hits = hits.filter((e) => e.state === st);
+      if (art !== null) hits = hits.filter((e) => e.articles.includes(art));
+      if (y1 !== null) hits = hits.filter((e) => e.year !== null && e.year >= y1);
+      if (y2 !== null) hits = hits.filter((e) => e.year !== null && e.year <= y2);
+      if (reg === 'a') hits = hits.filter((e) => e.register_a.status === 'listed' || e.register_a.status === 'partly');
+      else if (reg === 'b_whole') hits = hits.filter((e) => e.register_b.whole_b.length > 0);
+      else if (reg === 'b_element') hits = hits.filter((e) => e.register_b.element_b.length > 0);
+      if (terms.length) {
+        hits = hits.filter((e) => {
+          const hay = `${e.id}\n${e.untc_id || ''}\n${e.state}\n${e.text || ''}\n${e.untc_text || ''}`.toLowerCase();
+          return terms.every((t) => hay.includes(t));
+        });
+      }
+
+      // Coverage warning
+      const touchesPre = y1 === null || y1 < 2015;
+      const usesArt = art !== null || reg !== 'all';
+      if (usesArt && touchesPre) {
+        $('pre2015-warning').style.display = 'block';
+        $('pre2015-warning').innerHTML = `<strong>Pre-2015 coverage note:</strong> Full C.N. PDFs cover 2015–2026 (${DEROG.counts.cn_events} notices). Pre-2015 relies on UNTC summaries, of which ${DEROG.counts.pre_2015_without_provisions}/${DEROG.counts.pre_2015_events} omit article numbers — article/register filters may miss older notifications.`;
+      } else {
+        $('pre2015-warning').style.display = 'none';
+      }
+
+      const total = hits.length;
+      const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+      if (currentPage > totalPages) currentPage = totalPages;
+      const slice = hits.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+
+      $('derog-count').textContent = `${total.toLocaleString('en-US')} notification${total === 1 ? '' : 's'} matched (showing ${slice.length}, page ${currentPage} of ${totalPages})`;
+      $('derog-links').innerHTML = st
+        ? `<a href="https://lszoszk.github.io/UnitedNations_recommendations/" target="_blank" rel="noopener">Check CCPR Concluding Observations for ${esc(st)} in UHRI+ ↗</a>`
+        : `<span class="mono muted">Snapshot ${esc(DEROG.snapshot_date)} · sha256 ${esc(DEROG.source_sha256.slice(0, 12))}…</span>`;
+
+      if (!slice.length) {
+        let extra = '';
+        if (st) {
+          const s = DEROG.states.find((x) => x.state === st);
+          if (s) extra = ` (${esc(st)} has ${s.events} notification${s.events === 1 ? '' : 's'} overall, ${s.min_year}–${s.max_year}, none matching these filters.)`;
+        }
+        $('derog-list').innerHTML = `<div class="card muted">No notifications matched these filters.${extra}</div>`;
+        $('derog-pager').innerHTML = '';
+        return;
+      }
+
+      $('derog-list').innerHTML = slice.map((ev, idx) => {
+        const idLabel = ev.cn_symbol
+          ? `${esc(ev.cn_symbol)}${ev.untc_id ? ` <span class="muted" style="font-weight:400;">(UNTC ${esc(ev.untc_id)})</span>` : ' <span class="badge warn">C.N. only</span>'}`
+          : `UNTC ${esc(ev.untc_id)} <span class="badge neutral">UNTC summary</span>`;
+        const dStr = ev.date
+          ? `${esc(ev.date)}${ev.date_diff_days ? ` <span class="badge warn">Δ ${ev.date_diff_days}d vs UNTC</span>` : ''}`
+          : `<span class="badge warn">C.N. undated</span> · UNTC ${esc(ev.untc_date || '—')}`;
+        const regBadges = [];
+        if (ev.register_a.status === 'listed' || ev.register_a.status === 'partly') {
+          regBadges.push(`<span class="badge reg-a">Reg(a): ${esc(ev.register_a.matched.join(', '))}</span>`);
+        }
+        if (ev.register_b.whole_b.length) {
+          regBadges.push(`<span class="badge reg-bw">Reg(b) whole: ${esc(ev.register_b.whole_b.join(', '))}</span>`);
+        } else if (ev.register_b.element_b.length) {
+          regBadges.push(`<span class="badge reg-be">Reg(b) element: ${esc(ev.register_b.element_b.slice(0, 5).join(', '))}${ev.register_b.element_b.length > 5 ? '…' : ''}</span>`);
+        }
+        const provChips = ev.provisions.length
+          ? ev.provisions.map((p) => `<span class="prov-chip">${esc(p)}</span>`).join('')
+          : `<span class="muted" style="font-size:0.78rem;">(no articles extracted)</span>`;
+        const excerpt = (ev.text || '').replace(/\s+/g, ' ').slice(0, 260);
+        return `
+          <div class="event-card" data-idx="${idx}">
+            <div class="event-hdr">
+              <div class="event-title"><span class="mono">${idLabel}</span> · ${esc(ev.state)}</div>
+              <div class="event-meta">${dStr}</div>
+            </div>
+            <div class="chips">${provChips} ${regBadges.join('')}</div>
+            <p class="excerpt">${esc(excerpt)}${(ev.text || '').length > 260 ? '…' : ''}</p>
+          </div>`;
+      }).join('');
+
+      document.querySelectorAll('.event-card').forEach((el) => {
+        el.addEventListener('click', () => openEventModal(slice[Number(el.dataset.idx)]));
+      });
+
+      $('derog-pager').innerHTML = totalPages > 1 ? `
+        <button class="btn" id="pg-prev" ${currentPage <= 1 ? 'disabled' : ''}>← Previous</button>
+        <span class="muted">Page ${currentPage} of ${totalPages}</span>
+        <button class="btn" id="pg-next" ${currentPage >= totalPages ? 'disabled' : ''}>Next →</button>
+      ` : '';
+      if ($('pg-prev')) $('pg-prev').onclick = () => { currentPage -= 1; renderDerogations(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+      if ($('pg-next')) $('pg-next').onclick = () => { currentPage += 1; renderDerogations(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+    }
+
+    // TAB 2: Article 4 Matrix
+    function renderMatrix() {
+      if (!SUMMARY) return;
+      const inf = $('opt-inferred').checked ? '1' : '0';
+      const p8 = $('opt-para8').checked ? '1' : '0';
+      const key = `inf${inf}_p8${p8}`;
+      const counts = { listed_a: 0, whole_b: 0, element_b: 0, partly_a: 0, unlisted: 0 };
+      SUMMARY.articles_matrix.forEach((a) => { counts[a.register_b_choices[key]] += 1; });
+
+      $('matrix-counts').innerHTML = `
+        <span class="badge reg-a">Listed in Art. 4(2) [Reg a]: ${counts.listed_a}</span>
+        <span class="badge partly">Partly listed (Art. 8): ${counts.partly_a}</span>
+        <span class="badge reg-bw">GC 29 whole [Reg b]: ${counts.whole_b}</span>
+        <span class="badge reg-be">GC 29 element [Reg b]: ${counts.element_b}</span>
+        <span class="badge neutral">Unlisted in both: ${counts.unlisted}</span>
+      `;
+
+      $('art-grid').innerHTML = SUMMARY.articles_matrix.map((a) => {
+        const st = a.register_b_choices[key];
+        return `
+          <div class="art-cell st-${st} ${selectedArt === a.num ? 'selected' : ''}" data-art="${a.num}">
+            <div class="art-num"><span>Art. ${a.num}</span><span class="art-cnt">${a.derogation_events ? `${a.derogation_events}n` : ''}</span></div>
+            <div class="art-name" title="${esc(a.title)}">${esc(a.title)}</div>
+          </div>`;
+      }).join('');
+
+      document.querySelectorAll('.art-cell').forEach((el) => {
+        el.addEventListener('click', () => {
+          selectedArt = Number(el.dataset.art);
+          renderMatrix();
+          renderArticleDetail(selectedArt, key);
+        });
+      });
+      renderArticleDetail(selectedArt, key);
+    }
+
+    function renderArticleDetail(num, key) {
+      const a = SUMMARY.articles_matrix.find((x) => x.num === num);
+      if (!a) return;
+      const st = a.register_b_choices[key];
+      const labels = {
+        listed_a: '<span class="badge reg-a">Listed in Art. 4(2) (Register a)</span>',
+        partly_a: '<span class="badge partly">Partly listed (8(1)–(2) listed; 8(3) unlisted)</span>',
+        whole_b: '<span class="badge reg-bw">Protected whole under GC 29 (Register b)</span>',
+        element_b: '<span class="badge reg-be">Protected element under GC 29 (Register b)</span>',
+        unlisted: '<span class="badge neutral">Unlisted in both registers</span>',
+      };
+      let html = `
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+          <div>
+            <h2 style="margin:0;">Article ${a.num} — ${esc(a.title)}</h2>
+            <div class="muted" style="font-size:0.84rem; margin-top:3px;">Part ${a.part} · ${a.paragraphs} paragraph(s), ${a.subs} sub-paragraph(s), ${a.items} item(s) · Named in <strong>${a.derogation_events}</strong> canonical derogation notification(s)</div>
+          </div>
+          <div style="display:flex; gap:8px; align-items:center;">
+            ${labels[st]}
+            ${a.derogation_events ? `<button class="btn primary" id="jump-art-derog">View ${a.derogation_events} notifications →</button>` : ''}
+          </div>
+        </div>`;
+      if (a.register_b_entries.length) {
+        html += `<div style="margin-top:12px;"><h3>General Comment No. 29 entries (M2/RegisterB.lean)</h3><table><thead><tr><th>Provision</th><th>Scope</th><th>Source in GC 29</th><th>Named vs Inferred</th><th>Description</th></tr></thead><tbody>`;
+        for (const e of a.register_b_entries) {
+          html += `<tr>
+            <td class="mono">Art. ${esc(e.prov)}</td>
+            <td>${e.whole ? '<span class="badge reg-bw">whole</span>' : '<span class="badge reg-be">element</span>'}</td>
+            <td class="mono">${esc(e.gc29_citations.join(', '))}</td>
+            <td>${e.named ? '<span class="badge ok">named in GC 29</span>' : '<span class="badge warn">inferred (B1–B6)</span>'}</td>
+            <td>${esc(e.what)}</td>
+          </tr>`;
+        }
+        html += `</tbody></table></div>`;
+      }
+      $('art-detail').innerHTML = html;
+      $('art-detail').style.display = 'block';
+      if ($('jump-art-derog')) {
+        $('jump-art-derog').onclick = () => {
+          $('f-state').value = '';
+          $('f-article').value = String(a.num);
+          $('f-register').value = 'all';
+          $('f-ystart').value = '';
+          $('f-yend').value = '';
+          $('f-query').value = '';
+          currentPage = 1;
+          renderDerogations();
+          setTab('derogations');
+        };
+      }
+    }
+
+    // TAB 3: Limitation Clauses EN & FR
+    function highlightProse(text, spans) {
+      let html = esc(text);
+      for (const [phrase, cls] of spans) {
+        if (!phrase) continue;
+        const ep = esc(phrase);
+        html = html.replace(ep, `<mark class="${cls}">${ep}</mark>`);
+      }
+      return html;
+    }
+
+    function renderClauses() {
+      if (!SUMMARY) return;
+      const readPublic = $('opt-art183').checked;
+      $('art183-note').textContent = readPublic
+        ? '18(3): "order*" → publicOrder, "health*" → publicHealth (matches FR "la santé publique")'
+        : '18(3) literal EN: "order*" ≠ publicOrder, "health*" ≠ publicHealth (EN/FR asymmetry)';
+
+      const aimLabel = (code) => {
+        if (code === 'order*') return readPublic ? 'publicOrder (from bare "order")' : 'orderBare (literal)';
+        if (code === 'health*') return readPublic ? 'publicHealth (from bare "health")' : 'healthBare (literal)';
+        return code;
+      };
+
+      let tbl = `<table><thead><tr><th>Clause</th><th>Limits</th><th>Legality (EN)</th><th>Legality (FR)</th><th>Democratic society?</th><th>National security?</th><th>Public safety?</th><th>Closed list?</th></tr></thead><tbody>`;
+      for (const c of SUMMARY.clauses) {
+        const codes = c.purposes.map((p) => p.code);
+        const hasNS = codes.includes('nationalSecurity');
+        const hasPS = codes.includes('publicSafety');
+        tbl += `<tr>
+          <td class="mono" style="font-weight:600;">Art. ${esc(c.prov)}</td>
+          <td class="mono">${c.targets.map((t) => esc(t.prov) + (t.element ? ` (${esc(t.element)})` : '')).join(', ')}</td>
+          <td>${esc(c.legality_en || '—')}</td>
+          <td>${esc(c.legality_fr || '—')}</td>
+          <td>${c.democratic_en ? '<span class="badge ok">Yes</span>' : '<span class="badge neutral">No</span>'}</td>
+          <td>${hasNS ? '<span class="badge ok">Yes</span>' : '<span class="badge reg-a">No</span>'}</td>
+          <td>${hasPS ? '<span class="badge ok">Yes</span>' : '<span class="badge neutral">No</span>'}</td>
+          <td>${c.closure_en ? '<span class="badge ok">Text</span>' : '<span class="badge warn">Decision (A3)</span>'}</td>
+        </tr>`;
+      }
+      tbl += `</tbody></table>`;
+      $('clauses-table').innerHTML = tbl;
+
+      $('clauses-cards').innerHTML = SUMMARY.clauses.map((c) => {
+        const enHtml = highlightProse(c.text_en, [[c.legality_en, 'hl-leg'], [c.necessity_en, 'hl-nec'], [c.democratic_en, 'hl-dem']]);
+        const frHtml = highlightProse(c.text_fr, [[c.legality_fr, 'hl-leg'], [c.necessity_fr, 'hl-nec'], [c.democratic_fr, 'hl-dem']]);
+        const aims = c.purposes.map((p) => `<span class="badge ${p.code.endsWith('*') ? 'warn' : 'neutral'}">${esc(aimLabel(p.code))}: “${esc(p.en)}” / «${esc(p.fr)}»</span>`).join(' ');
+        return `
+          <div class="card">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; align-items:baseline;">
+              <h2 style="margin:0;">Article ${esc(c.prov)}</h2>
+              <div class="muted mono" style="font-size:0.8rem;">Limits: ${c.targets.map((t) => `Art. ${esc(t.prov)}${t.element ? ` [${esc(t.element)}]` : ''}`).join(', ')}</div>
+            </div>
+            <div class="chips" style="margin-top:8px;">${aims}</div>
+            <div class="clause-split">
+              <div class="lang-box">
+                <div class="lang-tag">English (Certified True Copy)</div>
+                <div class="prose">${enHtml}</div>
+              </div>
+              <div class="lang-box">
+                <div class="lang-tag">French (Certified True Copy)</div>
+                <div class="prose">${frHtml}</div>
+              </div>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    // TAB 4: Certificate & Concordance
+    function renderCertificate() {
+      if (!SUMMARY) return;
+      const c = SUMMARY.concordance;
+      const cards = [
+        `<div class="conc-card"><div style="font-weight:700;">EN (Reference)</div><div class="mono" style="margin:4px 0;">220 markers · CTC pp. 3–27</div><div class="muted" style="font-size:0.82rem;">6 parts, 53 articles, 115 numbered paragraphs, 40 sub-paragraphs, 6 items.</div></div>`,
+        ...c.languages.map((l) => `
+          <div class="conc-card ${l.code === 'ZH' ? 'zh' : ''}">
+            <div style="font-weight:700;">${esc(l.code)} ${l.delta === 0 ? '<span class="badge ok">220 = EN</span>' : '<span class="badge warn">221 (+1)</span>'}</div>
+            <div class="mono" style="margin:4px 0;">CTC pp. ${l.pages[0]}–${l.pages[1]}</div>
+            <div style="font-size:0.82rem; color:var(--ink-soft);">${esc(l.note)}</div>
+          </div>`),
+      ];
+      $('conc-grid').innerHTML = cards.join('');
+
+      $('ctc-table').innerHTML = `<table><thead><tr><th>#</th><th>Provision</th><th>A/RES/2200(XXI) print</th><th>Certified True Copy (base)</th><th>Kind</th><th>CTC p. / A/RES p.</th></tr></thead><tbody>` +
+        SUMMARY.ctc_variants.map((v, i) => `<tr>
+          <td class="mono">${i + 1}</td>
+          <td class="mono">${esc(v.where)}</td>
+          <td class="mono" style="color:#9f1239;">${esc(v.ares)}</td>
+          <td class="mono" style="color:#065f46;">${esc(v.ctc)}</td>
+          <td><span class="badge ${v.kind === 'ctc_misprint' ? 'warn' : 'neutral'}">${esc(v.kind)}</span></td>
+          <td class="mono">p. ${v.ctc_page} / p. ${v.ares_page}</td>
+        </tr>`).join('') + `</tbody></table>`;
+
+      $('fixtures-table').innerHTML = `<table><thead><tr><th>Fixture</th><th>Milestone</th><th>Deliberate Falsification</th><th>Expected Lean Error</th></tr></thead><tbody>` +
+        SUMMARY.fixtures.map((f) => `<tr>
+          <td class="mono"><a href="${REPO_URL}${esc(f.file)}" target="_blank" rel="noopener">${esc(f.file)}</a></td>
+          <td><span class="badge neutral">${esc(f.milestone)}</span></td>
+          <td>${esc(f.description)}</td>
+          <td class="mono muted">${esc(f.expect_error)}</td>
+        </tr>`).join('') + `</tbody></table>`;
+
+      renderTheoremsTable();
+    }
+
+    function renderTheoremsTable() {
+      const ms = $('f-thm-ms').value;
+      const q = $('f-thm-q').value.trim().toLowerCase();
+      let rows = SUMMARY.theorems;
+      if (ms !== 'all') rows = rows.filter((t) => t.milestone === ms);
+      if (q) rows = rows.filter((t) => `${t.name} ${t.file} ${t.doc}`.toLowerCase().includes(q));
+
+      $('theorems-table').innerHTML = `<div class="muted" style="font-size:0.82rem; margin-bottom:6px;">Showing ${rows.length} of ${SUMMARY.theorems_total} audited theorems.</div>` +
+        `<table><thead><tr><th>Theorem</th><th>Milestone</th><th>Axioms</th><th>Source</th><th>What Lean proves</th></tr></thead><tbody>` +
+        rows.map((t) => `<tr>
+          <td class="mono" style="font-weight:600;">${esc(t.name)}</td>
+          <td><span class="badge neutral">${esc(t.milestone)}</span></td>
+          <td>${t.axioms.length ? `<span class="badge warn">${esc(t.axioms.join(', '))}</span>` : `<span class="badge ok">0 axioms</span>`}</td>
+          <td class="mono"><a href="${REPO_URL}${esc(t.file)}#L${t.line}" target="_blank" rel="noopener">${esc(t.file)}:${t.line}</a></td>
+          <td style="font-size:0.83rem;">${esc(t.doc || '—')}</td>
+        </tr>`).join('') + `</tbody></table>`;
+    }
+
+    async function init() {
+      try {
+        const [derog, summary] = await Promise.all([
+          fetchGzipJson('data/iccpr_derogations.json.gz'),
+          fetch('data/formal_summary.json').then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status} loading formal_summary.json`); return r.json(); }),
+        ]);
+        DEROG = derog;
+        SUMMARY = summary;
+
+        // Metrics header
+        $('metrics-strip').innerHTML = `
+          <span class="metric-pill"><span class="dot"></span> <strong>${esc(summary.lean_toolchain.replace('leanprover/lean4:', 'Lean '))}</strong> · 0 Mathlib</span>
+          <span class="metric-pill"><strong>${summary.theorems_total}</strong> theorems (${summary.zero_axiom_theorems} zero-axiom, ${summary.propext_theorems} propext)</span>
+          <span class="metric-pill"><strong>${summary.fixtures_total}</strong> mutation fixtures</span>
+          <span class="metric-pill"><strong>${derog.counts.canonical_events}</strong> notifications · <strong>${derog.counts.states}</strong> States (${derog.counts.min_year}–${esc(derog.snapshot_date)})</span>
+          <span class="metric-pill"><strong>5</strong> authentic CTC texts</span>
+        `;
+
+        // Populate State & Article dropdowns
+        const stSel = $('f-state');
+        for (const s of derog.states) {
+          const opt = document.createElement('option');
+          opt.value = s.state;
+          opt.textContent = `${s.state} (${s.events})`;
+          stSel.appendChild(opt);
+        }
+        const artSel = $('f-article');
+        for (const a of summary.articles_matrix) {
+          const opt = document.createElement('option');
+          opt.value = String(a.num);
+          opt.textContent = `Art. ${a.num} — ${a.title}${a.derogation_events ? ` (${a.derogation_events})` : ''}`;
+          artSel.appendChild(opt);
+        }
+
+        // Bind filter events
+        ['f-state', 'f-article', 'f-register', 'f-ystart', 'f-yend', 'f-query'].forEach((id) => {
+          $(id).addEventListener(id === 'f-query' ? 'input' : 'change', () => { currentPage = 1; renderDerogations(); });
+        });
+        document.querySelectorAll('[data-preset]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            $('f-state').value = ''; $('f-article').value = ''; $('f-register').value = 'all';
+            $('f-ystart').value = ''; $('f-yend').value = ''; $('f-query').value = '';
+            const p = btn.dataset.preset;
+            if (p === 'latvia2020') { $('f-state').value = 'Latvia'; $('f-ystart').value = '2020'; $('f-yend').value = '2021'; }
+            else if (p === 'rega') { $('f-register').value = 'a'; }
+            else if (p === 'regbw') { $('f-register').value = 'b_whole'; }
+            else if (p === 'poland') { $('f-state').value = 'Poland'; }
+            else if (p === 'ukraine') { $('f-state').value = 'Ukraine'; $('f-ystart').value = '2015'; }
+            currentPage = 1;
+            renderDerogations();
+          });
+        });
+
+        $('opt-inferred').addEventListener('change', renderMatrix);
+        $('opt-para8').addEventListener('change', renderMatrix);
+        $('opt-art183').addEventListener('change', renderClauses);
+        $('f-thm-ms').addEventListener('change', renderTheoremsTable);
+        $('f-thm-q').addEventListener('input', renderTheoremsTable);
+
+        renderDerogations();
+        renderMatrix();
+        renderClauses();
+        renderCertificate();
+
+        const h = location.hash.replace('#', '');
+        if (['derogations', 'article4', 'clauses', 'certificate'].includes(h)) setTab(h);
+      } catch (err) {
+        $('load-error').style.display = 'block';
+        const isFile = location.protocol === 'file:';
+        $('load-error').innerHTML = `<strong>Could not load explorer data:</strong> ${esc(err.message)}` +
+          (isFile ? `<br/><br/>Safari blocks <span class="mono">fetch()</span> on <span class="mono">file://</span> URLs. Serve <span class="mono">docs/</span> locally with:<br/><span class="mono">python3 -m http.server 8787 --directory docs</span> and open <a href="http://127.0.0.1:8787/">http://127.0.0.1:8787/</a>.` : '');
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

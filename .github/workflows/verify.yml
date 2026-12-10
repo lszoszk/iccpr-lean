@@ -1,0 +1,47 @@
+name: Verify Lean 4 Proofs & Provenance
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install elan and pinned Lean toolchain
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
+
+      - name: Cache .lake build artifacts
+        uses: actions/cache@v4
+        with:
+          path: .lake/build
+          key: lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'ICCPR/**', 'M2/**', 'ICCPR.lean', 'M2.lean') }}
+          restore-keys: |
+            lake-${{ runner.os }}-
+
+      - name: Build Lean 4 libraries (ICCPR + M2)
+        run: lake build
+
+      - name: Run full verification gate (M2 regen, static scan, 92 axioms, 16 fixtures, committed SHA-256)
+        run: python3 tools/verify_all.py --without-gate
+
+      - name: Verify web explorer data matches committed data/derogations.json
+        run: |
+          python3 - << 'EOF'
+          import gzip, hashlib, json, pathlib
+          src_sha = hashlib.sha256(pathlib.Path("data/derogations.json").read_bytes()).hexdigest()
+          web = json.loads(gzip.decompress(pathlib.Path("docs/data/iccpr_derogations.json.gz").read_bytes()))
+          assert web["source_sha256"] == src_sha, f"Web data stale: {web['source_sha256']} != {src_sha}"
+          summary = json.loads(pathlib.Path("docs/data/formal_summary.json").read_text(encoding="utf-8"))
+          assert summary["theorems_total"] == 92
+          assert summary["fixtures_total"] == 16
+          print("OK: docs/data/ matches committed data/derogations.json and formal metrics.")
+          EOF

@@ -1,0 +1,9 @@
+-- EXPECT_ERROR: proved that the proposition
+import ICCPR.Register.Summary
+open ICCPR ICCPR.Register
+set_option maxRecDepth 100000
+
+-- `reader_within_flagged` can fail: a reader's finding in a notice the extraction does not flag (C.N. key 1,
+-- C.N.179.2002) breaks it.
+theorem broken : ((Source.cn, 1) :: readerDerogatesListed).all (fun x =>
+    (((untcAll ++ cnAll).filter namesListed).map (fun n => (n.source, n.key))).contains x) = true := by decide +kernel

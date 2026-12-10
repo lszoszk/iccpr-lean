@@ -1,0 +1,6 @@
+-- EXPECT_ERROR: proved that the proposition
+import M2.RegisterB
+open ICCPR ICCPR.M2
+
+-- Deliberately false: register (b) protects article 10 as a whole.
+theorem broken : touchB ⟨10, none, none⟩ = .unlisted := by decide

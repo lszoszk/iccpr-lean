@@ -1,0 +1,8 @@
+-- EXPECT_ERROR: proved that the proposition
+import M2.Theorems
+open ICCPR ICCPR.M2
+
+-- Deliberately false: 18 (3) does NOT name national security. Lean must reject this because `decide` proves it false.
+theorem broken : withPurpose true .nationalSecurity =
+    [⟨12, some 3, none⟩, ⟨14, some 1, none⟩, ⟨18, some 3, none⟩, ⟨19, some 3, none⟩, ⟨21, none, none⟩, ⟨22, some 2, none⟩] := by
+  decide

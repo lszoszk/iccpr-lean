@@ -1,0 +1,7 @@
+-- EXPECT_ERROR: proved that the proposition
+import ICCPR.References
+open ICCPR
+
+-- Mutation of `internalRefs_resolve`: a cross-reference to 19 (4), which does not exist.
+theorem broken : ((("19(3)", ⟨19, some 4, none⟩) :: internalRefs).all (fun r => provExists covenant r.2)) = true := by
+  decide

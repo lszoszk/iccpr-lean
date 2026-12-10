@@ -1,0 +1,1888 @@
+{
+ "R001": {
+  "source": "C.N.",
+  "id": "C.N.65.2022",
+  "provisions": [
+   [
+    3,
+    0
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    11,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    19,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    25,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R002": {
+  "source": "UNTC",
+  "id": "U0251",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R003": {
+  "source": "C.N.",
+  "id": "C.N.618.2019",
+  "provisions": [
+   [
+    6,
+    0
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    17,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R004": {
+  "source": "UNTC",
+  "id": "U0403",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R005": {
+  "source": "C.N.",
+  "id": "C.N.429.2024",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R006": {
+  "source": "UNTC",
+  "id": "U0231",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    19,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R007": {
+  "source": "UNTC",
+  "id": "U0887",
+  "provisions": [
+   [
+    6,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R008": {
+  "source": "UNTC",
+  "id": "U0889",
+  "provisions": [],
+  "flagged": false,
+  "truncated": false
+ },
+ "R009": {
+  "source": "C.N.",
+  "id": "C.N.142.2021",
+  "provisions": [
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    29,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R010": {
+  "source": "C.N.",
+  "id": "C.N.142.2024",
+  "provisions": [
+   [
+    3,
+    0
+   ],
+   [
+    8,
+    3
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    16,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    19,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    27,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R011": {
+  "source": "UNTC",
+  "id": "U0009",
+  "provisions": [],
+  "flagged": false,
+  "truncated": false
+ },
+ "R012": {
+  "source": "C.N.",
+  "id": "C.N.327.2020",
+  "provisions": [
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    29,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R013": {
+  "source": "UNTC",
+  "id": "U0358",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R014": {
+  "source": "UNTC",
+  "id": "U0675",
+  "provisions": [],
+  "flagged": false,
+  "truncated": false
+ },
+ "R015": {
+  "source": "UNTC",
+  "id": "U0367",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R016": {
+  "source": "UNTC",
+  "id": "U0438",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R017": {
+  "source": "C.N.",
+  "id": "C.N.194.2020",
+  "provisions": [
+   [
+    6,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    12,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R018": {
+  "source": "C.N.",
+  "id": "C.N.384.2020",
+  "provisions": [
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    29,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R019": {
+  "source": "UNTC",
+  "id": "U0860",
+  "provisions": [
+   [
+    12,
+    1
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R020": {
+  "source": "C.N.",
+  "id": "C.N.64.2022",
+  "provisions": [
+   [
+    8,
+    0
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    11,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    19,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    26,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R021": {
+  "source": "UNTC",
+  "id": "U0541",
+  "provisions": [],
+  "flagged": false,
+  "truncated": false
+ },
+ "R022": {
+  "source": "UNTC",
+  "id": "U0266",
+  "provisions": [
+   [
+    5,
+    0
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    33,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R023": {
+  "source": "C.N.",
+  "id": "C.N.146.2020",
+  "provisions": [
+   [
+    6,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    11,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    16,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R024": {
+  "source": "UNTC",
+  "id": "U0080",
+  "provisions": [],
+  "flagged": false,
+  "truncated": false
+ },
+ "R025": {
+  "source": "UNTC",
+  "id": "U0420",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R026": {
+  "source": "C.N.",
+  "id": "C.N.402.2017",
+  "provisions": [
+   [
+    5,
+    0
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    33,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R027": {
+  "source": "UNTC",
+  "id": "U0373",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R028": {
+  "source": "C.N.",
+  "id": "C.N.120.2023",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R029": {
+  "source": "C.N.",
+  "id": "C.N.62.2026",
+  "provisions": [
+   [
+    5,
+    0
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    33,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R030": {
+  "source": "UNTC",
+  "id": "U0333",
+  "provisions": [
+   [
+    6,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R031": {
+  "source": "C.N.",
+  "id": "C.N.183.2026",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R032": {
+  "source": "C.N.",
+  "id": "C.N.136.2025",
+  "provisions": [
+   [
+    6,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    19,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R033": {
+  "source": "C.N.",
+  "id": "C.N.397.2025",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R034": {
+  "source": "UNTC",
+  "id": "U0883",
+  "provisions": [
+   [
+    6,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    12,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R035": {
+  "source": "C.N.",
+  "id": "C.N.63.2021",
+  "provisions": [
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    29,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R036": {
+  "source": "C.N.",
+  "id": "C.N.469.2023",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R037": {
+  "source": "UNTC",
+  "id": "U0417",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R038": {
+  "source": "C.N.",
+  "id": "C.N.180.2019",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R039": {
+  "source": "C.N.",
+  "id": "C.N.414.2022",
+  "provisions": [
+   [
+    12,
+    2
+   ],
+   [
+    13,
+    2
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    24,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R040": {
+  "source": "C.N.",
+  "id": "C.N.465.2023",
+  "provisions": [
+   [
+    1,
+    0
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    19,
+    26
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    45,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R041": {
+  "source": "UNTC",
+  "id": "U0129",
+  "provisions": [],
+  "flagged": false,
+  "truncated": false
+ },
+ "R042": {
+  "source": "UNTC",
+  "id": "U0971",
+  "provisions": [
+   [
+    9,
+    1
+   ],
+   [
+    11,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R043": {
+  "source": "C.N.",
+  "id": "C.N.485.2024",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R044": {
+  "source": "C.N.",
+  "id": "C.N.87.2019",
+  "provisions": [
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    11,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    16,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R045": {
+  "source": "C.N.",
+  "id": "C.N.985.2016",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R046": {
+  "source": "C.N.",
+  "id": "C.N.49.2023",
+  "provisions": [
+   [
+    8,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R047": {
+  "source": "C.N.",
+  "id": "C.N.126.2022",
+  "provisions": [
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    24,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R048": {
+  "source": "C.N.",
+  "id": "C.N.262.2022",
+  "provisions": [
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    24,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R049": {
+  "source": "C.N.",
+  "id": "C.N.238.2023",
+  "provisions": [
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R050": {
+  "source": "C.N.",
+  "id": "C.N.96.2022",
+  "provisions": [
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    24,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R051": {
+  "source": "UNTC",
+  "id": "U0330",
+  "provisions": [
+   [
+    6,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    1
+   ],
+   [
+    11,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    16,
+    0
+   ],
+   [
+    18,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R052": {
+  "source": "C.N.",
+  "id": "C.N.392.2023",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R053": {
+  "source": "C.N.",
+  "id": "C.N.290.2017",
+  "provisions": [
+   [
+    5,
+    0
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    33,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R054": {
+  "source": "C.N.",
+  "id": "C.N.243.2020",
+  "provisions": [
+   [
+    12,
+    0
+   ],
+   [
+    18,
+    3
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R055": {
+  "source": "UNTC",
+  "id": "U0954",
+  "provisions": [
+   [
+    7,
+    0
+   ],
+   [
+    9,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R056": {
+  "source": "C.N.",
+  "id": "C.N.151.2021",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R057": {
+  "source": "UNTC",
+  "id": "U0590",
+  "provisions": [],
+  "flagged": false,
+  "truncated": false
+ },
+ "R058": {
+  "source": "C.N.",
+  "id": "C.N.279.2020",
+  "provisions": [
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    29,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R059": {
+  "source": "C.N.",
+  "id": "C.N.58.2023",
+  "provisions": [
+   [
+    8,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R060": {
+  "source": "UNTC",
+  "id": "U0962",
+  "provisions": [
+   [
+    9,
+    1
+   ],
+   [
+    11,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R061": {
+  "source": "C.N.",
+  "id": "C.N.114.2025",
+  "provisions": [
+   [
+    12,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R062": {
+  "source": "C.N.",
+  "id": "C.N.88.2019",
+  "provisions": [
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    11,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    16,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R063": {
+  "source": "UNTC",
+  "id": "U0299",
+  "provisions": [],
+  "flagged": false,
+  "truncated": false
+ },
+ "R064": {
+  "source": "C.N.",
+  "id": "C.N.263.2022",
+  "provisions": [
+   [
+    7,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    24,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R065": {
+  "source": "UNTC",
+  "id": "U0388",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R066": {
+  "source": "UNTC",
+  "id": "U0375",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R067": {
+  "source": "UNTC",
+  "id": "U0885",
+  "provisions": [
+   [
+    6,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    19,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": true,
+  "truncated": false
+ },
+ "R068": {
+  "source": "C.N.",
+  "id": "C.N.324.2018",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R069": {
+  "source": "UNTC",
+  "id": "U0593",
+  "provisions": [],
+  "flagged": false,
+  "truncated": false
+ },
+ "R070": {
+  "source": "C.N.",
+  "id": "C.N.135.2024",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R071": {
+  "source": "UNTC",
+  "id": "U0901",
+  "provisions": [
+   [
+    2,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R072": {
+  "source": "C.N.",
+  "id": "C.N.303.2024",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R073": {
+  "source": "UNTC",
+  "id": "U0472",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R074": {
+  "source": "UNTC",
+  "id": "U0436",
+  "provisions": [
+   [
+    9,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  "flagged": false,
+  "truncated": false
+ },
+ "R075": {
+  "source": "UNTC",
+  "id": "U0684",
+  "provisions": [],
+  "flagged": false,
+  "truncated": false
+ }
+}

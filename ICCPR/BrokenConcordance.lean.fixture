@@ -1,0 +1,8 @@
+-- EXPECT_ERROR: proved that the proposition
+import ICCPR.Concordance
+open ICCPR
+
+set_option maxRecDepth 100000
+
+-- Mutation of the concordance: the Chinese text read as having exactly the English structure (article 25 without 一).
+theorem broken : zhMarkers = enMarkers := by decide

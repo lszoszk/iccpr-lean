@@ -1,0 +1,6 @@
+-- EXPECT_ERROR: proved that the proposition
+import ICCPR.Article4
+open ICCPR
+
+-- Mutation of `touch`: article 8 (3) read as non-derogable.
+theorem broken : touch ⟨8, some 3, none⟩ = .nonDerogable := by decide

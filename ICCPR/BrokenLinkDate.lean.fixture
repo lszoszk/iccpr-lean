@@ -1,0 +1,7 @@
+-- EXPECT_ERROR: proved that the proposition
+import ICCPR.Register.Summary
+open ICCPR ICCPR.Register
+set_option maxRecDepth 100000
+
+-- Mutation of `cn_date_differences`: claims every cited C.N. carries its UNTC entry's date. 19 do not.
+theorem broken : cnAll.all (fun c => c.link.isNone || c.date == 0 || c.date == c.linkDate) = true := by decide +kernel

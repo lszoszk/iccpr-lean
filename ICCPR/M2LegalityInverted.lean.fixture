@@ -1,0 +1,6 @@
+-- EXPECT_ERROR: proved that the proposition
+import M2.Theorems
+open ICCPR ICCPR.M2
+
+-- Deliberately false: English does not use the same legality phrase in 12 (3) and 18 (3).
+theorem broken : (c12_3.legalityEn.map (·.1) == c18_3.legalityEn.map (·.1)) = true := by decide

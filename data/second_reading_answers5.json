@@ -1,0 +1,1209 @@
+[
+ {
+  "item": "X001",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "derogation withdrawn, articles unspecified"
+ },
+ {
+  "item": "X002",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X003",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": 1
+   },
+   {
+    "article": 12,
+    "paragraph": 3
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": 1
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X004",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X005",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [],
+  "notes": "UNTC abridged; arts 17,12,21,9 suspended"
+ },
+ {
+  "item": "X006",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "derogation stated generally; 12 and 21 named as impacted"
+ },
+ {
+  "item": "X007",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X008",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X009",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X010",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X011",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X012",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X013",
+  "derogated_from": [],
+  "named_not_derogated": [],
+  "notes": "no ICCPR article named"
+ },
+ {
+  "item": "X014",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X015",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X016",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X017",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X018",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X019",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X020",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "no articles derogated named"
+ },
+ {
+  "item": "X021",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 14,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X022",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X023",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X024",
+  "derogated_from": [],
+  "named_not_derogated": [],
+  "notes": "no ICCPR article named (articles not indicated)"
+ },
+ {
+  "item": "X025",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X026",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X027",
+  "derogated_from": [
+   {
+    "article": 2,
+    "paragraph": 3
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 10,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 13,
+    "paragraph": null
+   },
+   {
+    "article": 14,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   },
+   {
+    "article": 25,
+    "paragraph": null
+   },
+   {
+    "article": 26,
+    "paragraph": null
+   },
+   {
+    "article": 27,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   }
+  ],
+  "notes": "'Articles 2/3' read as art 2 para 3; 'may involve derogation'"
+ },
+ {
+  "item": "X028",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X029",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X030",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X031",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X032",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X033",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X034",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X035",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X036",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "'restricted'"
+ },
+ {
+  "item": "X037",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [],
+  "notes": "UNTC abridged"
+ },
+ {
+  "item": "X038",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "termination; all provisions again fully executed"
+ },
+ {
+  "item": "X039",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X040",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X041",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X042",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X043",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X044",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X045",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X046",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X047",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X048",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": 1
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [],
+  "notes": "art 17 re correspondence only"
+ },
+ {
+  "item": "X049",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X050",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X051",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X052",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X053",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X054",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X055",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X056",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X057",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "no derogated articles named"
+ },
+ {
+  "item": "X058",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "item": "X059",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [],
+  "notes": "UNTC abridged"
+ },
+ {
+  "item": "X060",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": ""
+ }
+]

@@ -1,0 +1,248 @@
+[
+ {
+  "where": "4(2)",
+  "target": "6",
+  "phrase": "articles 6, 7, 8 (paragraphs 1 and 2), 11, 15, 16 and 18",
+  "kind": "article"
+ },
+ {
+  "where": "4(2)",
+  "target": "7",
+  "phrase": "articles 6, 7, 8 (paragraphs 1 and 2), 11, 15, 16 and 18",
+  "kind": "article"
+ },
+ {
+  "where": "4(2)",
+  "target": "8(1)",
+  "phrase": "articles 6, 7, 8 (paragraphs 1 and 2), 11, 15, 16 and 18",
+  "kind": "article-list"
+ },
+ {
+  "where": "4(2)",
+  "target": "8(2)",
+  "phrase": "articles 6, 7, 8 (paragraphs 1 and 2), 11, 15, 16 and 18",
+  "kind": "article-list"
+ },
+ {
+  "where": "4(2)",
+  "target": "11",
+  "phrase": "articles 6, 7, 8 (paragraphs 1 and 2), 11, 15, 16 and 18",
+  "kind": "article"
+ },
+ {
+  "where": "4(2)",
+  "target": "15",
+  "phrase": "articles 6, 7, 8 (paragraphs 1 and 2), 11, 15, 16 and 18",
+  "kind": "article"
+ },
+ {
+  "where": "4(2)",
+  "target": "16",
+  "phrase": "articles 6, 7, 8 (paragraphs 1 and 2), 11, 15, 16 and 18",
+  "kind": "article"
+ },
+ {
+  "where": "4(2)",
+  "target": "18",
+  "phrase": "articles 6, 7, 8 (paragraphs 1 and 2), 11, 15, 16 and 18",
+  "kind": "article"
+ },
+ {
+  "where": "8(3)(b)",
+  "target": "8(3)(a)",
+  "phrase": "Paragraph 3 (a)",
+  "kind": "paragraph-letter"
+ },
+ {
+  "where": "8(3)(c)(i)",
+  "target": "8(3)(b)",
+  "phrase": "sub-paragraph (b)",
+  "kind": "sub-paragraph"
+ },
+ {
+  "where": "19(3)",
+  "target": "19(2)",
+  "phrase": "paragraph 2 of this article",
+  "kind": "paragraph-of-this-article"
+ },
+ {
+  "where": "25",
+  "target": "2",
+  "phrase": "article 2",
+  "kind": "article"
+ },
+ {
+  "where": "29(1)",
+  "target": "28",
+  "phrase": "article 28",
+  "kind": "article"
+ },
+ {
+  "where": "30(2)",
+  "target": "34",
+  "phrase": "article 34",
+  "kind": "article"
+ },
+ {
+  "where": "32(1)",
+  "target": "30(4)",
+  "phrase": "article 30, paragraph 4",
+  "kind": "article-paragraph"
+ },
+ {
+  "where": "34(1)",
+  "target": "33",
+  "phrase": "article 33",
+  "kind": "article"
+ },
+ {
+  "where": "34(1)",
+  "target": "29",
+  "phrase": "article 29",
+  "kind": "article"
+ },
+ {
+  "where": "34(3)",
+  "target": "33",
+  "phrase": "article 33",
+  "kind": "article"
+ },
+ {
+  "where": "40(5)",
+  "target": "40(4)",
+  "phrase": "paragraph 4 of this article",
+  "kind": "paragraph-of-this-article"
+ },
+ {
+  "where": "41(1)(e)",
+  "target": "41(1)(c)",
+  "phrase": "sub-paragraph (c)",
+  "kind": "sub-paragraph"
+ },
+ {
+  "where": "41(1)(f)",
+  "target": "41(1)(b)",
+  "phrase": "sub-paragraph (b)",
+  "kind": "sub-paragraph"
+ },
+ {
+  "where": "41(1)(g)",
+  "target": "41(1)(b)",
+  "phrase": "sub-paragraph (b)",
+  "kind": "sub-paragraph"
+ },
+ {
+  "where": "41(1)(h)",
+  "target": "41(1)(b)",
+  "phrase": "sub-paragraph (b)",
+  "kind": "sub-paragraph"
+ },
+ {
+  "where": "41(1)(h)(i)",
+  "target": "41(1)(e)",
+  "phrase": "sub-paragraph (e)",
+  "kind": "sub-paragraph"
+ },
+ {
+  "where": "41(1)(h)(ii)",
+  "target": "41(1)(e)",
+  "phrase": "sub-paragraph (e)",
+  "kind": "sub-paragraph"
+ },
+ {
+  "where": "41(2)",
+  "target": "41(1)",
+  "phrase": "paragraph 1 of this article",
+  "kind": "paragraph-of-this-article"
+ },
+ {
+  "where": "42(1)(a)",
+  "target": "41",
+  "phrase": "article 41",
+  "kind": "article"
+ },
+ {
+  "where": "42(2)",
+  "target": "41",
+  "phrase": "article 41",
+  "kind": "article"
+ },
+ {
+  "where": "42(5)",
+  "target": "36",
+  "phrase": "article 36",
+  "kind": "article"
+ },
+ {
+  "where": "42(7)(c)",
+  "target": "42(7)(b)",
+  "phrase": "sub-paragraph (b)",
+  "kind": "sub-paragraph"
+ },
+ {
+  "where": "42(7)(d)",
+  "target": "42(7)(c)",
+  "phrase": "sub-paragraph (c)",
+  "kind": "sub-paragraph"
+ },
+ {
+  "where": "42(8)",
+  "target": "41",
+  "phrase": "article 41",
+  "kind": "article"
+ },
+ {
+  "where": "42(10)",
+  "target": "42(9)",
+  "phrase": "paragraph 9 of this article",
+  "kind": "paragraph-of-this-article"
+ },
+ {
+  "where": "43",
+  "target": "42",
+  "phrase": "article 42",
+  "kind": "article"
+ },
+ {
+  "where": "48(3)",
+  "target": "48(1)",
+  "phrase": "paragraph 1 of this article",
+  "kind": "paragraph-of-this-article"
+ },
+ {
+  "where": "52",
+  "target": "48(5)",
+  "phrase": "article 48, paragraph 5",
+  "kind": "article-paragraph"
+ },
+ {
+  "where": "52",
+  "target": "48(1)",
+  "phrase": "paragraph 1 of the same article",
+  "kind": "paragraph-of-same-article"
+ },
+ {
+  "where": "52(a)",
+  "target": "48",
+  "phrase": "article 48",
+  "kind": "article"
+ },
+ {
+  "where": "52(b)",
+  "target": "49",
+  "phrase": "article 49",
+  "kind": "article"
+ },
+ {
+  "where": "52(b)",
+  "target": "51",
+  "phrase": "article 51",
+  "kind": "article"
+ },
+ {
+  "where": "53(2)",
+  "target": "48",
+  "phrase": "article 48",
+  "kind": "article"
+ }
+]

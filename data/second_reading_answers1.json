@@ -1,0 +1,2255 @@
+[
+ {
+  "item": "R001",
+  "derogated_from": [
+   {
+    "article": 3,
+    "paragraph": null
+   },
+   {
+    "article": 8,
+    "paragraph": 3
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 13,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 20,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   },
+   {
+    "article": 24,
+    "paragraph": null
+   },
+   {
+    "article": 25,
+    "paragraph": null
+   },
+   {
+    "article": 26,
+    "paragraph": null
+   },
+   {
+    "article": 27,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R002",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "R003",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 14,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Art 14: State says no need to continue derogation from art 14 (dropped)."
+ },
+ {
+  "item": "R004",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   }
+  ]
+ },
+ {
+  "item": "R005",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R006",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "R007",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": 1
+   },
+   {
+    "article": 14,
+    "paragraph": 5
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 1
+   },
+   {
+    "article": 6,
+    "paragraph": null
+   },
+   {
+    "article": 7,
+    "paragraph": null
+   },
+   {
+    "article": 8,
+    "paragraph": 1
+   },
+   {
+    "article": 8,
+    "paragraph": 2
+   },
+   {
+    "article": 11,
+    "paragraph": null
+   },
+   {
+    "article": 15,
+    "paragraph": null
+   },
+   {
+    "article": 16,
+    "paragraph": null
+   },
+   {
+    "article": 18,
+    "paragraph": null
+   }
+  ]
+ },
+ {
+  "item": "R008",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R009",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "CEDAW/CRC/CRPD articles ignored"
+ },
+ {
+  "item": "R010",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 25,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 3,
+    "paragraph": null
+   },
+   {
+    "article": 8,
+    "paragraph": 3
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 13,
+    "paragraph": null
+   },
+   {
+    "article": 20,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   },
+   {
+    "article": 24,
+    "paragraph": null
+   },
+   {
+    "article": 26,
+    "paragraph": null
+   },
+   {
+    "article": 27,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Previously notified derogations from 3, 8(3), 9, 13, 20, 22, 24, 26, 27 are withdrawn"
+ },
+ {
+  "item": "R011",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R012",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "CEDAW/CRC/CRPD articles ignored"
+ },
+ {
+  "item": "R013",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "R014",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R015",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "R016",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "R017",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   },
+   {
+    "article": 6,
+    "paragraph": null
+   },
+   {
+    "article": 7,
+    "paragraph": null
+   },
+   {
+    "article": 8,
+    "paragraph": 1
+   },
+   {
+    "article": 8,
+    "paragraph": 2
+   },
+   {
+    "article": 11,
+    "paragraph": null
+   },
+   {
+    "article": 15,
+    "paragraph": null
+   },
+   {
+    "article": 16,
+    "paragraph": null
+   },
+   {
+    "article": 18,
+    "paragraph": null
+   }
+  ]
+ },
+ {
+  "item": "R018",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "CEDAW/CRC/CRPD articles ignored"
+ },
+ {
+  "item": "R019",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": 1
+   },
+   {
+    "article": 12,
+    "paragraph": 2
+   },
+   {
+    "article": 19,
+    "paragraph": 2
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": 1
+   },
+   {
+    "article": 22,
+    "paragraph": 2
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "R020",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 20,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   },
+   {
+    "article": 26,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R021",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R022",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R023",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 1
+   },
+   {
+    "article": 4,
+    "paragraph": 2
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   },
+   {
+    "article": 6,
+    "paragraph": null
+   },
+   {
+    "article": 7,
+    "paragraph": null
+   },
+   {
+    "article": 8,
+    "paragraph": 1
+   },
+   {
+    "article": 8,
+    "paragraph": 2
+   },
+   {
+    "article": 11,
+    "paragraph": null
+   },
+   {
+    "article": 15,
+    "paragraph": null
+   },
+   {
+    "article": 16,
+    "paragraph": null
+   },
+   {
+    "article": 18,
+    "paragraph": null
+   }
+  ]
+ },
+ {
+  "item": "R024",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R025",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   }
+  ]
+ },
+ {
+  "item": "R026",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R027",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "R028",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R029",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R030",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   },
+   {
+    "article": 6,
+    "paragraph": null
+   },
+   {
+    "article": 7,
+    "paragraph": null
+   },
+   {
+    "article": 8,
+    "paragraph": 1
+   },
+   {
+    "article": 8,
+    "paragraph": 2
+   },
+   {
+    "article": 11,
+    "paragraph": null
+   },
+   {
+    "article": 15,
+    "paragraph": null
+   },
+   {
+    "article": 16,
+    "paragraph": null
+   },
+   {
+    "article": 18,
+    "paragraph": null
+   }
+  ],
+  "notes": "No ICCPR article derogated by name; Constitution articles 12, 13, 15-17, 22, 23 are domestic and easy to confuse"
+ },
+ {
+  "item": "R031",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R032",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   },
+   {
+    "article": 6,
+    "paragraph": null
+   },
+   {
+    "article": 7,
+    "paragraph": null
+   },
+   {
+    "article": 8,
+    "paragraph": 1
+   },
+   {
+    "article": 8,
+    "paragraph": 2
+   },
+   {
+    "article": 11,
+    "paragraph": null
+   },
+   {
+    "article": 15,
+    "paragraph": null
+   },
+   {
+    "article": 16,
+    "paragraph": null
+   },
+   {
+    "article": 18,
+    "paragraph": null
+   }
+  ]
+ },
+ {
+  "item": "R033",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R034",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 1
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   },
+   {
+    "article": 6,
+    "paragraph": null
+   },
+   {
+    "article": 7,
+    "paragraph": null
+   },
+   {
+    "article": 8,
+    "paragraph": 1
+   },
+   {
+    "article": 8,
+    "paragraph": 2
+   },
+   {
+    "article": 11,
+    "paragraph": null
+   },
+   {
+    "article": 15,
+    "paragraph": null
+   },
+   {
+    "article": 16,
+    "paragraph": null
+   },
+   {
+    "article": 18,
+    "paragraph": null
+   }
+  ]
+ },
+ {
+  "item": "R035",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "CEDAW/CRC/CRPD articles ignored"
+ },
+ {
+  "item": "R036",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R037",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   }
+  ]
+ },
+ {
+  "item": "R038",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R039",
+  "derogated_from": [
+   {
+    "article": 14,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Constitution articles 12, 13, 24 ignored"
+ },
+ {
+  "item": "R040",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Rights 'may be suspended' under the state of emergency; treated as may-derogate"
+ },
+ {
+  "item": "R041",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R042",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": 1
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 9,
+    "paragraph": 1
+   },
+   {
+    "article": 11,
+    "paragraph": null
+   }
+  ],
+  "notes": "Rights under 9(1) and 11 restored (derogation ended); 12(1) and 21 suspended in Sucre then restored. Ambiguous."
+ },
+ {
+  "item": "R043",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R044",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 13,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 1
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   },
+   {
+    "article": 7,
+    "paragraph": null
+   },
+   {
+    "article": 8,
+    "paragraph": null
+   },
+   {
+    "article": 11,
+    "paragraph": null
+   },
+   {
+    "article": 15,
+    "paragraph": null
+   },
+   {
+    "article": 16,
+    "paragraph": null
+   }
+  ],
+  "notes": "'Article 4/1' read as paragraph 1; derogation 'may involve'"
+ },
+ {
+  "item": "R045",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "American Convention art 27 ignored"
+ },
+ {
+  "item": "R046",
+  "derogated_from": [
+   {
+    "article": 8,
+    "paragraph": 3
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R047",
+  "derogated_from": [
+   {
+    "article": 14,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Constitution articles 7, 12, 13, 24 ignored"
+ },
+ {
+  "item": "R048",
+  "derogated_from": [
+   {
+    "article": 14,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Constitution articles ignored"
+ },
+ {
+  "item": "R049",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Decree 843 repealed limits, so 21 and 22 no longer subject to derogation; 17 still derogated"
+ },
+ {
+  "item": "R050",
+  "derogated_from": [
+   {
+    "article": 14,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Constitution articles ignored"
+ },
+ {
+  "item": "R051",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 1
+   },
+   {
+    "article": 4,
+    "paragraph": 2
+   },
+   {
+    "article": 6,
+    "paragraph": null
+   },
+   {
+    "article": 7,
+    "paragraph": null
+   },
+   {
+    "article": 8,
+    "paragraph": 1
+   },
+   {
+    "article": 11,
+    "paragraph": null
+   },
+   {
+    "article": 15,
+    "paragraph": null
+   },
+   {
+    "article": 16,
+    "paragraph": null
+   },
+   {
+    "article": 18,
+    "paragraph": null
+   }
+  ],
+  "notes": "No ICCPR article derogated by name; Nepal Constitution articles 12, 13, 15-17, 22, 23 are domestic"
+ },
+ {
+  "item": "R052",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R053",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R054",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 18,
+    "paragraph": 3
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Art 18(3) named as subject to derogation (manifestation of religion)"
+ },
+ {
+  "item": "R055",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 1
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   },
+   {
+    "article": 7,
+    "paragraph": null
+   }
+  ],
+  "notes": "Art 7 mentioned only as context (non-refoulement)"
+ },
+ {
+  "item": "R056",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 18,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "'may affect ... temporary derogation'"
+ },
+ {
+  "item": "R057",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R058",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "CEDAW/CRC/CRPD articles ignored"
+ },
+ {
+  "item": "R059",
+  "derogated_from": [
+   {
+    "article": 8,
+    "paragraph": 3
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 14,
+    "paragraph": 1
+   },
+   {
+    "article": 14,
+    "paragraph": 3
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "'14\u00a73-c' recorded as paragraph 3 (subparagraph c)"
+ },
+ {
+  "item": "R060",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": 1
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 9,
+    "paragraph": 1
+   },
+   {
+    "article": 11,
+    "paragraph": null
+   }
+  ],
+  "notes": "Rights under 9(1) and 11 restored (derogation ended); 12(1) and 21 suspended in Sucre then restored. Ambiguous."
+ },
+ {
+  "item": "R061",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Art 12 suspension actually applied (curfews); 12 and 21 may be suspended"
+ },
+ {
+  "item": "R062",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 13,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 1
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   },
+   {
+    "article": 7,
+    "paragraph": null
+   },
+   {
+    "article": 8,
+    "paragraph": null
+   },
+   {
+    "article": 11,
+    "paragraph": null
+   },
+   {
+    "article": 15,
+    "paragraph": null
+   },
+   {
+    "article": 16,
+    "paragraph": null
+   }
+  ],
+  "notes": "'Article 4/1' read as paragraph 1"
+ },
+ {
+  "item": "R063",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R064",
+  "derogated_from": [
+   {
+    "article": 14,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Constitution articles ignored"
+ },
+ {
+  "item": "R065",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "R066",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "R067",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 1
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   },
+   {
+    "article": 6,
+    "paragraph": null
+   },
+   {
+    "article": 7,
+    "paragraph": null
+   },
+   {
+    "article": 8,
+    "paragraph": 1
+   },
+   {
+    "article": 8,
+    "paragraph": 2
+   },
+   {
+    "article": 11,
+    "paragraph": null
+   },
+   {
+    "article": 15,
+    "paragraph": null
+   },
+   {
+    "article": 16,
+    "paragraph": null
+   },
+   {
+    "article": 18,
+    "paragraph": null
+   }
+  ]
+ },
+ {
+  "item": "R068",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R069",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R070",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R071",
+  "derogated_from": [
+   {
+    "article": 2,
+    "paragraph": 3
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 10,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 13,
+    "paragraph": null
+   },
+   {
+    "article": 14,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   },
+   {
+    "article": 25,
+    "paragraph": null
+   },
+   {
+    "article": 26,
+    "paragraph": null
+   },
+   {
+    "article": 27,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   }
+  ],
+  "notes": "'Articles 2/3' read as article 2 paragraph 3"
+ },
+ {
+  "item": "R072",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": null
+   },
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "R073",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "R074",
+  "derogated_from": [
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "R075",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ }
+]

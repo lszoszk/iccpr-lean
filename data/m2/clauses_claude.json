@@ -1,0 +1,317 @@
+{
+ "_note": "Claude's coding, fixed 10.12.2026 before the blind second coding. '*' marks a purpose whose canonical reading is a parameter (18(3): does 'public' in 'public safety' extend to order and health?). French phrases added from data/fr_text.json before the blind second coding. 19 (3): 'reputations of others' is its own purpose (decision A5, 10.12.2026). RT-11 (accepted 10.12.2026): in 12 (3), 19 (3), 21 and 22 (2) the French terms for public health and morals both cite the whole phrase \"la santé ou la moralité publiques\", since the plural \"publiques\" qualifies both nouns.",
+ "clauses": [
+  {
+   "prov": "12(3)",
+   "targets": [
+    [
+     "12(1)",
+     null
+    ],
+    [
+     "12(2)",
+     null
+    ]
+   ],
+   "closure": "shall not be subject to any restrictions except those which",
+   "legality": "provided by law",
+   "necessity": "necessary",
+   "democratic": null,
+   "purposes": [
+    [
+     "nationalSecurity",
+     "national security",
+     "la sécurité nationale"
+    ],
+    [
+     "publicOrder",
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    [
+     "publicHealth",
+     "public health",
+     "la santé ou la moralité publiques"
+    ],
+    [
+     "morals",
+     "morals",
+     "la santé ou la moralité publiques"
+    ],
+    [
+     "rightsOfOthers",
+     "the rights and freedoms of others",
+     "les droits et libertés d'autrui"
+    ]
+   ],
+   "extras": [
+    "are consistent with the other rights recognized in the present Covenant"
+   ],
+   "closure_fr": "ne peuvent être l'objet de restrictions que si",
+   "legality_fr": "prévues par la loi",
+   "necessity_fr": "nécessaires",
+   "democratic_fr": null,
+   "extras_fr": [
+    "compatibles avec les autres droits reconnus par le présent Pacte"
+   ]
+  },
+  {
+   "prov": "14(1)",
+   "targets": [
+    [
+     "14(1)",
+     "public hearing"
+    ]
+   ],
+   "closure": null,
+   "legality": null,
+   "necessity": "strictly necessary",
+   "democratic": "in a democratic society",
+   "purposes": [
+    [
+     "morals",
+     "morals",
+     "bonnes moeurs"
+    ],
+    [
+     "publicOrder",
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    [
+     "nationalSecurity",
+     "national security",
+     "la sécurité nationale"
+    ],
+    [
+     "privateLives",
+     "the interest of the private lives of the parties",
+     "l'intérêt de la vie privée des parties en cause"
+    ],
+    [
+     "interestsOfJustice",
+     "the interests of justice",
+     "aux intérêts de la justice"
+    ]
+   ],
+   "extras": [
+    "in the opinion of the court in special circumstances"
+   ],
+   "closure_fr": null,
+   "legality_fr": null,
+   "necessity_fr": "absolument nécessaire",
+   "democratic_fr": "dans une société démocratique",
+   "extras_fr": [
+    "dans la mesure où le tribunal l'estimera absolument nécessaire",
+    "en raison des circonstances particulières de l'affaire"
+   ]
+  },
+  {
+   "prov": "18(3)",
+   "targets": [
+    [
+     "18(1)",
+     "manifest"
+    ]
+   ],
+   "closure": "may be subject only to such limitations as",
+   "legality": "prescribed by law",
+   "necessity": "necessary",
+   "democratic": null,
+   "purposes": [
+    [
+     "publicSafety",
+     "public safety",
+     "la sécurité"
+    ],
+    [
+     "order*",
+     "order",
+     "l'ordre"
+    ],
+    [
+     "health*",
+     "health",
+     "la santé publique"
+    ],
+    [
+     "morals",
+     "morals",
+     "la morale"
+    ],
+    [
+     "rightsOfOthers",
+     "the fundamental rights and freedoms of others",
+     "des libertés et droits fondamentaux d'autrui"
+    ]
+   ],
+   "extras": [],
+   "closure_fr": "ne peut faire l'objet que des seules restrictions",
+   "legality_fr": "prévues par la loi",
+   "necessity_fr": "nécessaires",
+   "democratic_fr": null,
+   "extras_fr": []
+  },
+  {
+   "prov": "19(3)",
+   "targets": [
+    [
+     "19(2)",
+     null
+    ]
+   ],
+   "closure": "these shall only be such as",
+   "legality": "provided by law",
+   "necessity": "necessary",
+   "democratic": null,
+   "purposes": [
+    [
+     "rightsOfOthers",
+     "the rights or reputations of others",
+     "des droits ou de la réputation d'autrui"
+    ],
+    [
+     "reputationsOfOthers",
+     "reputations of others",
+     "la réputation d'autrui"
+    ],
+    [
+     "nationalSecurity",
+     "national security",
+     "la sécurité nationale"
+    ],
+    [
+     "publicOrder",
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    [
+     "publicHealth",
+     "public health",
+     "de la santé ou de la moralité publiques"
+    ],
+    [
+     "morals",
+     "morals",
+     "de la santé ou de la moralité publiques"
+    ]
+   ],
+   "extras": [
+    "carries with it special duties and responsibilities"
+   ],
+   "closure_fr": "qui doivent toutefois être",
+   "legality_fr": "expressément fixées par la loi",
+   "necessity_fr": "nécessaires",
+   "democratic_fr": null,
+   "extras_fr": [
+    "comporte des devoirs spéciaux et des responsabilités spéciales"
+   ]
+  },
+  {
+   "prov": "21",
+   "targets": [
+    [
+     "21",
+     null
+    ]
+   ],
+   "closure": "No restrictions may be placed on the exercise of this right other than those",
+   "legality": "in conformity with the law",
+   "necessity": "necessary",
+   "democratic": "in a democratic society",
+   "purposes": [
+    [
+     "nationalSecurity",
+     "national security",
+     "la sécurité nationale"
+    ],
+    [
+     "publicSafety",
+     "public safety",
+     "la sûreté publique"
+    ],
+    [
+     "publicOrder",
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    [
+     "publicHealth",
+     "public health",
+     "la santé ou la moralité publiques"
+    ],
+    [
+     "morals",
+     "morals",
+     "la santé ou la moralité publiques"
+    ],
+    [
+     "rightsOfOthers",
+     "the rights and freedoms of others",
+     "les droits et les libertés d'autrui"
+    ]
+   ],
+   "extras": [],
+   "closure_fr": "ne peut faire l'objet que des seules restrictions",
+   "legality_fr": "imposées conformément à la loi",
+   "necessity_fr": "nécessaires",
+   "democratic_fr": "dans une société démocratique",
+   "extras_fr": []
+  },
+  {
+   "prov": "22(2)",
+   "targets": [
+    [
+     "22(1)",
+     null
+    ]
+   ],
+   "closure": "No restrictions may be placed on the exercise of this right other than those",
+   "legality": "prescribed by law",
+   "necessity": "necessary",
+   "democratic": "in a democratic society",
+   "purposes": [
+    [
+     "nationalSecurity",
+     "national security",
+     "la sécurité nationale"
+    ],
+    [
+     "publicSafety",
+     "public safety",
+     "la sûreté publique"
+    ],
+    [
+     "publicOrder",
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    [
+     "publicHealth",
+     "public health",
+     "la santé ou la moralité publiques"
+    ],
+    [
+     "morals",
+     "morals",
+     "la santé ou la moralité publiques"
+    ],
+    [
+     "rightsOfOthers",
+     "the rights and freedoms of others",
+     "les droits et les libertés d'autrui"
+    ]
+   ],
+   "extras": [
+    "lawful restrictions on members of the armed forces and of the police"
+   ],
+   "closure_fr": "ne peut faire l'objet que des seules restrictions",
+   "legality_fr": "prévues par la loi",
+   "necessity_fr": "nécessaires",
+   "democratic_fr": "dans une société démocratique",
+   "extras_fr": [
+    "restrictions légales l'exercice de ce droit par les membres des forces armées et de la police"
+   ]
+  }
+ ]
+}

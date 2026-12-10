@@ -1,0 +1,6 @@
+-- EXPECT_ERROR: proved that the proposition
+import M2.RegisterB
+open ICCPR ICCPR.M2
+
+-- Deliberately false: without the inferred entries, 9 (4) is no longer protected whole.
+theorem broken : touchBWith false true ⟨9, some 4, none⟩ = .wholeB := by decide

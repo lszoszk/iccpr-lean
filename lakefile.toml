@@ -1,0 +1,10 @@
+name = "iccpr"
+version = "0.1.0"
+defaultTargets = ["ICCPR", "M2"]
+
+[[lean_lib]]
+name = "ICCPR"
+
+# M2 (limitation clauses and register (b)), merged from ../m2_draft on 10 December 2026 (M1c).
+[[lean_lib]]
+name = "M2"

@@ -1,0 +1,9 @@
+-- EXPECT_ERROR: proved that the proposition
+import ICCPR.Concordance
+open ICCPR
+
+set_option maxRecDepth 100000
+
+-- Mutation (Neon's M1C-P3-01): the six numbered items of the French text moved to the end. Items are compared in
+-- place, so this must fail.
+theorem broken : (frMarkers.filter (·.1 != .item)) ++ (frMarkers.filter (·.1 == .item)) = enMarkers := by decide

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "iccpr-lean: Formalized structure, five-language concordance, limitation clauses, and Article 4 derogation register of the ICCPR in Lean 4"
+message: "If this formalization or dataset supports your research, please cite the software and cite the primary UN treaty texts and depositary notifications separately."
+type: software
+authors:
+  - family-names: "Szoszkiewicz"
+    given-names: "Łukasz"
+    email: "l.szoszkiewicz@amu.edu.pl"
+    affiliation: "Adam Mickiewicz University, Poznań"
+    orcid: "https://orcid.org/0000-0001-6671-2893"
+abstract: "A zero-Mathlib Lean 4.23.0 formalization of the International Covenant on Civil and Political Rights (ICCPR): structural skeleton of the certified true copy (53 articles, 134 paragraphs, 40 sub-paragraphs, 6 items), 41 verified internal cross-references, five-language structural concordance (EN/FR/RU/ES/ZH, including Chinese art. 25), bilingual (EN/FR) limitation clauses, Article 4 non-derogability in two registers (text of art. 4(2) vs Human Rights Committee General Comment No. 29), and a machine-checked register of 1,612 Article 4(3) derogation notices (1976–2026). 92 kernel-verified theorems (91 zero-axiom, 1 standard propext) and 16 negative-control mutation fixtures."
+keywords:
+  - "Lean 4"
+  - "formal verification"
+  - "international human rights law"
+  - "ICCPR"
+  - "VCLT"
+  - "derogations"
+  - "computational law"
+  - "research software"
+license: "Apache-2.0"
+repository-code: "https://github.com/lszoszk/iccpr-lean"
+url: "https://lszoszk.github.io/iccpr-lean/"
+version: "0.1.0"
+date-released: "2026-12-10"

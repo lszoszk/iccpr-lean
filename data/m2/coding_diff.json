@@ -1,0 +1,1000 @@
+{
+ "12(3)": {
+  "rows": [
+   {
+    "field": "targets",
+    "claude": [
+     "12(1)",
+     "12(2)"
+    ],
+    "second": [
+     "12(1)",
+     "12(2)"
+    ],
+    "same": true
+   },
+   {
+    "field": "closure_en",
+    "claude": "shall not be subject to any restrictions except those which",
+    "second": "shall not be subject to any restrictions except those",
+    "same": false
+   },
+   {
+    "field": "closure_fr",
+    "claude": "ne peuvent être l'objet de restrictions que si",
+    "second": "ne peuvent être l'objet de restrictions que si celles-ci",
+    "same": false
+   },
+   {
+    "field": "legality_en",
+    "claude": "provided by law",
+    "second": "provided by law",
+    "same": true
+   },
+   {
+    "field": "legality_fr",
+    "claude": "prévues par la loi",
+    "second": "prévues par la loi",
+    "same": true
+   },
+   {
+    "field": "necessity_en",
+    "claude": "necessary",
+    "second": "necessary to protect",
+    "same": false
+   },
+   {
+    "field": "necessity_fr",
+    "claude": "nécessaires",
+    "second": "nécessaires pour protéger",
+    "same": false
+   },
+   {
+    "field": "democratic_en",
+    "claude": null,
+    "second": null,
+    "same": true
+   },
+   {
+    "field": "democratic_fr",
+    "claude": null,
+    "second": null,
+    "same": true
+   },
+   {
+    "field": "purposes(canonical)",
+    "claude": [
+     "morals",
+     "nationalSecurity",
+     "publicHealth",
+     "publicOrder",
+     "rightsOfOthers"
+    ],
+    "second": [
+     "morals",
+     "nationalSecurity",
+     "publicHealth",
+     "publicOrder",
+     "rightsOfOthers"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose morals en/fr",
+    "claude": [
+     "morals",
+     "la moralité publiques"
+    ],
+    "second": [
+     "morals",
+     "la moralité publiques"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose nationalSecurity en/fr",
+    "claude": [
+     "national security",
+     "la sécurité nationale"
+    ],
+    "second": [
+     "national security",
+     "la sécurité nationale"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose publicHealth en/fr",
+    "claude": [
+     "public health",
+     "la santé"
+    ],
+    "second": [
+     "public health",
+     "la santé"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose publicOrder en/fr",
+    "claude": [
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    "second": [
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose rightsOfOthers en/fr",
+    "claude": [
+     "the rights and freedoms of others",
+     "les droits et libertés d'autrui"
+    ],
+    "second": [
+     "the rights and freedoms of others",
+     "les droits et libertés d'autrui"
+    ],
+    "same": true
+   },
+   {
+    "field": "extras_en",
+    "claude": [
+     "are consistent with the other rights recognized in the present Covenant"
+    ],
+    "second": [
+     "are consistent with the other rights recognized in the present Covenant"
+    ],
+    "same": true
+   },
+   {
+    "field": "extras_fr",
+    "claude": [
+     "compatibles avec les autres droits reconnus par le présent Pacte"
+    ],
+    "second": [
+     "compatibles avec les autres droits reconnus par le présent Pacte"
+    ],
+    "same": true
+   }
+  ],
+  "second_doubts": [
+   "Targets: 'The above-mentioned rights' is not tied to a paragraph number; I coded 12(1) and 12(2) (the only rights stated before it), whole provisions.",
+   "Closure: the EN wording is 'except those which...', the FR 'que si celles-ci'; both are exclusive in form but the FR is a conditional ('only if'), not 'only these restrictions'.",
+   "Health/morals: EN 'public health or morals' and FR 'la santé ou la moralité publiques' share one phrase; I split it, using 'la santé' and 'la moralité publiques'. Whether 'public' qualifies morals in EN is not clear from the wording.",
+   "'consistent with the other rights' is coded as an extra condition, not as a purpose."
+  ]
+ },
+ "14(1)": {
+  "rows": [
+   {
+    "field": "targets",
+    "claude": [
+     "14(1)"
+    ],
+    "second": [
+     "14(1)"
+    ],
+    "same": true
+   },
+   {
+    "field": "closure_en",
+    "claude": null,
+    "second": null,
+    "same": true
+   },
+   {
+    "field": "closure_fr",
+    "claude": null,
+    "second": null,
+    "same": true
+   },
+   {
+    "field": "legality_en",
+    "claude": null,
+    "second": null,
+    "same": true
+   },
+   {
+    "field": "legality_fr",
+    "claude": null,
+    "second": null,
+    "same": true
+   },
+   {
+    "field": "necessity_en",
+    "claude": "strictly necessary",
+    "second": "strictly necessary",
+    "same": true
+   },
+   {
+    "field": "necessity_fr",
+    "claude": "absolument nécessaire",
+    "second": "absolument nécessaire",
+    "same": true
+   },
+   {
+    "field": "democratic_en",
+    "claude": "in a democratic society",
+    "second": "in a democratic society",
+    "same": true
+   },
+   {
+    "field": "democratic_fr",
+    "claude": "dans une société démocratique",
+    "second": "dans une société démocratique",
+    "same": true
+   },
+   {
+    "field": "purposes(canonical)",
+    "claude": [
+     "interestsOfJustice",
+     "morals",
+     "nationalSecurity",
+     "privateLives",
+     "publicOrder"
+    ],
+    "second": [
+     "interestsOfJustice",
+     "morals",
+     "nationalSecurity",
+     "privateLives",
+     "publicOrder"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose interestsOfJustice en/fr",
+    "claude": [
+     "the interests of justice",
+     "aux intérêts de la justice"
+    ],
+    "second": [
+     "the interests of justice",
+     "aux intérêts de la justice"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose morals en/fr",
+    "claude": [
+     "morals",
+     "bonnes moeurs"
+    ],
+    "second": [
+     "morals",
+     "des bonnes moeurs"
+    ],
+    "same": false
+   },
+   {
+    "field": "purpose nationalSecurity en/fr",
+    "claude": [
+     "national security",
+     "la sécurité nationale"
+    ],
+    "second": [
+     "national security",
+     "de la sécurité nationale"
+    ],
+    "same": false
+   },
+   {
+    "field": "purpose privateLives en/fr",
+    "claude": [
+     "the interest of the private lives of the parties",
+     "l'intérêt de la vie privée des parties en cause"
+    ],
+    "second": [
+     "private lives",
+     "la vie privée"
+    ],
+    "same": false
+   },
+   {
+    "field": "purpose publicOrder en/fr",
+    "claude": [
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    "second": [
+     "public order (ordre public)",
+     "de l'ordre public"
+    ],
+    "same": false
+   },
+   {
+    "field": "extras_en",
+    "claude": [
+     "in the opinion of the court in special circumstances"
+    ],
+    "second": [
+     "from all or part of a trial",
+     "in the opinion of the court",
+     "in special circumstances where publicity would prejudice the interests of justice"
+    ],
+    "same": false
+   },
+   {
+    "field": "extras_fr",
+    "claude": [
+     "dans la mesure où le tribunal l'estimera absolument nécessaire"
+    ],
+    "second": [
+     "pendant la totalité ou une partie du procès",
+     "le tribunal l'estimera",
+     "lorsqu'en raison des circonstances particulières de l'affaire la publicité nuirait aux intérêts de la justice"
+    ],
+    "same": false
+   }
+  ],
+  "second_doubts": [
+   "Closure: 'may be excluded ... for reasons of' has no word of exclusivity (no 'only'); FR 'peut être prononcé' likewise. Coded null; whether the list is exhaustive is a question of reading.",
+   "Legality: no requirement of a legal basis for the exclusion appears; 'established by law' qualifies the tribunal, not the exclusion. Coded null.",
+   "Necessity: 'strictly necessary' / 'absolument nécessaire' attaches only to the last ground (interests of justice, 'in special circumstances'); the other grounds have no necessity word.",
+   "Democratic society: 'in a democratic society' follows 'national security' and may govern the three preceding grounds (morals, public order, national security) or only the last; the FR has the same position. I recorded it once.",
+   "Target: the exclusion concerns the 'public hearing' (and the trial); the last clause on publicity of judgments has its own exceptions, which I did not code as targets.",
+   "Morals: EN 'morals' vs FR 'bonnes moeurs' (not 'moralité publique' as elsewhere); coded morals as the closest.",
+   "Private lives: EN 'the interest of the private lives of the parties', FR 'l'intérêt de la vie privée des parties'; coded privateLives.",
+   "The grounds are introduced by 'for reasons of' / 'dans l'intérêt de' (morals, order, security), 'when ... so requires' (private lives), and 'to the extent strictly necessary' (justice): three different formulae."
+  ]
+ },
+ "18(3)": {
+  "rows": [
+   {
+    "field": "targets",
+    "claude": [
+     "18(1)"
+    ],
+    "second": [
+     "18(1)"
+    ],
+    "same": true
+   },
+   {
+    "field": "closure_en",
+    "claude": "may be subject only to such limitations as",
+    "second": "only to such limitations",
+    "same": false
+   },
+   {
+    "field": "closure_fr",
+    "claude": "ne peut faire l'objet que des seules restrictions",
+    "second": "que des seules restrictions",
+    "same": false
+   },
+   {
+    "field": "legality_en",
+    "claude": "prescribed by law",
+    "second": "prescribed by law",
+    "same": true
+   },
+   {
+    "field": "legality_fr",
+    "claude": "prévues par la loi",
+    "second": "prévues par la loi",
+    "same": true
+   },
+   {
+    "field": "necessity_en",
+    "claude": "necessary",
+    "second": "necessary to protect",
+    "same": false
+   },
+   {
+    "field": "necessity_fr",
+    "claude": "nécessaires",
+    "second": "nécessaires à la protection",
+    "same": false
+   },
+   {
+    "field": "democratic_en",
+    "claude": null,
+    "second": null,
+    "same": true
+   },
+   {
+    "field": "democratic_fr",
+    "claude": null,
+    "second": null,
+    "same": true
+   },
+   {
+    "field": "purposes(canonical)",
+    "claude": [
+     "health",
+     "morals",
+     "order",
+     "publicSafety",
+     "rightsOfOthers"
+    ],
+    "second": [
+     "morals",
+     "publicHealth",
+     "publicOrder",
+     "publicSafety",
+     "rightsOfOthers"
+    ],
+    "same": false
+   },
+   {
+    "field": "purpose morals en/fr",
+    "claude": [
+     "morals",
+     "la morale"
+    ],
+    "second": [
+     "morals",
+     "la morale"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose publicSafety en/fr",
+    "claude": [
+     "public safety",
+     "la sécurité"
+    ],
+    "second": [
+     "public safety",
+     "la sécurité"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose rightsOfOthers en/fr",
+    "claude": [
+     "the fundamental rights and freedoms of others",
+     "des libertés et droits fondamentaux d'autrui"
+    ],
+    "second": [
+     "the fundamental rights and freedoms of others",
+     "des libertés et droits fondamentaux d'autrui"
+    ],
+    "same": true
+   },
+   {
+    "field": "extras_en",
+    "claude": [],
+    "second": [],
+    "same": true
+   },
+   {
+    "field": "extras_fr",
+    "claude": [],
+    "second": [],
+    "same": true
+   }
+  ],
+  "second_doubts": [
+   "Purposes: EN 'public safety, order, health, or morals' and FR 'de la sécurité, de l'ordre et de la santé publique, ou de la morale': the adjective 'public'/'publique' may attach to all of safety, order and health, or only to safety (EN) / health (FR). I coded 'order' as publicOrder and 'health' as publicHealth; the EN has no 'public' before order or health, the FR 'publique' is singular and follows health only.",
+   "Rights of others: both texts say 'fundamental' ('fondamentaux'); I kept that in the verbatim string. EN has 'rights and freedoms', FR 'libertés et droits' (reversed order).",
+   "Target: only the freedom to manifest in 18(1), not the freedom to have or adopt a belief; I did not code 18(2) as a target.",
+   "Closure: EN 'only ... such limitations as' and FR 'que des seules restrictions' both contain an exclusive word; the FR uses 'restrictions' where the EN uses 'limitations'."
+  ]
+ },
+ "19(3)": {
+  "rows": [
+   {
+    "field": "targets",
+    "claude": [
+     "19(2)"
+    ],
+    "second": [
+     "19(2)"
+    ],
+    "same": true
+   },
+   {
+    "field": "closure_en",
+    "claude": "these shall only be such as",
+    "second": "shall only be such as",
+    "same": false
+   },
+   {
+    "field": "closure_fr",
+    "claude": "qui doivent toutefois être",
+    "second": "expressément",
+    "same": false
+   },
+   {
+    "field": "legality_en",
+    "claude": "provided by law",
+    "second": "provided by law",
+    "same": true
+   },
+   {
+    "field": "legality_fr",
+    "claude": "expressément fixées par la loi",
+    "second": "expressément fixées par la loi",
+    "same": true
+   },
+   {
+    "field": "necessity_en",
+    "claude": "necessary",
+    "second": "necessary",
+    "same": true
+   },
+   {
+    "field": "necessity_fr",
+    "claude": "nécessaires",
+    "second": "nécessaires",
+    "same": true
+   },
+   {
+    "field": "democratic_en",
+    "claude": null,
+    "second": null,
+    "same": true
+   },
+   {
+    "field": "democratic_fr",
+    "claude": null,
+    "second": null,
+    "same": true
+   },
+   {
+    "field": "purposes(canonical)",
+    "claude": [
+     "morals",
+     "nationalSecurity",
+     "publicHealth",
+     "publicOrder",
+     "rightsOfOthers"
+    ],
+    "second": [
+     "morals",
+     "nationalSecurity",
+     "publicHealth",
+     "publicOrder",
+     "rightsOfOthers"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose morals en/fr",
+    "claude": [
+     "morals",
+     "la moralité publiques"
+    ],
+    "second": [
+     "morals",
+     "la moralité publiques"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose nationalSecurity en/fr",
+    "claude": [
+     "national security",
+     "la sécurité nationale"
+    ],
+    "second": [
+     "national security",
+     "la sécurité nationale"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose publicHealth en/fr",
+    "claude": [
+     "public health",
+     "la santé"
+    ],
+    "second": [
+     "public health",
+     "la santé"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose publicOrder en/fr",
+    "claude": [
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    "second": [
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose rightsOfOthers en/fr",
+    "claude": [
+     "the rights or reputations of others",
+     "des droits ou de la réputation d'autrui"
+    ],
+    "second": [
+     "the rights or reputations of others",
+     "des droits ou de la réputation d'autrui"
+    ],
+    "same": true
+   },
+   {
+    "field": "extras_en",
+    "claude": [
+     "carries with it special duties and responsibilities"
+    ],
+    "second": [
+     "special duties and responsibilities",
+     "certain restrictions"
+    ],
+    "same": false
+   },
+   {
+    "field": "extras_fr",
+    "claude": [
+     "comporte des devoirs spéciaux et des responsabilités spéciales"
+    ],
+    "second": [
+     "devoirs spéciaux et des responsabilités spéciales",
+     "certaines restrictions"
+    ],
+    "same": false
+   }
+  ],
+  "second_doubts": [
+   "Closure: EN 'these shall only be such as' is exclusive. The FR has no 'only'; the nearest words are 'doivent toutefois être expressément fixées par la loi'. I put 'expressément' in closure_fr (it narrows rather than closes the list) and also in legality_fr; read it either way or as null.",
+   "Legality: FR adds 'expressément' ('expressly'), which has no counterpart in EN 'provided by law'.",
+   "Reputations: 'rights or reputations of others' / 'droits ou de la réputation d'autrui' coded as rightsOfOthers; reputation could instead be a separate other:reputation purpose.",
+   "Structure: purposes are in two sub-paragraphs, (a) respect of rights or reputations and (b) protection of national security, public order, health or morals; (a) is introduced by 'respect', (b) by 'protection'/'sauvegarde'.",
+   "Health/morals: FR 'la santé ou la moralité publiques' shared phrase, split as in 12(3)."
+  ]
+ },
+ "21": {
+  "rows": [
+   {
+    "field": "targets",
+    "claude": [
+     "21"
+    ],
+    "second": [
+     "21"
+    ],
+    "same": true
+   },
+   {
+    "field": "closure_en",
+    "claude": "No restrictions may be placed on the exercise of this right other than those",
+    "second": "No restrictions may be placed on the exercise of this right other than those",
+    "same": true
+   },
+   {
+    "field": "closure_fr",
+    "claude": "ne peut faire l'objet que des seules restrictions",
+    "second": "ne peut faire l'objet que des seules restrictions",
+    "same": true
+   },
+   {
+    "field": "legality_en",
+    "claude": "in conformity with the law",
+    "second": "in conformity with the law",
+    "same": true
+   },
+   {
+    "field": "legality_fr",
+    "claude": "imposées conformément à la loi",
+    "second": "conformément à la loi",
+    "same": false
+   },
+   {
+    "field": "necessity_en",
+    "claude": "necessary",
+    "second": "necessary",
+    "same": true
+   },
+   {
+    "field": "necessity_fr",
+    "claude": "nécessaires",
+    "second": "nécessaires",
+    "same": true
+   },
+   {
+    "field": "democratic_en",
+    "claude": "in a democratic society",
+    "second": "in a democratic society",
+    "same": true
+   },
+   {
+    "field": "democratic_fr",
+    "claude": "dans une société démocratique",
+    "second": "dans une société démocratique",
+    "same": true
+   },
+   {
+    "field": "purposes(canonical)",
+    "claude": [
+     "morals",
+     "nationalSecurity",
+     "publicHealth",
+     "publicOrder",
+     "publicSafety",
+     "rightsOfOthers"
+    ],
+    "second": [
+     "morals",
+     "nationalSecurity",
+     "publicHealth",
+     "publicOrder",
+     "publicSafety",
+     "rightsOfOthers"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose morals en/fr",
+    "claude": [
+     "morals",
+     "la moralité publiques"
+    ],
+    "second": [
+     "morals",
+     "la moralité publiques"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose nationalSecurity en/fr",
+    "claude": [
+     "national security",
+     "la sécurité nationale"
+    ],
+    "second": [
+     "national security",
+     "la sécurité nationale"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose publicHealth en/fr",
+    "claude": [
+     "public health",
+     "la santé"
+    ],
+    "second": [
+     "public health",
+     "la santé"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose publicOrder en/fr",
+    "claude": [
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    "second": [
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose publicSafety en/fr",
+    "claude": [
+     "public safety",
+     "la sûreté publique"
+    ],
+    "second": [
+     "public safety",
+     "la sûreté publique"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose rightsOfOthers en/fr",
+    "claude": [
+     "the rights and freedoms of others",
+     "les droits et les libertés d'autrui"
+    ],
+    "second": [
+     "the rights and freedoms of others",
+     "les droits et les libertés d'autrui"
+    ],
+    "same": true
+   },
+   {
+    "field": "extras_en",
+    "claude": [],
+    "second": [],
+    "same": true
+   },
+   {
+    "field": "extras_fr",
+    "claude": [],
+    "second": [],
+    "same": true
+   }
+  ],
+  "second_doubts": [
+   "Legality: EN 'in conformity with the law' / FR 'conformément à la loi' (not 'prescribed by law' as in 22(2)); coded as the legality words.",
+   "Introductory formulae differ within the list: EN 'in the interests of national security or public safety, public order' then 'the protection of public health or morals or the protection of the rights and freedoms of others'; FR 'dans l'intérêt de la sécurité nationale, de la sûreté publique, de l'ordre public' then 'pour protéger la santé ou la moralité publiques, ou les droits et les libertés d'autrui'. Not coded as extras.",
+   "Necessity/democratic: 'necessary in a democratic society' is one phrase; I split it into necessity ('necessary') and democratic ('in a democratic society').",
+   "Public safety: EN 'public safety' vs FR 'sûreté publique'; coded publicSafety.",
+   "Target: 'this right' is the right of peaceful assembly in the first sentence of the same article, coded as 21 itself (whole)."
+  ]
+ },
+ "22(2)": {
+  "rows": [
+   {
+    "field": "targets",
+    "claude": [
+     "22(1)"
+    ],
+    "second": [
+     "22(1)"
+    ],
+    "same": true
+   },
+   {
+    "field": "closure_en",
+    "claude": "No restrictions may be placed on the exercise of this right other than those",
+    "second": "No restrictions may be placed on the exercise of this right other than those",
+    "same": true
+   },
+   {
+    "field": "closure_fr",
+    "claude": "ne peut faire l'objet que des seules restrictions",
+    "second": "ne peut faire l'objet que des seules restrictions",
+    "same": true
+   },
+   {
+    "field": "legality_en",
+    "claude": "prescribed by law",
+    "second": "prescribed by law",
+    "same": true
+   },
+   {
+    "field": "legality_fr",
+    "claude": "prévues par la loi",
+    "second": "prévues par la loi",
+    "same": true
+   },
+   {
+    "field": "necessity_en",
+    "claude": "necessary",
+    "second": "necessary",
+    "same": true
+   },
+   {
+    "field": "necessity_fr",
+    "claude": "nécessaires",
+    "second": "nécessaires",
+    "same": true
+   },
+   {
+    "field": "democratic_en",
+    "claude": "in a democratic society",
+    "second": "in a democratic society",
+    "same": true
+   },
+   {
+    "field": "democratic_fr",
+    "claude": "dans une société démocratique",
+    "second": "dans une société démocratique",
+    "same": true
+   },
+   {
+    "field": "purposes(canonical)",
+    "claude": [
+     "morals",
+     "nationalSecurity",
+     "publicHealth",
+     "publicOrder",
+     "publicSafety",
+     "rightsOfOthers"
+    ],
+    "second": [
+     "morals",
+     "nationalSecurity",
+     "publicHealth",
+     "publicOrder",
+     "publicSafety",
+     "rightsOfOthers"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose morals en/fr",
+    "claude": [
+     "morals",
+     "la moralité publiques"
+    ],
+    "second": [
+     "morals",
+     "la moralité publiques"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose nationalSecurity en/fr",
+    "claude": [
+     "national security",
+     "la sécurité nationale"
+    ],
+    "second": [
+     "national security",
+     "la sécurité nationale"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose publicHealth en/fr",
+    "claude": [
+     "public health",
+     "la santé"
+    ],
+    "second": [
+     "public health",
+     "la santé"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose publicOrder en/fr",
+    "claude": [
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    "second": [
+     "public order (ordre public)",
+     "l'ordre public"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose publicSafety en/fr",
+    "claude": [
+     "public safety",
+     "la sûreté publique"
+    ],
+    "second": [
+     "public safety",
+     "la sûreté publique"
+    ],
+    "same": true
+   },
+   {
+    "field": "purpose rightsOfOthers en/fr",
+    "claude": [
+     "the rights and freedoms of others",
+     "les droits et les libertés d'autrui"
+    ],
+    "second": [
+     "the rights and freedoms of others",
+     "les droits et les libertés d'autrui"
+    ],
+    "same": true
+   },
+   {
+    "field": "extras_en",
+    "claude": [
+     "lawful restrictions on members of the armed forces and of the police"
+    ],
+    "second": [
+     "This article shall not prevent the imposition of lawful restrictions on members of the armed forces and of the police in their exercise of this right."
+    ],
+    "same": false
+   },
+   {
+    "field": "extras_fr",
+    "claude": [
+     "restrictions légales l'exercice de ce droit par les membres des forces armées et de la police"
+    ],
+    "second": [
+     "Le présent article n'empêche pas de soumettre à des restrictions légales l'exercice de ce droit par les membres des forces armées et de la police."
+    ],
+    "same": false
+   }
+  ],
+  "second_doubts": [
+   "Extras: the second sentence (armed forces and police) is coded as an extra; it could be read as a carve-out outside the closure and the necessity test, or as a further permitted restriction. The wording does not say whether 'lawful' restrictions on these groups must meet the necessity and democratic-society tests.",
+   "Legality: EN 'prescribed by law' / FR 'prévues par la loi'; the second sentence uses 'lawful' / 'légales' for the armed forces and police.",
+   "Introductory formulae vary as in 21 ('in the interests of' / 'dans l'intérêt de' vs 'the protection of' / 'pour protéger'); not coded as extras.",
+   "Target: 'this right' = freedom of association in 22(1); the trade-union clause is part of 22(1) and I did not separate it."
+  ]
+ }
+}

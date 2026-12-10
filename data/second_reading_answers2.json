@@ -1,0 +1,699 @@
+[
+ {
+  "item": "S001",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S002",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [],
+  "notes": "UNTC abridged; second notification restores safeguards (same articles)."
+ },
+ {
+  "item": "S003",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S004",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S005",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S006",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S007",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": 3
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "S008",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S009",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "S010",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S011",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S012",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S013",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S014",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S015",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S016",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "S017",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S018",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S019",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S020",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S021",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": 1
+   },
+   {
+    "article": 17,
+    "paragraph": 1
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S022",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   },
+   {
+    "article": 12,
+    "paragraph": 1
+   },
+   {
+    "article": 12,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Ambiguous: Argentina frames the lockdown as restriction under art 12(3), not as derogation; art 4(3) named as basis of notification. Placed 12(1), 12(3) in named_not_derogated."
+ },
+ {
+  "item": "S023",
+  "derogated_from": [],
+  "named_not_derogated": [],
+  "notes": "Lifting only; no articles named."
+ },
+ {
+  "item": "S024",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S025",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S026",
+  "derogated_from": [
+   {
+    "article": 2,
+    "paragraph": 3
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 14,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S027",
+  "derogated_from": [],
+  "named_not_derogated": []
+ },
+ {
+  "item": "S028",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S029",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S030",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Suspension continues (remain suspended)."
+ },
+ {
+  "item": "S031",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S032",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": 1
+   },
+   {
+    "article": 22,
+    "paragraph": 2
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ],
+  "notes": "Text says rights suspended under 'Decree No. 455' (probably 459); articles 12, 21, 22(1),(2)."
+ },
+ {
+  "item": "S033",
+  "derogated_from": [
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": []
+ },
+ {
+  "item": "S034",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S035",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S036",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S037",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S038",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   },
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 19,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   },
+   {
+    "article": 22,
+    "paragraph": null
+   }
+  ],
+  "notes": "Korea confirms 9,19,21,22 in full implementation after martial law lifted."
+ },
+ {
+  "item": "S039",
+  "derogated_from": [
+   {
+    "article": 9,
+    "paragraph": null
+   },
+   {
+    "article": 12,
+    "paragraph": null
+   },
+   {
+    "article": 17,
+    "paragraph": null
+   },
+   {
+    "article": 21,
+    "paragraph": null
+   }
+  ],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ },
+ {
+  "item": "S040",
+  "derogated_from": [],
+  "named_not_derogated": [
+   {
+    "article": 4,
+    "paragraph": 3
+   }
+  ]
+ }
+]

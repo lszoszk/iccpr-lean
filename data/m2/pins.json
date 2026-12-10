@@ -1,0 +1,94 @@
+{
+ "_note": "Verbatim from the UN-HRDB connector (lookup_by_citation), checked 10.12.2026. Only the sentence(s) used are quoted; the full paragraph is at the source.",
+ "GC22-3": {
+  "symbol": "CCPR/C/21/Rev.1/Add.4",
+  "para": 3,
+  "gc": "General Comment No. 22 (1993)",
+  "quote": "It does not permit any limitations whatsoever on the freedom of thought and conscience or on the freedom to have or adopt a religion or belief of one’s choice. These freedoms are protected unconditionally, as is the right of everyone to hold opinions without interference in article 19 (1)."
+ },
+ "GC22-8": {
+  "symbol": "CCPR/C/21/Rev.1/Add.4",
+  "para": 8,
+  "gc": "General Comment No. 22 (1993)",
+  "quote": "The Committee observes that paragraph 3 of article 18 is to be strictly interpreted: restrictions are not allowed on grounds not specified there, even if they would be allowed as restrictions to other rights protected in the Covenant, such as national security."
+ },
+ "GC22-8-list": {
+  "symbol": "CCPR/C/21/Rev.1/Add.4",
+  "para": 8,
+  "gc": "General Comment No. 22 (1993)",
+  "quote": "Article 18 (3) permits restrictions on the freedom to manifest religion or belief only if limitations are prescribed by law and are necessary to protect public safety, order, health or morals, or the fundamental rights and freedoms of others."
+ },
+ "GC34-9": {
+  "symbol": "CCPR/C/GC/34",
+  "para": 9,
+  "gc": "General Comment No. 34 (2011)",
+  "quote": "Paragraph 1 of article 19 requires protection of the right to hold opinions without interference. This is a right to which the Covenant permits no exception or restriction."
+ },
+ "GC29-11": {
+  "symbol": "CCPR/C/21/Rev.1/Add.11",
+  "para": 11,
+  "gc": "General Comment No. 29 (2001)",
+  "quote": "States parties may in no circumstances invoke article 4 of the Covenant as justification for acting in violation of humanitarian law or peremptory norms of international law, for instance by taking hostages, by imposing collective punishments, through arbitrary deprivations of liberty or by deviating from fundamental principles of fair trial, including the presumption of innocence."
+ },
+ "GC29-13a": {
+  "symbol": "CCPR/C/21/Rev.1/Add.11",
+  "para": 13,
+  "gc": "General Comment No. 29 (2001)",
+  "quote": "Although this right, prescribed in article 10 of the Covenant, is not separately mentioned in the list of non-derogable rights in article 4, paragraph 2, the Committee believes that here the Covenant expresses a norm of general international law not subject to derogation."
+ },
+ "GC29-13b": {
+  "symbol": "CCPR/C/21/Rev.1/Add.11",
+  "para": 13,
+  "gc": "General Comment No. 29 (2001)",
+  "quote": "The prohibitions against taking of hostages, abductions or unacknowledged detention are not subject to derogation."
+ },
+ "GC29-13c": {
+  "symbol": "CCPR/C/21/Rev.1/Add.11",
+  "para": 13,
+  "gc": "General Comment No. 29 (2001)",
+  "quote": "The Committee is of the opinion that the international protection of the rights of persons belonging to minorities includes elements that must be respected in all circumstances."
+ },
+ "GC29-13d": {
+  "symbol": "CCPR/C/21/Rev.1/Add.11",
+  "para": 13,
+  "gc": "General Comment No. 29 (2001)",
+  "quote": "The legitimate right to derogate from article 12 of the Covenant during a state of emergency can never be accepted as justifying such measures."
+ },
+ "GC29-13e": {
+  "symbol": "CCPR/C/21/Rev.1/Add.11",
+  "para": 13,
+  "gc": "General Comment No. 29 (2001)",
+  "quote": "No declaration of a state of emergency made pursuant to article 4, paragraph 1, may be invoked as justification for a State party to engage itself, contrary to article 20, in propaganda for war, or in advocacy of national, racial or religious hatred that would constitute incitement to discrimination, hostility or violence."
+ },
+ "GC29-14": {
+  "symbol": "CCPR/C/21/Rev.1/Add.11",
+  "para": 14,
+  "gc": "General Comment No. 29 (2001)",
+  "quote": "This clause is not mentioned in the list of non-derogable provisions in article 4, paragraph 2, but it constitutes a treaty obligation inherent in the Covenant as a whole."
+ },
+ "GC29-15": {
+  "symbol": "CCPR/C/21/Rev.1/Add.11",
+  "para": 15,
+  "gc": "General Comment No. 29 (2001)",
+  "quote": "The provisions of the Covenant relating to procedural safeguards may never be made subject to measures that would circumvent the protection of non-derogable rights. [...] Thus, for example, as article 6 of the Covenant is non-derogable in its entirety, any trial leading to the imposition of the death penalty during a state of emergency must conform to the provisions of the Covenant, including all the requirements of articles 14 and 15."
+ },
+ "GC29-16": {
+  "symbol": "CCPR/C/21/Rev.1/Add.11",
+  "para": 16,
+  "gc": "General Comment No. 29 (2001)",
+  "quote": "Only a court of law may try and convict a person for a criminal offence. The presumption of innocence must be respected. In order to protect non-derogable rights, the right to take proceedings before a court to enable the court to decide without delay on the lawfulness of detention, must not be diminished by a State party’s decision to derogate from the Covenant."
+ },
+ "GC22-8-coercion": {
+  "symbol": "CCPR/C/21/Rev.1/Add.4",
+  "para": 8,
+  "gc": "General Comment No. 22 (1993)",
+  "quote": "The freedom from coercion to have or to adopt a religion or belief and the liberty of the parents and guardians to ensure religious and moral education cannot be restricted."
+ },
+ "GC29-8": {
+  "symbol": "CCPR/C/21/Rev.1/Add.11",
+  "para": 8,
+  "gc": "General Comment No. 29 (2001)",
+  "quote": "Even though article 26 or the other Covenant provisions related to non-discrimination (articles 2, 3, 14, paragraph 1, 23, paragraph 4, 24, paragraph 1, and 25) have not been listed among the non-derogable provisions in article 4, paragraph 2, there are elements or dimensions of the right to non-discrimination that cannot be derogated from in any circumstances.",
+  "added": "10.12.2026, while building packet_m2: para. 8 had been left out of register (b)"
+ }
+}

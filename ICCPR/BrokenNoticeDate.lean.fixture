@@ -1,0 +1,6 @@
+-- EXPECT_ERROR: proved that the proposition
+import ICCPR.RegisterTypes
+open ICCPR
+
+-- Mutation of `noticeOk`: a notice dated 29 February 2023, which did not exist.
+theorem broken : noticeOk { key := 0, source := .cn, state := 1, date := 20230229, provs := [] } = true := by decide

@@ -1,0 +1,7 @@
+-- EXPECT_ERROR: proved that the proposition
+import ICCPR.Article4
+open ICCPR
+
+-- Mutation of `nonDerogable_eq_text`: article 8 (3) added to the list of article 4 (2).
+theorem broken : (internalRefs.filter (fun r => r.1 == "4(2)")).map (·.2) = nonDerogable ++ [⟨8, some 3, none⟩] := by
+  decide
